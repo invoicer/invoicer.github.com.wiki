@@ -1,4 +1,6 @@
-# format DBF (Kamsoft)
+#Importowanie faktur do rejestrów VAT
+
+## format DBF (Kamsoft)
 * importowane pola
 
 _nrf_ - numer
@@ -10,7 +12,7 @@ _NIPK_ - kontrahent NIP
 * ustawienie kont: z **dane dla FK** pobierane jest konto rozrachunków oraz konta magazynu 1 
 
 
-# format FPP (Comarch F++)
+## format FPP (Comarch F++)
 
 > 48333,"FA","11/01/03","11/01/03","","FA/1/2011","",2,0,1,1,0,
 >"PROFEREM","Madar Sp. z o.o.","","ul. Wspólna 8","32-300","Zabrze",
