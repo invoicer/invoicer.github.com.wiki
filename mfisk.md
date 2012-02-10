@@ -1,0 +1,1 @@
+[Informacje o mfisk'u: ](http://emadar.com/fpc/mxweb.htm)
