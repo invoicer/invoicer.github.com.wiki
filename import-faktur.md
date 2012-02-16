@@ -1,4 +1,5 @@
 #Importowanie faktur do rejestrów VAT
+## format natywny [Madar](import-faktur-madar)
 
 ## format DBF (Kamsoft)
 * importowane pola
