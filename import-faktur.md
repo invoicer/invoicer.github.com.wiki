@@ -21,9 +21,14 @@ _NIPK_ - kontrahent NIP
 
 * konfiguracja kont w pliku csvkonta.txt (opis pól: 
 
-*** id: druga kolumna
-*** typ: sprzedaż towarów ('T') lub usług ('U')
+* id: druga kolumna
+* typ: sprzedaż towarów ('T') lub usług ('U')
+* id,typ,konto,stanowisko
 
-*** id,typ,konto,stanowisko
->FA;U,702-100,1
->EM;T;730-100,2
+```txt
+FA;U,702-100,1 
+EM;T;730-100,2
+TK;T;730-400;4
+TK;U;702-400;4
+FU;T;730-600;6
+```
