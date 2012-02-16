@@ -4,3 +4,4 @@
 * [[watchdog]]
 * [integracja z serwerem HTTP (Apache)](fastcgi)
 * [podłączenie drukarki fiskalnej](mfisk)
+* [CPAU - bezpieczna instalacja](cpau)
