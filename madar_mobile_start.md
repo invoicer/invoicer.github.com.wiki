@@ -1,3 +1,6 @@
+Skrypt uruchamiający wiele instancji
+
+```bash
 #!/bin/bash
 
 UUU="nazwa"
@@ -47,3 +50,4 @@ echo $(date) >> mob.log
 
 sleep 2
 tail mob.log
+```
