@@ -2,4 +2,5 @@
 * [[UBUNTU]]
 * [[madar_mobile_start]]
 * [[watchdog]]
-* [[fastcgi]]
+* [integracja z serwerem HTTP (Apache)](fastcgi)
+* [podłączenie drukarki fiskalnej](mfisk)
