@@ -1,3 +1,8 @@
+#import planu kont
+[import planu kont](importPlankont)
+
+> Numer,   Nazwa
+
 # importowanie dokumentów 
 [import dokumentów PK](importpk)
 
