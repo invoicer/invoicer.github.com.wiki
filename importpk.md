@@ -1,6 +1,7 @@
 # Importowanie dokumentów PK
 
 Dokumenty PK można importować i eksportować w formacie tekstowym. Plik zawiera treść zapisu, identyfikatory kont WN i MA, oraz kwoty księgowania WN i MA. Poszczególne pola rozdzielone są tabulatorem
+([przykład](https://github.com/invoicer/invoicer.github.com/blob/master/import/plankont%20.csv)) 
 
 ```txt
 @RODZAJ	PK
