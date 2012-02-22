@@ -1,12 +1,18 @@
+# importowanie dokumentów 
+* [import dokumentów PK](importpk)
+
+
+> tekst, konto wn, konto ma, kwota wn, kwota ma, 
+
+* [importowanie raportów kasowych](import kasa)
+* [import faktur](import faktur)
+
+
 #import planu kont
 [import planu kont](importPlankont)
 
 > Numer,   Nazwa
 
-# importowanie dokumentów 
-[import dokumentów PK](importpk)
-
-> tekst, konto wn, konto ma, kwota wn, kwota ma, 
 
 ## importowanie katalogu towarów
 ### format DBF (Teta, DCGS) ([przykład](https://github.com/invoicer/invoicer.github.com/blob/master/import/dcgs/MAG00.DBF)) importowane pola:
