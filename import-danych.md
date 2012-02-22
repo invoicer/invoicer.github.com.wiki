@@ -4,7 +4,7 @@
 
 > tekst, konto wn, konto ma, kwota wn, kwota ma, 
 
-* [importowanie raportów kasowych](import kasa)
+* [importowanie raportów kasowych](importkasa)
 * [import faktur](import faktur)
 
 
