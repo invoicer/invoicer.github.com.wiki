@@ -1,8 +1,7 @@
 #Import faktur w formacie Madar
 format tekstowy, każdy wiersz składa się z dwu elementów: `etykiety` i wartosci, rodzielonych tabulatorem
 
-W tym formacie eksportowane są rejestry zakupu i sprzedaży z magazynu, oraz rejestry z księgowości
-dostęp poprzez zaznaczenie **Zapisz dysk**
+W tym formacie eksportowane są rejestry zakupu i sprzedaży z magazynu (zaznaczyć **Zapisz TXT do plikuk**)  oraz rejestry z księgowości również poprzez zaznaczenie **Zapisz TXT do pliku dysk**
 plik kopiowany jest do folderu Moje Dokumenty (w przypadku dostępu przeglądarkowego zgłasza soę download)
 
 import w Rejestry Vat -> operacje -> czytaj dysk
