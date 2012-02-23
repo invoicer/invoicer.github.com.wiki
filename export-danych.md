@@ -1,4 +1,7 @@
-# eksport do sklepu internetowego
+Automatyczne eksporty danych
+
+#  sklep internetowy
+
 [tutorial](http://madar.com.pl/programy/programy.htm?http&&&madar.com.pl/mobile/madmobsklep.htm)
 
 
