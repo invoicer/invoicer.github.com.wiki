@@ -1,10 +1,13 @@
 Automatyczne eksporty danych
 
 # baza danych
- eksport kasy:  raporty -> dekretacja -> operacje -> zapisz dysk
+** eksport kasy:  raporty -> dekretacja -> operacje -> zapisz dysk
 
 
  definicja [formatu] (importkasa)
+
+** rejestry vat: drukując rejestr zaznaczamy opcję _zapisz TXT do pliku_
+[format](exportRejestryVat)
 
 #  sklep internetowy
 
