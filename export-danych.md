@@ -1,5 +1,11 @@
 Automatyczne eksporty danych
 
+# baza danych
+ eksport kasy:  raporty -> dekretacja -> operacje -> zapisz dysk
+
+
+ definicja [formatu] (importkasa)
+
 #  sklep internetowy
 
 [tutorial](http://madar.com.pl/programy/programy.htm?http&&&madar.com.pl/mobile/madmobsklep.htm)
