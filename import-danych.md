@@ -13,6 +13,7 @@
 
 > Numer,   Nazwa
 
+#import i aktualizacja [katalogu towarów](katalog-towarów)
 
 
 #importowanie pracowników
