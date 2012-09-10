@@ -33,3 +33,29 @@ TK;T;730-400;4
 TK;U;702-400;4
 FU;T;730-600;6
 ```
+
+
+#  sklep internetowy
+
+
+
+komenda pobierania via HTTP (POST)
+`http://127.0.0.1:8001/import.htm?name=SKLEP;pass=IpyH3Cb+BgKWh22YDSU4Uw==;docum=VAT;file=31012012.fpp `
+
+w ciele wywołania wysyłany jest plik do zaimportowania
+
+
+###parametry:
+
+* **name** - nazwa użytkownika
+* **pass** - pole autopassword w użytkowniku
+* **docum** - rodzaj importowanych danych (dla rejestrów VAT = _VAT_ )
+* **file** - nazwa pliku, na podstawie rozszerzenia detekcja formatu ( _fpp_ - format Comarch; _spr_ - format Madar; _txt_ format csv)
+
+w odpowiedzi otrzymujemy plik  wskazanego raportu
+w zależności od ustawień 
+
+###Przykład użycia
+plik można testowo wysłać przy pomocy komendy [CURL](http://curl.haxx.se)
+
+`curl --data-binary @vat001.txt http://127.0.0.1:8002/import.htm?name=JAKUB;pass=gZNe40n5cJSCzieB3BPMIg==;docum=VAT;file=vat001.fpp`  
