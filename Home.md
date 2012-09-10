@@ -4,3 +4,4 @@ Welcome to the invoicer.github.com wiki!
 * [[import danych]]
 * [[export danych]]
 * [[import faktur]]
+* [[webAPI]]
