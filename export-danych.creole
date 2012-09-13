@@ -1,6 +1,6 @@
 Automatyczne eksporty danych
 
-# baza danych
+= baza danych=
 ** eksport kasy:  raporty -> dekretacja -> operacje -> zapisz dysk
 
 
@@ -9,13 +9,17 @@ Automatyczne eksporty danych
 ** rejestry vat: drukując rejestr zaznaczamy opcję _zapisz TXT do pliku_
 [format](exportRejestryVat)
 
-#  sklep internetowy
+=  sklep internetowy=
 
 [tutorial](http://madar.com.pl/programy/programy.htm?http&&&madar.com.pl/mobile/madmobsklep.htm)
-
+# Przygotować raport - export magazyn stan
+# Przygotować użytkownika  ze zdalnym dostępem
 
 komenda pobierania via HTTP
 `http://127.0.0.1:8001/export.htm?name=SKLEP;pass=IpyH3Cb+BgKWh22YDSU4Uw==;kod=stan; `
+
+
+W //raportowanie/operacje/generuj URL do raportu// dostępna jest podpowiedz nt. adresu do wskazanego raportu dla aktualnie zalogowanego użytkownika
 
 
 parametry:
@@ -28,7 +32,7 @@ w odpowiedzi otrzymujemy plik  wskazanego raportu
 w zależności od ustawień 
 
 
-# dashboard
+= dashboard=
 automatyczny podgląd wskażników programu bez logowania
 
 `http://127.0.0.1:8001/dashboard.htm?name=AUTO;pass=Ip2HACb+B2KWh22Y4SU4Uw==;procedura=Q;`
