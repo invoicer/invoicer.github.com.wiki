@@ -1,6 +1,7 @@
 * [[RCP]]
 * [[UBUNTU]]
 * [[madar_mobile_start]]
+* [[madar_mobile_stop]]
 * [[watchdog]]
 * [integracja z serwerem HTTP (Apache)](fastcgi)
 * [podłączenie drukarki fiskalnej](drukarka-fiskalna)
