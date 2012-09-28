@@ -5,4 +5,3 @@ Welcome to the invoicer.github.com wiki!
 * [[export danych]]
 * [[import faktur]]
 * [[webAPI]]
-* [[madar_mobile_stop]]
