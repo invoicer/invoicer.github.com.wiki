@@ -20,5 +20,4 @@ Z wiersza poleceń program można uruchamiać z następującymi parametrami:
 * madarmobile.exe -ssl ## uruchomienie aplikacji na SSL
 
 Uruchamianie od startu systemu:
-* dodanie wywołania programu do autostartu
-* Dodanie madarmobile.exe jako usługi 
+* Dodanie madarmobile.exe jako usługi przy pomocy [srvany](http://support.microsoft.com/kb/137890/pl) 
