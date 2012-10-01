@@ -6,6 +6,7 @@
 
 * [importowanie raportów kasowych](importkasa)
 * [import faktur](import faktur)
+* [import zamówień](import zamówień)
 
 
 #import planu kont
