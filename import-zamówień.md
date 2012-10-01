@@ -38,3 +38,32 @@
 </Document-Order>
 ```
 
+# format Madar (*.spr)
+```txt
+@ODBODDZIAL<TAB>0   
+@NADODDZIAL	  99   
+@ODBNIP	 683-191-70-46    
+@SPRZNIP	648-10-07-070   
+@K1	MADAR S.C. M.SIWEK
+@K2	
+@K7	ZABRZE 314
+@K3	
+@K4	41-800 ZABRZE
+@K5	
+@KSKROT	
+@KNIP	  6831917046
+@KREGION	           0
+@KZNAK	           0
+@KLIMIT	           0
+@KFK	
+@KLIMIT	            
+@DATAFA	08/11/2004   
+@DATAS	08/11/2004   
+@NUMER	     5   
+@TYP	    36   
+@AKW	     0   
+@OPIS	   
+5900425000218<TAB>1.000<TAB>50.00   
+@KONIEC	 
+
+```
