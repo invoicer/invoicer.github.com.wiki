@@ -5,3 +5,7 @@ Welcome to the invoicer.github.com wiki!
 * [[export danych]]
 * [[import faktur]]
 * [[webAPI]]
+
+
+Projekt ze skryptami:
+[[https://github.com/invoicer/watchdog]]
