@@ -9,4 +9,5 @@ plik można testowo wysłać przy pomocy komendy [CURL](http://curl.haxx.se)
 * `--data-binary`   wysyłany plik jako binarny
 * `@vat0021.txt`    nazwa pliku na dysku
 * `http:...`         URL docelowy (zawiera paramatry webapi)
+* `-k`              pozwala na testy _https_ dla niezaufanego łącza
 
