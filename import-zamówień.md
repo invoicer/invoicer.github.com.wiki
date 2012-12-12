@@ -1,5 +1,46 @@
 [[webapi]] ORDERS
 
+formatry XML, EDI, txt
+
+# format XML
+```XML
+<?xml version="1.0" ?>
+<Document-Order>
+  <Order-Header>
+    <OrderNumber>ZAM-12/11/12</OrderNumber>
+    <OrderDate>2012-11-12</OrderDate>
+    <DocumentFunctinCode>O</DocumentFunctinCode>
+  </Order-Header>
+  <Order-Parties>
+    <Buyer>
+      <Name>Klient online</Name>
+      <Adress>ulica</Adress>
+      <postalCode>ulica</postalCode>
+      <City>Miasto</City>
+      <email>klient@firma.com</email>
+      <NIP>648-10-07-070</NIP>
+    </Buyer>
+    <Seller>
+      <SelerID>Online  shop</SelerID>
+    </Seller>
+  </Order-Parties>
+  <Order-Lines>
+    <Line>
+      <Line-Item>
+        <LineNumber>1</LineNumber>
+        <EAN>217000005260</EAN>
+        <ItemDescription>bransoletka</ItemDescription>
+        <OrderedQuantity>1.00</OrderedQuantity>
+        <OrderedUnitNetPrice>115.00</OrderedUnitNetPrice>
+      </Line-Item>
+    </Line>
+  </Order-Lines>
+  <Order-Summary>
+    <TotalLines>1</TotalLines>
+    <TotalOrderedAmount>115.00</TotalOrderedAmount>
+  </Order-Summary>
+</Document-Order>
+```
 # format EDI- XML
 ```xml
 <?xml version="1.0" ?>
