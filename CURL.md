@@ -11,3 +11,13 @@ plik można testowo wysłać przy pomocy komendy [CURL](http://curl.haxx.se)
 * `http:...`         URL docelowy (zawiera paramatry webapi)
 * `-k`              pozwala na testy _https_ dla niezaufanego łącza
 
+### przykład zapytania curl w PHP
+
+`?php $url = 'https://127.0.0.1:8001/import.htm?name=USER;pass=kKN5ME1yY0xdtOOiWGg==;docum=ORDER;file=ORDER1.xml';` 
+`$file = realpath('ORDER14.xml'); // plik ORDER4.xml znajduje się w tym samym katalogu co skrypt`
+`$data = array('file'=>'@'.$file); // Tworzenie tablicy zmiennych POST do wysłania $ch = curl_init();`
+`curl_setopt($ch, CURLOPT_SSL_VERIFYPEER, false); // nie sprawdzaj kluczy SSL` 
+`curl_setopt($ch, CURLOPT_URL,$url); // Podanie adresu url ze zmiennej $url` 
+`curl_setopt($ch, CURLOPT_POST,1); // ustawienie curla na wysyłanie zmiennych metodą POST` 
+`curl_setopt($ch, CURLOPT_POSTFIELDS, $data); // Podanie zmiennych POST z tablicy zmiennych $data` 
+`$result = curl_exec ($ch); curl_close ($ch); echo $result; // Wypisanie odpowiedzi serwera MadarMobile ?>`
