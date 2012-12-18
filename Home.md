@@ -5,6 +5,8 @@ Welcome to the invoicer.github.com wiki!
 * [[export danych]]
 * [[import faktur]]
 * [[webAPI]]
+* [[sklep-internetowy]]
+
 
 
 Projekt ze skryptami:
