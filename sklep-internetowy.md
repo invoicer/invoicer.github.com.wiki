@@ -8,6 +8,11 @@
 Link do sklepu można skopiować do iframe i umieścić na własnej stronie internetowej
 
 `<iframe src="https://madar.mobi/shop.htm?base=f6" width="600px" height="600px"> </iframe>`
+W miejsce powyższych wartości należy wpisać:
+* src="adres skopiowany z konfiguracji - z pola z link w portalu madar.mobi
+* width="szerokość okienka, w którym jest wyświetlany sklep"
+* height="wysokość okienka, w którym jest wyświetlany sklep"
+
 
 ### shop.css
 Możliwa jest modyfikacja wyglądu sklepu poprzez zmianę pliku shop.css. Każda funkcja rozpoczyna się od znaków /* i kończy */
