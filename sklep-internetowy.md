@@ -1,8 +1,8 @@
 # Sklep internetowy
 1. Założenie konta na [madar.mobi](https://madar.mobi)
 2. Dopisanie do bazy danych towarów, które będą dostępne w sklepie (zaznaczyć sklep internetowy w zakładce opis)
-3. W opcji konfiguracja, zakładka sklep internetowy - pole link znajduje się link do sklepu. 
-4. W opcji tej można dodać 
+3. W opcji konfiguracja zakładka sklep internetowy można wprowadzić: nazwę sklepu, regulamin, informacje odnośnie bezpieczeństwa oraz logo sklepu internetowego
+4. W konfiguracji znajduje się też adres do naszego sklepu - w polu link. 
 
 Link do sklepu można skopiować do iframe i umieścić na własnej stronie internetowej
 
