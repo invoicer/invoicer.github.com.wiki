@@ -11,3 +11,21 @@ Link do sklepu można skopiować do iframe i umieścić na własnej stronie inte
 
 
 Możliwa jest modyfikacja wyglądu sklepu poprzez zmianę pliku [shop.css](https://github.com/invoicer/invoicer.github.com/blob/master/shop.css)
+
+
+### Kody do wyświetlania danych zapisanych w bazie towarów
+* ^T1 pierwsza linia nazwy towaru 
+* ^T2 druga linia nazwy towaru 
+* ^NO opis towaru
+* ^NV stawka podatku VAT
+* ^NL link
+* ^NA atest
+* ^NP producent towaru
+* ^Np promocja
+* ^No objętość
+* ^Nn masa netto towaru
+* ^Nb masa brutto towaru
+* ^C0 cena towaru
+* ^B0 cena sprzedaży brutto
+* ^M1 stan magazynu 1
+* ^z1 ilość zamówień towaru
