@@ -11,7 +11,7 @@ Link do sklepu można skopiować do iframe i umieścić na własnej stronie inte
 
 ### shop.css
 Możliwa jest modyfikacja wyglądu sklepu poprzez zmianę pliku shop.css
-```
+```css
 mdshop1={
 ##Wygląd nagłówka sklepu
 /*topbar=
