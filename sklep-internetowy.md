@@ -9,4 +9,4 @@ Link do sklepu można skopiować do iframe i umieścić na własnej stronie inte
 `<iframe src="https://madar.mobi/shop.htm?base=f6" width="600px" height="600px"> </iframe>`
 
 
-Możliwa jest modyfikacja wyglądu sklepu poprzez zmianę pliku shop.css
+Możliwa jest modyfikacja wyglądu sklepu poprzez zmianę pliku [shop.css](https://github.com/invoicer/invoicer.github.com/blob/master/shop.css)
