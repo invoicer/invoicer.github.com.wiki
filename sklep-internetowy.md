@@ -10,7 +10,8 @@ Link do sklepu można skopiować do iframe i umieścić na własnej stronie inte
 `<iframe src="https://madar.mobi/shop.htm?base=f6" width="600px" height="600px"> </iframe>`
 
 ### shop.css
-Możliwa jest modyfikacja wyglądu sklepu poprzez zmianę pliku shop.css. Plik shop.css można podzielić na kilka sekcji:
+Możliwa jest modyfikacja wyglądu sklepu poprzez zmianę pliku shop.css. Każda funkcja rozpoczyna się od znaków /* i kończy */
+Plik shop.css można podzielić na kilka sekcji:
 * Wygląd nagłówka sklepu
 ```
 /*topbar=
@@ -132,6 +133,7 @@ Możliwa jest modyfikacja wyglądu sklepu poprzez zmianę pliku shop.css. Plik s
 */
 ```
 
+Plik shop.css umieszcza się w katalogu gdzie znajduje się program w podkatalogu pisma/res. Cały plik znajduje się tutaj: [shop.css](https://github.com/invoicer/invoicer.github.com/blob/master/shop.css)
 
 
 ### Kody do wyświetlania danych zapisanych w bazie towarów
