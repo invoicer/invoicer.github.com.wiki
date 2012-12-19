@@ -10,10 +10,9 @@ Link do sklepu można skopiować do iframe i umieścić na własnej stronie inte
 `<iframe src="https://madar.mobi/shop.htm?base=f6" width="600px" height="600px"> </iframe>`
 
 ### shop.css
-Możliwa jest modyfikacja wyglądu sklepu poprzez zmianę pliku shop.css
-```css
-mdshop1={
-##Wygląd nagłówka sklepu
+Możliwa jest modyfikacja wyglądu sklepu poprzez zmianę pliku shop.css. Plik shop.css można podzielić na kilka sekcji:
+* Wygląd nagłówka sklepu
+```
 /*topbar=
    <div class=mshmenu>
 </div>
@@ -39,12 +38,16 @@ mdshop1={
 
 
 */
+```
 
-## Wygląd prawego panelu 
+* Wygląd prawego panelu 
+```
 /*rightbar=
 
 */
-## Wygląd lewego panelu 
+```
+* Wygląd lewego panelu 
+```
 /*leftbar=
    <div class=mshgroup>
     <div class="mshlogo"><img ^LA ></div>
@@ -65,8 +68,10 @@ mdshop1={
    </div>
 
 */
+```
 
-## Okienko towaru
+* Okienko towaru
+```
 /*td=
 <section class=mshsection>
 
@@ -89,7 +94,9 @@ mdshop1={
 
 </section>
 		*/
-## Wygląd okienka z opisem towaru
+```
+* Wygląd okienka z opisem towaru
+```
 /*viewframe=
 <div class="viewframe">
 	<img src="^I0" class="mshimgopis">
@@ -108,8 +115,9 @@ mdshop1={
 
 </div>
 */
-
-## Wygląd stopki
+```
+* Wygląd stopki
+```
 /*bottombar=
    <div class=mshmenu>
 <table>
@@ -122,6 +130,7 @@ mdshop1={
 </table>
 </div>
 */
+```
 }
 
 mdshop2={
