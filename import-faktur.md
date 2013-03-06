@@ -12,6 +12,13 @@ _NIPK_ - kontrahent NIP
 
 * ustawienie kont: z **dane dla FK** pobierane jest konto rozrachunków oraz konta magazynu 1 
 
+## format XML
+### format RAKS_R3 
+### format Subiekt tag:`FormattedAreaPair`
+
+
+
+
 
 ## format FPP (Comarch F++)
 
