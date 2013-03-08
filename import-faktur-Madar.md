@@ -1,8 +1,8 @@
 #Import faktur w formacie Madar
 format tekstowy, każdy wiersz składa się z dwu elementów: `etykiety` i wartosci, rodzielonych tabulatorem
 
-W tym formacie eksportowane są rejestry zakupu i sprzedaży z magazynu (zaznaczyć **Zapisz TXT do plikuk**)  oraz rejestry z księgowości również poprzez zaznaczenie **Zapisz TXT do pliku dysk**
-plik kopiowany jest do folderu Moje Dokumenty (w przypadku dostępu przeglądarkowego zgłasza soę download)
+W tym formacie eksportowane są rejestry zakupu i sprzedaży z magazynu (zaznaczyć **Zapisz TXT do pliku**)  oraz rejestry z księgowości również poprzez zaznaczenie **Zapisz TXT do pliku dysk**
+plik kopiowany jest do folderu Moje Dokumenty (w przypadku dostępu przeglądarkowego zgłasza się download)
 
 import w Rejestry Vat -> operacje -> czytaj dysk
 
@@ -16,8 +16,8 @@ DATAVAT	02/01/2007
 DATAZ	07/01/2007
 NAZWA	KSZ0001                  
 TRESC	FV 12/T/06
-OPIS	USťUGA TRANSPORTOWA
-BRUTTO  4392,00.
+OPIS	USŁUGA TRANSPORTOWA
+BRUTTO  4392.00
 NETTOZW	0.00
 NETTO22	3600.00
 VAT22	792.00
@@ -25,7 +25,6 @@ NSTO	0
 WALUTA	0
 DEWIZY	0.00
 BRUTTO	4392.00
-TYP	    3
 TYP	    3
 KONTOC	204
 TYP2	    0
@@ -37,14 +36,14 @@ K1	P.P.H.U."WA-ZA"
 K2	Marzena  Kowalska
 K7	
 K3	
-K4	44-293 Zabrze,Wiejska 88
+K4	44-293 Zabrze, Wiejska 88
 K5	
 KSKROT	WA-ZA
 KREGION	     1
-KZNAK	     0
+
 KLIMIT	0,00
 KNIP	642-000-00-77
-KFK	
+
 
 @@
 
