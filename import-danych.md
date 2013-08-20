@@ -1,6 +1,7 @@
 ###Importowanie dokumentów 
 * [import dokumentów PK](importpk)
 > tekst, konto wn, konto ma, kwota wn, kwota ma, 
+
 * [importowanie raportów kasowych](importkasa)
 * [import faktur](import faktur)
 * [import zamówień](import zamówień)
