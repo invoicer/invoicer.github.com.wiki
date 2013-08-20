@@ -1,7 +1,5 @@
-# importowanie dokumentów 
+###Importowanie dokumentów 
 * [import dokumentów PK](importpk)
-
-
 > tekst, konto wn, konto ma, kwota wn, kwota ma, 
 
 * [importowanie raportów kasowych](importkasa)
@@ -9,14 +7,10 @@
 * [import zamówień](import zamówień)
 * [import środków trwałych](importsrtrw)
 
-#import planu kont
+###Import planu kont
 [import planu kont](importPlankont)
-
-> Numer,   Nazwa
-
-#import i aktualizacja [katalogu towarów](katalog-towarów)
-
-
-#importowanie pracowników
+> Numer, Nazwa
+###Import i aktualizacja [katalogu towarów](katalog-towarów)
+###Importowanie pracowników
 # [import kontrahentów](import kontrahentów)
 
