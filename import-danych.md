@@ -4,6 +4,7 @@
 
 * [importowanie raportów kasowych](importkasa)
 * [import faktur](import faktur)
+* [import stanow](import stanów do remanentu)
 * [import zamówień](import zamówień)
 * [import środków trwałych](importsrtrw)
 
