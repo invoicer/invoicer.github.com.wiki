@@ -5,6 +5,8 @@
 * [importowanie raportów kasowych](importkasa)
 * [import faktur](import faktur)
 * [import stanów magazynowych do remanentu](import stanow)
+> INDEX	NAZWA1	NAZWA2	ILOSC	ILOSCP	CENAZ	CENAS
+
 * [import zamówień](import zamówień)
 * [import środków trwałych](importsrtrw)
 
