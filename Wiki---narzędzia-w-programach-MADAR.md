@@ -1,4 +1,4 @@
-Welcome to the invoicer.github.com wiki!
+Zagadnienia tematycznie:
 
 * [[instalacja]]
 * [[import danych]]
