@@ -8,5 +8,7 @@ gdzie:
 adresIP oznacza adres, na którym uruchomiony jest madarmobile
 nrKASY - numer mfisk wybrany w konfiguracji
 
+***
+
 Przykład:
 mfisk.exe HTTP http://77.253.228.169 @2+
