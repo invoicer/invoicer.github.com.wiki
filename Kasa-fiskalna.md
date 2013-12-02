@@ -1,15 +1,27 @@
-Na komputerze, do którego podłączone jest urządzenie, wgrać program mfisk.
+Na komputerze, do którego podłączone jest urządzenie, wgrać w osobnym katalogu programy:
 
-Wywołać program:
+### [mfisk.exe](http://emadar.eu/demo/mfisk.exe)
+
+### konfig.txt 
+
+$18	COM10:19200:MUX0:1	5	Elzab
+
+$17	COM8:19200:MUX0:1	5	Elzab
+
+### WinIP.dll 
+***
+
+Wywołanie programu mfisk z parametrami:
 
 mfisk HTTP adresIP @nrKASY
 
 gdzie:
 
-adresIP oznacza adres, na którym uruchomiony jest madarmobile
+adresIP - adres, na którym uruchomiony jest madarmobile 
 
 nrKASY - numer mfisk wybrany w konfiguracji
 
 
 Przykład:
+
 mfisk.exe HTTP http://77.253.228.169 @2+
