@@ -6,4 +6,5 @@
 * [[watchdog]]
 * [integracja z serwerem HTTP (Apache)](fastcgi)
 * [podłączenie drukarki fiskalnej](drukarka-fiskalna)
+* [transmisje z kasy fiskalnej](kasa-fiskalna)
 * [CPAU - bezpieczna instalacja](cpau)
