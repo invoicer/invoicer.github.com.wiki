@@ -2,13 +2,18 @@ Serwer drukarki fiskalnej [tutorial](http://emadar.com/fpc/mxweb.htm)
 
 
 
-program [mfisk](http://madar.com.pl/demo/mfisk.exe) należy zainstalować na komputerze z podłączoną drukarką 
-fiskalną
+program [mfisk](http://madar.com.pl/demo/mfisk.exe) należy zainstalować na komputerze z podłączoną drukarką fiskalną
 
 * uruchomienie w podłączeniu do serwera mobilnego
 `C:/mfisk/MFISK.EXE HTTP http://192.168.10.199:8001`
 
+* Z wywołaniem razem z konfiguracją
 
+Przykłady:
+
+`C:/mfisk HTTP http://94.23.59.221:8001/ ELZAB COM1`
+`C:/mfisk HTTP http://94.23.59.221:8001/ POSNET COM2`
+`C:/mfisk HTTP http://94.23.59.221:8001/ ELEMIS COM3`
 
 * format pliku (poszczególne pola rozdzielone tabulatorem)
 ```txt
