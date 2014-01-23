@@ -15,6 +15,6 @@
 > Numer, Nazwa,
 
 * [katalogu towarów](katalog-towarów)
-* Importowanie pracowników 
+* [Importowanie pracowników] (ImportPracow)
 * [import kontrahentów](import kontrahentów)
 
