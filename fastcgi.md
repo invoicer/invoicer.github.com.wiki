@@ -11,13 +11,13 @@ Wpisanie polecenia spowoduje, że program będzie działał jako deamon (praca w
 *        Konfiguracja serwera Lighttpd
 
 ```XML
-<?xml version="1.0" ?>
-<Document-Order>
-  <Order-Header>
-    <OrderNumber>ZAM-12/11/12</OrderNumber>
+## read proxy.txt for more info w katalogu proxy
+proxy.debug = 1
+proxy.server = ( "/proxy/" =>
+( "localhost" =>
 ```
 
-```## read proxy.txt for more info w katalogu proxy`
+```## read proxy.txt for more info w katalogu proxy
 proxy.debug = 1
 proxy.server = ( "/proxy/" =>
 ( "localhost" =>
