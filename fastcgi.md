@@ -15,18 +15,19 @@ Wpisanie polecenia spowoduje, że program będzie działał jako deamon (praca w
 proxy.debug = 1
 proxy.server = ( "/proxy/" =>
 ( "localhost" =>
+(
+"host" => "127.0.0.1",
+"port" => 8001
+)
+)
+)
 ```
 
 ```## read proxy.txt for more info w katalogu proxy
 proxy.debug = 1
 proxy.server = ( "/proxy/" =>
 ( "localhost" =>
-(
-"host" => "127.0.0.1",
-"port" => 8001
-)
-)
-) ```
+ ```
 *        Konfiguracja serwera Apache
 *        Skrypt uruchomienia programu 
 
