@@ -17,4 +17,4 @@ Opis zasady importów i eksportów:
 [[http://invoicer.blogspot.com/2013/09/madar-importy-i-eksporty-danych.html]]
 
 ### Mfisk
-* [[mfisk]] - 
+* [[mfisk]] -  współpraca programu "w chmurze" z urządzeniami podłączonymi lokalnie do komputerów
