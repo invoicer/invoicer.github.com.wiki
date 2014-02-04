@@ -1,5 +1,5 @@
 #Importowanie faktur do rejestrów VAT
-Możliwy w opcji: **rejestry VAT - opcje - import ... **
+Możliwy do wykonania w opcji: ** rejestry VAT - opcje - import ... **
 ## Format natywny [Madar](import-faktur-madar)
 
 ## Format DBF (Kamsoft)
