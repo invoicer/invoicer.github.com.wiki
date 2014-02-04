@@ -52,7 +52,8 @@ Skrypt uruchamiający program wykonuje się wpisując polecenie:
 ###    Uruchamianie programu jako samodzielny program HTTP
 W tym przypadku komunikacja odbywa się przez port 2000. Programy mobile muszą zostać uruchomione z parametrem "fcgi" oraz odpowiednio skonfigurowany serwer http obsługujący fcgi. 
 
-*        Wariant via proxy 
+*        Wariant via proxy
+ 
 Umożliwia zarządzanie programami mobile uruchomionych na różnych portach, np. 8001, 8002. 
 
 ###    Transmisja szyfrowana SSL
