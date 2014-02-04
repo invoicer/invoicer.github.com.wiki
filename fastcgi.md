@@ -3,7 +3,9 @@ Opis znajduje się na stronie: [fcgi, ssl, proxy](http://madar.com.pl/programy/u
 Informacje na stronie:
 
 ###     Integracja z domyślnym serwerem HTTP (via FastCGI)
-
+Uruchomienie programu jako samodzielny serwer HTTP (via FastCGI):
+`./madarmobile -d -fcgi PORT 2000`
+Wpisanie polecenia spowoduje, że program będzie działał jako deamon (praca w tle), przełącza się w tryb Fastcgi i będzie słuchał na porcie 2000. Jeżeli nie zostanie podany parametr PORT - program domyślnie uruchomi się na porcie 8001. Istnieje możliwość uruchomienia aplikacji na porcie 80
 *        Konfiguracja serwera Lighttpd
 *        Konfiguracja serwera Apache
 *        Skrypt uruchomienia programu 
