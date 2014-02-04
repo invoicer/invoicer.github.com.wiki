@@ -24,6 +24,7 @@ proxy.server = ( "/proxy/" =>
 ```
 
 *        Konfiguracja serwera Apache
+
 Integracja programu mobilnego z serwerem Apache umożliwia działanie programu na porcie 80. Rozwiązanie to jest wykonane w oparciu o fcgi. Należy wpierw odpowiednio skonfigurować serwer Apache tzn. dopisać do pliku konfiguracyjnego Apache w katalogu \etc\apache\vhosts.d\plik.conf niżej prezentowany fragment tekstu. 
 ```
 <"VirtualHost :80">
