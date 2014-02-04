@@ -3,7 +3,8 @@ Zagadnienia tematycznie:
 * [[instalacja]]
 * [[import danych]]
 * [[export danych]]
-* [[import faktur]]
+* [[import faktur]]  (rejestry VAT)
+* [[import faktur towarowych]] - w magazynie, z pozycjami towarowymi
 * [[webAPI]]
 * [[sklep-internetowy]]
 
