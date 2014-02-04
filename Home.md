@@ -1,6 +1,8 @@
 Zagadnienia tematycznie:
-
+## Instalacja
 * [[instalacja]]
+
+## Importy i eksporty danych
 * [[import danych]]
 * [[export danych]]
 * [[import faktur]]  (rejestry VAT)
@@ -8,10 +10,10 @@ Zagadnienia tematycznie:
 * [[webAPI]]
 * [[sklep-internetowy]]
 
-
-
 Projekt ze skryptami:
 [[https://github.com/invoicer/watchdog]]
 
-Opis importów i eksportów:
+Opis zasady importów i eksportów:
 [[http://invoicer.blogspot.com/2013/09/madar-importy-i-eksporty-danych.html]]
+
+## Mfisk
