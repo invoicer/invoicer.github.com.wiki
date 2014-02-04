@@ -29,7 +29,7 @@ _NIPK_ - kontrahent NIP
 * id: druga kolumna
 * typ: sprzedaż towarów ('T') lub usług ('U')
 
-***Struktura pliku
+###Struktura pliku
 id,typ,konto,stanowisko
 ```txt
 FA;U,702-100,1 
