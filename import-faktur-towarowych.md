@@ -1,6 +1,5 @@
-Zapis z pozycji **Handel - sprzedaż** w opcji **zapisz dysk**
-
-Odczyt z pozycji **Handel - sprzedaż** w opcji **czytaj z dysku**
+1. Zapis z pozycji **Handel - sprzedaż** w opcji **zapisz dysk**
+1. Odczyt z pozycji **Handel - sprzedaż** w opcji **czytaj z dysku**
 ```
 @TYPP 1
 @NUMER 219
