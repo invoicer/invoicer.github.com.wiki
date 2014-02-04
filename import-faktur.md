@@ -39,6 +39,7 @@ OFK;;310;5;KPZ
 id,typ,konto,stanowisko
 * id: druga kolumna
 * typ: sprzedaż towarów ('T') lub usług ('U')
+
 PRZUKŁAD:
 ```txt
 FA;U,702-100,1 
@@ -50,7 +51,6 @@ FU;T;730-600;6
 
 
 #  sklep internetowy
-
 
 
 komenda pobierania via HTTP (POST)
