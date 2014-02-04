@@ -1,8 +1,8 @@
 Zagadnienia tematycznie:
-## Instalacja
+### Instalacja
 * [[instalacja]]
 
-## Importy i eksporty danych
+### Importy i eksporty danych
 * [[import danych]]
 * [[export danych]]
 * [[import faktur]]  (rejestry VAT)
@@ -16,5 +16,5 @@ Projekt ze skryptami:
 Opis zasady importów i eksportów:
 [[http://invoicer.blogspot.com/2013/09/madar-importy-i-eksporty-danych.html]]
 
-## Mfisk
-* [[mfisk]]
+### Mfisk
+* [[mfisk]] - 
