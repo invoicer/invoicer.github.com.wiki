@@ -36,7 +36,7 @@ mfisk.exe HTTP http://94.23.59.221:8001 drukarka
 ```
 
 ## UWAGI: 
-1. Program [mfisk.exe](http://emadar.com/demo/mfisk.exe) należy na komputerze, do którego podłączone jest urządzenie.
+1. Program [mfisk.exe](http://emadar.eu/demo/mfisk.exe) należy na komputerze, do którego podłączone jest urządzenie.
 1. Skrót z wywołaniem należy wgrać do autostartu.
 1. Użyte symbole:
 ```
