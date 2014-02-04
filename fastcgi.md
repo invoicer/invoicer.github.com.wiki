@@ -57,6 +57,19 @@ W tym przypadku komunikacja odbywa się przez port 2000. Programy mobile muszą 
 Umożliwia zarządzanie programami mobile uruchomionych na różnych portach, np. 8001, 8002. 
 
 ###    Transmisja szyfrowana SSL
+
+Do wystawiania certyfikatów SSL można użyć darmowego oprogramowania http://www.openssl.org. Pierwszym krokiem jest zainstalowanie openssl: 
+```
+./config
+make
+make install ## wykonać jako root
+```
+Następnie należy ustawić termin ważności certyfikatu dla jednostki certyfikującej większy niż 365 dni np. na 1024 dni:
+```
+edit /usr/local/ssl/misc/CA.sh
+-out ${CATOP}/$CACERT $DAYS ## zmienić na:
+-out ${CATOP}/$CACERT -days 1024 
+```
 *        Generowanie certyfikatów i kluczy SSL
 *        Integracja serwera Apache z SSL 
 
