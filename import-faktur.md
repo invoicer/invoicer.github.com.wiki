@@ -25,28 +25,22 @@ _NIPK_ - kontrahent NIP
 ```
 
 ###Konfiguracja kont w pliku csvkonta.txt 
-PRZYKŁAD csvkonta.txt 
-```
-VH;;700-0700-2000;6
-VR;;;4
-ZR;;310;2;PZ
-ZRK;;310;4;KPZ
-OF;;310;5;PZ
-OFK;;310;5;KPZ
-```
-
-###Struktura pliku
-id,typ,konto,stanowisko
+Struktura pliku
 * id: druga kolumna
 * typ: sprzedaż towarów ('T') lub usług ('U')
+* id,typ,konto,stanowisko
 
-PRZUKŁAD:
+PRZYKŁAD csvkonta.txt 
 ```txt
 FA;U,702-100,1 
 EM;T;730-100,2
 TK;T;730-400;4
 TK;U;702-400;4
 FU;T;730-600;6
+ZR;;310;2;PZ
+ZRK;;310;4;KPZ
+OF;;310;5;PZ
+OFK;;310;5;KPZ
 ```
 
 
