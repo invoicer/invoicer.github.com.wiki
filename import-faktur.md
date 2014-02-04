@@ -24,13 +24,21 @@ _NIPK_ - kontrahent NIP
 >"PL637-010-30-72","",0,0,0,"SK","S ",0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,"",0.00,0.00,0,3,
 >"11/02/02",3389.88,0.00,0,0,2194.250000,0.00,0.00,0.00,"JC",0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0,23.00,2756.00,633.88
 
-* konfiguracja kont w pliku csvkonta.txt (opis pól: 
-
-* id: druga kolumna
-* typ: sprzedaż towarów ('T') lub usług ('U')
+###Konfiguracja kont w pliku csvkonta.txt 
+opis pól: 
+```
+VH;;700-0700-2000;6
+VR;;;4
+ZR;;310;2;PZ
+ZRK;;310;4;KPZ
+OF;;310;5;PZ
+OFK;;310;5;KPZ
+```
 
 ###Struktura pliku
 id,typ,konto,stanowisko
+* id: druga kolumna
+* typ: sprzedaż towarów ('T') lub usług ('U')
 ```txt
 FA;U,702-100,1 
 EM;T;730-100,2
