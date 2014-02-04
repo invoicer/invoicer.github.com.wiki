@@ -1,100 +1,19 @@
 #Importowanie faktur do rejestrów VAT
 
 ## Format natywny [Madar](import-faktur-madar)
-Zapis z pozycji **Handel - sprzedaż** w opcji **zapisz dysk**
-
-Odczyt z pozycji **Handel - sprzedaż** w opcji **czytaj z dysku**
-
-@TYPP	     1   
-
-@NUMER	219
-
-@TYP	34
-
-@AKW	0
-
-@NUMERDOK	FA  219/14
-
-@ODBODDZIAL	0
-
-@NADODDZIAL	0
-
-@CELMAGAZYN		3
-
-@KINDEX	4702
-
-@K1	Gabe Iwona Rin
-
-@K2	
-
-@K7	
-
-@K3	ul. M.C Sklodowskiej 12
-
-@K4	39-100 Miedzyrzecz
-
-@K5	
-
-@KSKROT	
-
-@KREGION	     0
-
-@KZNAK	     0
-
-@KLIMIT	0,00
-
-@KNIP	 817-180-88-13 
-
-@KFK	
-
-@ODBNIP	 817-180-88-13 
-
-@SPRZNIP	648-10-07-070
-
-@DATAFA	03/02/2014
-
-@DATAS	03/02/2014
-
-@DATAPL	03/02/2014
-
-@OPIS	got˘wka   
-
-@RAZEMN	      172.50
-
-@RAZEMV	       39.68
-
-98036102  	         1.0000 	  97.5000 	         0.0000 	  23 	    519   
-
-@DOST	            	           0	           0
-
-@CENAE	65.0000
-
-1121302          	         1.0000 	  75.0000 	         0.0000 	  23 	   1119   
-
-@DOST	            	           0	           0
-
-@CENAE	50.0000	            	           0	           0
-
-@CENAE	65.0000
-
-@KONIEC	
 
 ## Format DBF (Kamsoft)
 * importowane pola
-
+```
 _nrf_ - numer
-
 _NDKR_ - dotyczy
-
 _NIPK_ - kontrahent NIP
-
+```
 * ustawienie kont: z **dane dla FK** pobierane jest konto rozrachunków oraz konta magazynu 1 
 
 ## format XML
 ### format RAKS_R3 
 ### format Subiekt tag:`FormattedAreaPair`
-
-
 
 
 
@@ -109,8 +28,9 @@ _NIPK_ - kontrahent NIP
 
 * id: druga kolumna
 * typ: sprzedaż towarów ('T') lub usług ('U')
-* id,typ,konto,stanowisko
 
+***Struktura pliku
+id,typ,konto,stanowisko
 ```txt
 FA;U,702-100,1 
 EM;T;730-100,2
