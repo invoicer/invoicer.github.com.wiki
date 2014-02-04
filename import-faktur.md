@@ -11,21 +11,21 @@ _NIPK_ - kontrahent NIP
 ```
 * ustawienie kont: z **dane dla FK** pobierane jest konto rozrachunków oraz konta magazynu 1 
 
-## format XML
-### format RAKS_R3 
-### format Subiekt tag:`FormattedAreaPair`
+## Format XML
+### Format RAKS_R3 
+### Format Subiekt tag:`FormattedAreaPair`
 
 
-
-## format FPP (Comarch F++)
-
-> 48333,"FA","11/01/03","11/01/03","","FA/1/2011","",2,0,1,1,0,
->"PROFEREM","Madar Sp. z o.o.","","ul. Wspólna 8","32-300","Zabrze",
->"PL637-010-30-72","",0,0,0,"SK","S ",0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,"",0.00,0.00,0,3,
->"11/02/02",3389.88,0.00,0,0,2194.250000,0.00,0.00,0.00,"JC",0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0,23.00,2756.00,633.88
+## Format FPP (Comarch F++)
+```
+48333,"FA","11/01/03","11/01/03","","FA/1/2011","",2,0,1,1,0,
+"PROFEREM","Madar Sp. z o.o.","","ul. Wspólna 8","32-300","Zabrze",
+"PL637-010-30-72","",0,0,0,"SK","S ",0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,"",0.00,0.00,0,3,
+"11/02/02",3389.88,0.00,0,0,2194.250000,0.00,0.00,0.00,"JC",0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0,23.00,2756.00,633.88
+```
 
 ###Konfiguracja kont w pliku csvkonta.txt 
-opis pól: 
+PRZYKŁAD csvkonta.txt 
 ```
 VH;;700-0700-2000;6
 VR;;;4
@@ -39,6 +39,7 @@ OFK;;310;5;KPZ
 id,typ,konto,stanowisko
 * id: druga kolumna
 * typ: sprzedaż towarów ('T') lub usług ('U')
+PRZUKŁAD:
 ```txt
 FA;U,702-100,1 
 EM;T;730-100,2
