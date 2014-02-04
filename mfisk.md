@@ -45,5 +45,5 @@ mfisk.exe HTTP http://94.23.59.221:8001 drukarka
 * nrCOM - oznacza COM1, COM2 itp
 * nrKASY - oznacza numer mfisk wybrany w konfiguracji
 
-
+***
 Więcej informacji: [Informacje o mfisk'u: ](http://emadar.com/fpc/mxweb.htm)
