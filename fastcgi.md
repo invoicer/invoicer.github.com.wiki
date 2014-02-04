@@ -23,11 +23,6 @@ proxy.server = ( "/proxy/" =>
 )
 ```
 
-## read proxy.txt for more info w katalogu proxy
-proxy.debug = 1
-proxy.server = ( "/proxy/" =>
-( "localhost" =>
-
 *        Konfiguracja serwera Apache
 *        Skrypt uruchomienia programu 
 
