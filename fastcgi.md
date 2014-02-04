@@ -23,6 +23,7 @@ proxy.server = ( "/proxy/" =>
 )
 ```
 
+
 *        Konfiguracja serwera Apache
 
 Integracja programu mobilnego z serwerem Apache umożliwia działanie programu na porcie 80. Rozwiązanie to jest wykonane w oparciu o fcgi. Należy wpierw odpowiednio skonfigurować serwer Apache tzn. dopisać do pliku konfiguracyjnego Apache w katalogu \etc\apache\vhosts.d\plik.conf niżej prezentowany fragment tekstu. 
@@ -35,6 +36,7 @@ Dopisać rekord:
 FastCgiExternalServer /var/www/invoicer.pl/htdocs/mobile -host 127.0.0.1:2000
 <"/VirtualHost"> 
 ```
+Skonfigurowany w ten sposób serwer umożliwia wykorzystywanie programu na porcie 80. Dostęp do programu jest możliwy po wpisaniu w przeglądarce adresu strony i http://www.adres-strony.pl/**mobile**. 
 *        Skrypt uruchomienia programu 
 
 ###    Uruchamianie programu jako samodzielny program HTTP
