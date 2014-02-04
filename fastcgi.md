@@ -36,7 +36,7 @@ Dopisać rekord:
 FastCgiExternalServer /var/www/invoicer.pl/htdocs/mobile -host 127.0.0.1:2000
 <"/VirtualHost"> 
 ```
-Skonfigurowany w ten sposób serwer umożliwia wykorzystywanie programu na porcie 80. Dostęp do programu jest możliwy po wpisaniu w przeglądarce adresu strony i http://www.adres-strony.pl/**mobile**. 
+Skonfigurowany w ten sposób serwer umożliwia wykorzystywanie programu na porcie 80. Dostęp do programu jest możliwy po wpisaniu w przeglądarce adresu strony i `http://www.adres-strony.pl/**mobile**`. 
 *        Skrypt uruchomienia programu 
 
 ###    Uruchamianie programu jako samodzielny program HTTP
