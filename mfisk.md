@@ -39,6 +39,7 @@ mfisk.exe HTTP http://94.23.59.221:8001 drukarka
 1. Program mfisk należy na komputerze, do którego podłączone jest urządzenie.
 1. Skrót z wywołaniem należy wgrać do autostartu.
 1. Użyte symbole:
+```
 Symbol  | Opis
 ------------- | -------------
 adresIP | oznacza adres, na którym uruchomiony jest madarmobile
@@ -46,6 +47,6 @@ RodzajDRUK | moze przyjac nazwy: ELZAB, POSNET, ELEMIS;
 nrCOM | oznacza COM1, COM2 itp
 nrKASY | oznacza numer mfisk wybrany w konfiguracji
 ------------- | -------------
-
+```
 ***
 Więcej informacji: [Informacje o mfisk'u: ](http://emadar.com/fpc/mxweb.htm)
