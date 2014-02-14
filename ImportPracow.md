@@ -38,8 +38,10 @@ NRKONTA   	 jw
 BANK
 NRKOMP    	 nr pracownika
 NREWID    	 "
+
+Przykład:
 <table border="1"><tr>
-<td>Imię	<td>Nazwisko</td>	<td>Imie2</td>	<td>Data urodzenia</td>	<td>NIP</td>	<td>PESEL</td>	<td>ulica</td>	<td>ulicanr</td>	<td>ulicamieszk</td>	<td>Kod</td> <td>Miejscowosc</td>	<td>Telefon</td>	<td>Konto</td>
+<td>Imie	<td>Nazwisko</td>	<td>Imie2</td>	<td>Data urodzenia</td>	<td>NIP</td>	<td>PESEL</td>	<td>ulica</td>	<td>ulicanr</td>	<td>ulicamieszk</td>	<td>Kod</td> <td>Miejscowosc</td>	<td>Telefon</td>	<td>Konto</td>
 </tr><tr><td>ANNA</td>	<td>NOWAKOWSKA</td>	<td>MARIA</td>	<td>20-02-1981</td>	<td>6482222222</td>	<td>81022017645</td>	<td>Jasna</td>	<td>20</td>	<td>3</td>	<td>44-268</td>	<td>ZABRZE</td>	<td>880676767</td>	<td>6810503333999900002222</td>
 </tr></table>
 ***
