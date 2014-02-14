@@ -32,9 +32,13 @@ KODUBEZPIECZENIA
 KASACHORYCH
 POWIAT
 GMINA
-POCZTA
+<b>POCZTA</b>
 KONTO     	- nr konta rachunku bankowego
 NRKONTA   	 jw
 BANK
 NRKOMP    	 nr pracownika
 NREWID    	 "
+
+***
+
+***
