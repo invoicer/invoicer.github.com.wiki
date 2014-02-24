@@ -3,6 +3,9 @@ Program `mfisk.exe` pozwala na współpracę programu "w chmurze" z urządzeniam
 ### Instalacja i konfiguracja programu mfisk.exe
 Aby możliwy był wydruk paragonu fiskalnego z programu "w chmurze" należy:
 1. Pobrać program [mfisk.exe](http://emadar.eu/demo/mfisk.exe) na komputer, do którego podłączone jest urządzenie. Pobrany program należy umieścić np. w folderze 
+```
+C:/mfisk/
+```
 
 ### Podłączenie bez konfiguracji drukarki
 ```
