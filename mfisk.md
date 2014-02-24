@@ -1,4 +1,6 @@
-Program `mfisk.exe` pozwala na współpracę programu "w chmurze" z urządzeniami podłączonymi lokalnie do komputerów. 
+Program `mfisk.exe` pozwala na współpracę programu "w chmurze" z urządzeniami podłączonymi lokalnie do komputerów. Głównym zastosowaniem mfisk.exe jest umożliwienie wydruku paragonów fiskalnych z programu przeglądarkowego. Drukarki fiskalane posiadające homologację do pracy w Polsce stosują port RS-232 jako główne medium komunikacyjne. Porty USB są skonfigurowane w ten sposób, że w systemie są widoczne jako RS-232 (wirtualne porty szeregowe). Przeglądarki internetowe do komunikacji korzystają z protokołu HTTP, który nie obsługuje portów RS oraz USB. Z tego powodu obsługa urządzeń podłączonych do komputera za pomocą portów RS zdalnie za pomocą przeglądarki obecnie nie jest możliwa. 
+
+
 
 ### Podłączenie bez konfiguracji drukarki
 ```
@@ -8,14 +10,14 @@ Rodzaj drukarki fiskalnej i nr portu wybrac w opcji **konfiguracja**.
 
 ### Podłączenie drukarki fiskalnej 
 ```
-mfisk HTTP http://94.23.59.221:8001/ RodzajDRUK nrCOM
+mfisk HTTP https://madar7.pl:8001/ RodzajDRUK nrCOM
 ```
 
 Przykłady:
 ```
-mfisk HTTP http://94.23.59.221:8001/ ELZAB COM1
-mfisk HTTP http://94.23.59.221:8001/ POSNET COM2
-mfisk HTTP http://94.23.59.221:8001/ ELEMIS COM3
+mfisk HTTP https://madar7.pl:8001/ ELZAB COM1
+mfisk HTTP https://madar7.pl:8001/ POSNET COM2
+mfisk HTTP https://madar7.pl:8001/ ELEMIS COM3
 ```
 
 ### Zdalne uruchomienie odczytu z kas fiskalnych
@@ -24,7 +26,7 @@ mfisk HTTP adresIP @nrKASY
 ```
 Przykład:
 ```
-mfisk.exe HTTP http://94.23.59.221:8001 @2
+mfisk.exe HTTP https://madar7.pl:8001 @2
 ```
 ### Zdalne uruchomienie drukarki metek
 ```
@@ -32,7 +34,7 @@ mfisk HTTP adresIP drukarka
 ```
 Przykład:
 ```
-mfisk.exe HTTP http://94.23.59.221:8001 drukarka
+mfisk.exe HTTP https://madar7.pl:8001 drukarka
 ```
 
 ## UWAGI: 
