@@ -5,9 +5,10 @@ Aby możliwy był wydruk paragonu fiskalnego z programu "w chmurze" należy:
 
 1. Pobrać program [mfisk.exe](http://emadar.eu/demo/mfisk.exe) na komputer, do którego podłączone jest urządzenie. Pobrany program należy umieścić np. w folderze`C:\mfisk\`.
 
-1. Należy utworzyć skrót do programu `mfisk.exe`. Następnie utworzony skrót należy wyedytować (PPM - Właściwości) i w polu Element docelowy zmienić wpis `C:\mfisk\mfisk.exe` na `C:\mfisk\mfisk.exe HTTP https://madar7.pl:8001` gdzie `https://madar7.pl:8001` jest adresem pod którym użytkownik loguje się do systemu.
+1. Należy utworzyć skrót do programu `mfisk.exe`. Następnie utworzony skrót należy wyedytować (_PPM - Właściwości_) i w polu _Element docelowy_ zmienić wpis `C:\mfisk\mfisk.exe` na `C:\mfisk\mfisk.exe HTTP https://madar7.pl:8001` gdzie `https://madar7.pl:8001` jest adresem pod którym użytkownik loguje się do systemu.
 
-1. Następnie należy uruchomić program `mfisk.exe` z utworzonego wcześniej skrótu. Uwaga! Sugeruje się dodanie utworzonego skrótu do autostartu systemu operacyjnego aby po każdym uruchomieniu systemu nie trzeba było pamiętać o uruchamianiu do ręcznie.
+1. Następnie należy uruchomić program `mfisk.exe` **z utworzonego wcześniej skrótu**. 
+Uwaga! Sugeruje się dodanie utworzonego skrótu do autostartu systemu operacyjnego gdyż aby możliwe było drukowanie paragonów fiskalnych program musi być uruchomiony z utworzonego skrótu.
 
 ### Podłączenie bez konfiguracji drukarki
 ```
