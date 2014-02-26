@@ -11,6 +11,11 @@ Aby możliwy był wydruk paragonu fiskalnego z programu "w chmurze" należy:
 
 **Uwaga!** Sugeruje się dodanie utworzonego skrótu, do autostartu systemu operacyjnego, gdyż aby możliwe było drukowanie paragonów fiskalnych program musi być uruchomiony z utworzonego skrótu.
 
+### Wykorzystanie programu mfisk
+```
+mfisk ?
+```
+
 ### Podłączenie bez konfiguracji drukarki
 ```
 mfisk HTTP adresIP
