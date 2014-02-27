@@ -12,6 +12,12 @@ cURL obsługuje m.in. HTTP, HTTPS, FTP, SFTP, FTPS, TFTP, SCP, Telnet, certyfika
 ## Przykład umieszczenia FA w bazie faktur elektronicznych
 `curl --data-binary @FPROF18.pdf http://127.0.0.1:8001/import.htm?name=EWA;pass=3Jy4ny1Z2Cmm6dRIrklcMA==;docum=INVOICE;file=FPROF18.pdf`
 
+* import.htm?
+* name=EWA;
+* pass=3Jy4ny1Z2Cmm6dRIrklcMA==;
+* docum=INVOICE;
+* file=FPROF18.pdf
+
 ## przykład zapytania curl w PHP
 
 ```perl
