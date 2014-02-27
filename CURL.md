@@ -11,6 +11,9 @@ plik można testowo wysłać przy pomocy komendy [CURL](http://curl.haxx.se)
 * `http:...`         URL docelowy (zawiera paramatry webapi)
 * `-k`              pozwala na testy _https_ dla niezaufanego łącza
 
+### przykład umieszczenia FA Elektronicznej w bazie
+'''curl --data-binary @FPROF18.pdf http://127.0.0.1:8001/import.htm?name=EW [^]
+A;pass=3Jy4ny1Z2Cmm6dRIrklcMA==;docum=INVOICE;file=FPROF18.pdf
 ### przykład zapytania curl w PHP
 
 ```perl
