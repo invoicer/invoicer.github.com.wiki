@@ -1,4 +1,7 @@
-testowe wysyłanie
+Za pomocą cURL możliwe jest wysyłanie zapytań HTTP, w tym pobieranie z serwerów stron i plików, a także wysyłanie treści formularzy. 
+cURL obsługuje m.in. HTTP, HTTPS, FTP, SFTP, FTPS, TFTP, SCP, Telnet, certyfikaty HTTPS, ciasteczka, upload FTP.
+
+Biblioteka cURL udostępniana jest na licencji MIT.testowe wysyłanie
 
 plik można testowo wysłać przy pomocy komendy `CURL` (http://curl.haxx.se)
 
