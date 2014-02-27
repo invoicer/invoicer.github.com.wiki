@@ -16,7 +16,7 @@ Struktura adresu:
 * `http://127.0.0.1:8001/` numer IP
 * `import.htm?` polecenie
 * `name=EWA;` login użytkownika (istniejące w systemie w opcji <użytkownik>)
-* `pass=3Jy4ny1Z2Cmm6dRIrklcMA==;` hasło użytkownika, widoczne w opcji <użytkownik> [dashboard] pole: "autopassword"
+* `pass=3Jy4ny1Z2Cmm6dRIrklcMA==;` hasło użytkownika, widoczne w opcji <użytkownik> /dashboard/ pole: "autopassword"
 * `docum=INVOICE;` rodzaj operacji - w tym przypadku zapisanie w module <faktury elektroniczne>
 * `file=FPROF18.pdf` nazwa pliku
 
