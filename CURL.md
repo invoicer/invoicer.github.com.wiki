@@ -1,6 +1,6 @@
 testowe wysyłanie
 
-plik można testowo wysłać przy pomocy komendy [CURL](http://curl.haxx.se)
+plik można testowo wysłać przy pomocy komendy `CURL` (http://curl.haxx.se)
 
 `curl --data-binary @vat001.txt http://127.0.0.1:8002/import.htm?name=JAKUB;pass=gZNe40n5cJSCzieB3BPMIg==;docum=VAT;file=vat001.fpp`  
 
@@ -11,10 +11,10 @@ plik można testowo wysłać przy pomocy komendy [CURL](http://curl.haxx.se)
 * `http:...`         URL docelowy (zawiera paramatry webapi)
 * `-k`              pozwala na testy _https_ dla niezaufanego łącza
 
-### przykład umieszczenia FA Elektronicznej w bazie
+## Przykład umieszczenia FA Elektronicznej w bazie
 `curl --data-binary @FPROF18.pdf http://127.0.0.1:8001/import.htm?name=EWA;pass=3Jy4ny1Z2Cmm6dRIrklcMA==;docum=INVOICE;file=FPROF18.pdf`
 
-### przykład zapytania curl w PHP
+## przykład zapytania curl w PHP
 
 ```perl
 $url = 'https://127.0.0.1:8001/import.htm?name=USER;pass=kKN5ME1yY0xdtOOiWGg==;docum=ORDER;file=ORDER1.xml'; 
