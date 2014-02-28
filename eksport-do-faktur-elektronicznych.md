@@ -1,3 +1,5 @@
+Powrót do: [[webapi]] 
+
 `http://127.0.0.1:8001/import.htm?name=EWA;pass=3Jy4ny1Z2Cmm6dRIrklcMA==;docum=INVOICE;file=FPROF18.pdf FPROF18.pdf`
 
 Struktura adresu i znaczenie parametrów webAPI: 
