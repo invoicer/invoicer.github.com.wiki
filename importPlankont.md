@@ -6,6 +6,7 @@ Import z pliku _csv_, pola rozdzielone tabulatorem ([przykład](https://github.c
 > numer, nazwa
 
 ```txt
+numer     nazwa
 100     Kasa
 101     Bank
 ```
