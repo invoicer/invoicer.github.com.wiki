@@ -14,12 +14,11 @@ import katalogu towarów ma dwa zadania
   Po wczytaniu można dokonać zmian w cenniku (dopuszczalna jest również zmiana grupy), następnie zapisujemy arkusz w formacie _'CSV'_ i importujemy do katalogu. 
 przykładowy plik
 ```
-`KODMADAR	INDEX	JM	cena  1	GRUPA	`
-`961	0C-7702-1010		0,00		`
-`725	0C-1101-0911		0,00		`
-`777	0C-1115-1207		0,00		`
-`809	0C-A088-0507		100,00		`
-
+KODMADAR	INDEX	JM	cena  1	GRUPA	
+961	0C-7702-1010		0,00		
+725	0C-1101-0911		0,00		
+777	0C-1115-1207		0,00		
+809	0C-A088-0507		100,00		
 ```
  
 
