@@ -8,6 +8,7 @@ MIEJSCOWOS
 KRAJ                
 ULICA              
 ### Nazwy pól dla importu z EXCELA  i TXT- format XLS
+```txt
 NAZWISKO             
 IMIE                	
 IMIE1                	
@@ -38,7 +39,7 @@ NRKONTA   	 jw
 BANK
 NRKOMP    	 nr pracownika
 NREWID    	 "
-
+```
 Przykład:
 <table border="1"><tr>
 <td>Imie	<td>Nazwisko</td>	<td>Imie2</td>	<td>Data urodzenia</td>	<td>NIP</td>	<td>PESEL</td>	<td>Ulica</td>	<td>Ulicanr</td>	<td>Ulicamieszk</td>	<td>Kod</td> <td>Miejscowosc</td>	<td>Telefon</td>	<td>Konto</td>
