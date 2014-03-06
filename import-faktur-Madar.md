@@ -51,3 +51,6 @@ KNIP	642-000-00-77
 
 
 ```
+UWAGI
+* `TYP` określa rodzaj rejestru - priorytetowe jeśli w szablonie wybrany
+* `SZABLON` jest identyfikowany po nazwie; jeśli nie ma linii z polem TYP - stamtąd pobierany rodzaj dokuemntu
