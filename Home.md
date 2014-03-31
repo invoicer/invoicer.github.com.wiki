@@ -17,8 +17,8 @@ Opis zasady importów i eksportów:
 [[http://invoicer.blogspot.com/2013/09/madar-importy-i-eksporty-danych.html]]
 
 ### Import danych
-## Importy jednorazowe
-## Importy cykliczne
+#### Importy jednorazowe
+#### Importy cykliczne
 
 ### Eksport danych
 ## Eksporty jednorazowe
