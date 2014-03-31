@@ -1,4 +1,3 @@
-Zagadnienia tematycznie:
 ## Instalacja
 * [[RCP]]
 * [[UBUNTU]]
