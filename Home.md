@@ -39,12 +39,6 @@ Importy cykliczne to takie, które wykonywane są w określonych odstępach czas
 Eksporty jednorazowe to takie, które wykonuje się jeden raz (np. eksport danych celem archiwizacji).
 #### Eksporty cykliczne
 Eksporty cykliczne to takie, które wykonywane są w określonych odstępach czasu - najczęściej wykonywane przy współpracy dwóch różnych systemów.
-* [[import danych]]
-* [[export danych]]
-* [[import faktur]]  (rejestry VAT)
-* [[import faktur towarowych]] - w magazynie, z pozycjami towarowymi
-* [[webAPI]]
-* [[sklep-internetowy]]
 
 ### Mfisk
 * [[mfisk]] -  współpraca programu "w chmurze" z urządzeniami podłączonymi lokalnie do komputerów
