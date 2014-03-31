@@ -20,14 +20,14 @@ Opis zasady importów i eksportów:
 #### Importy jednorazowe
 Importy jednorazowe to takie, które wykonuje się jeden raz - najczęściej przy rozpoczynaniu pracy z programami Madar (np. import katalogu kontrahentów z innego systemu).
 * [import planu kont](importPlankont)
-* [katalogu towarów](katalog-towarów)
-* [Importowanie pracowników] (ImportPracow)
-* [import kontrahentów](import kontrahentów)
+* [import katalogu towarów](katalog-towarów)
+* [import bazy pracowników] (ImportPracow)
+* [import bazy kontrahentów](import kontrahentów)
 
 #### Importy cykliczne
 Importy cykliczne to takie, które wykonywane są w określonych odstępach czasu - najczęściej wykonywane przy współpracy dwóch różnych systemów.
 * [import dokumentów PK](importpk)
-* [importowanie raportów kasowych](importkasa)
+* [import raportów kasowych](importkasa)
 * [import faktur](import faktur)
 * [import stanów magazynowych do remanentu](import stanow)
 * [import zamówień](import zamówień)
