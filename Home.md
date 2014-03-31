@@ -1,12 +1,15 @@
 Zagadnienia tematycznie:
-### Instalacja
-* [[instalacja]]
-
-* [[webAPI]]
-* [[sklep-internetowy]]
-
-Projekt ze skryptami:
-[[https://github.com/invoicer/watchdog]]
+## Instalacja
+* [[RCP]]
+* [[UBUNTU]]
+* [[mobile_uruchamianie]]
+* [[madar_mobile_start]]
+* [[madar_mobile_stop]]
+* [[watchdog]]
+* [integracja z serwerem HTTP (Apache)](fastcgi)
+* [podłączenie drukarki fiskalnej](drukarka-fiskalna)
+* [transmisje z kasy fiskalnej](kasa-fiskalna)
+* [CPAU - bezpieczna instalacja](cpau)
 
 ## Importy i eksporty
 Opis zasady importów i eksportów:
@@ -35,6 +38,13 @@ Importy cykliczne to takie, które wykonywane są w określonych odstępach czas
 Eksporty jednorazowe to takie, które wykonuje się jeden raz (np. eksport danych celem archiwizacji).
 #### Eksporty cykliczne
 Eksporty cykliczne to takie, które wykonywane są w określonych odstępach czasu - najczęściej wykonywane przy współpracy dwóch różnych systemów.
+
+## Inne
+* [[webAPI]]
+* [[sklep-internetowy]]
+
+Projekt ze skryptami:
+[[https://github.com/invoicer/watchdog]]
 
 ### Mfisk
 * [[mfisk]] -  współpraca programu "w chmurze" z urządzeniami podłączonymi lokalnie do komputerów
