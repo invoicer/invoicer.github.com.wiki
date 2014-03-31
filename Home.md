@@ -29,6 +29,7 @@ Importy cykliczne to takie, które wykonywane są w określonych odstępach czas
 * [import dokumentów PK](importpk)
 * [import raportów kasowych](importkasa)
 * [import faktur](import faktur)  (rejestry VAT)
+* [[import faktur towarowych]] (w magazynie, z pozycjami towarowymi)
 * [import stanów magazynowych do remanentu](import stanow)
 * [import zamówień](import zamówień)
 * [import środków trwałych](importsrtrw)
