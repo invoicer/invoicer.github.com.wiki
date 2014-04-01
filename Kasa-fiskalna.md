@@ -22,7 +22,8 @@ Wywołanie programu mfisk z parametrami:
 
 > nrKASY - numer mfisk wybrany w konfiguracji
 
-
+## Konfiguracja programu Madar Mobile
+W opcji **administracja - konfiguracja** zakładka **inne**
 Przykład:
 
 `mfisk.exe HTTP http://77.253.228.169 @2+`
