@@ -21,8 +21,8 @@ mfisk ?
 1. [Zdalne uruchomienie drukarki metek](Drukarka metek)
 
 ***
-## UWAGI: 
-
+### Składnia: 
+mfisk HTTP adresIP [RodzajDRUK] [nrCOM] [nrKASY]
 
 Użyte symbole:
 ```
