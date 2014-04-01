@@ -18,11 +18,9 @@ Wywołanie programu mfisk z parametrami:
 
 `mfisk HTTP adresIP @nrKASY`
 
-gdzie:
+> adresIP - adres, na którym uruchomiony jest madarmobile 
 
-adresIP - adres, na którym uruchomiony jest madarmobile 
-
-nrKASY - numer mfisk wybrany w konfiguracji
+> nrKASY - numer mfisk wybrany w konfiguracji
 
 
 Przykład:
