@@ -1,6 +1,6 @@
 Na komputerze, do którego podłączone jest urządzenie, wgrać w osobnym katalogu pliki:
 ### Instalacja na komputerze
-1. [mfisk.exe](http://emadar.eu/demo/mfisk.exe)
+1. [mfisk.exe](mfisk)
 1. WinIP.dll 
 1. konfig.txt 
 
