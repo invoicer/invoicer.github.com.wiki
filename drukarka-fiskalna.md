@@ -1,7 +1,7 @@
 Serwer drukarki fiskalnej [tutorial](http://emadar.com/fpc/mxweb.htm)
 
 
-Program [mfisk](mfisk.exe) należy zainstalować na komputerze z podłączoną drukarką fiskalną
+Program [mfisk](mfisk) należy zainstalować na komputerze z podłączoną drukarką fiskalną
 
 ### Podłączenie bez konfiguracji drukarki
 ```
