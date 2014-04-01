@@ -22,7 +22,9 @@ mfisk ?
 
 ***
 ### Składnia: 
+```
 mfisk HTTP adresIP [RodzajDRUK] [nrCOM] [nrKASY]
+```
 
 Użyte symbole:
 ```
