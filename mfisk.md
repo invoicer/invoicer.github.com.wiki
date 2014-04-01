@@ -17,28 +17,8 @@ mfisk ?
 ```
 ## Zastosowania
 1. [Uruchomienie drukarki fiskalnej](drukarka fiskalna)
-1. [Zdalne uruchomienie odczytu z kas fiskalnych](Kasa fiskalne)
+1. [Zdalne uruchomienie odczytu z kas fiskalnych](Kasa fiskalna)
+1. [Zdalne uruchomienie drukarki metek](Drukarka metek)
 
-
-### Zdalne uruchomienie drukarki metek
-```
-mfisk HTTP adresIP drukarka 
-```
-Przykład:
-```
-mfisk.exe HTTP https://madar7.pl:8001 drukarka
-```
-
-## UWAGI: 
-Użyte symbole:
-```
-Symbol     | Opis
----------- | -------------
-adresIP    | oznacza adres, na którym uruchomiony jest madarmobile
-RodzajDRUK | moze przyjac nazwy: ELZAB, POSNET, ELEMIS;
-nrCOM      | oznacza COM1, COM2 itp
-nrKASY     | oznacza numer mfisk wybrany w konfiguracji
------------| -------------
-```
 ***
 Więcej informacji: [Informacje o mfisk'u: ](http://emadar.com/fpc/mxweb.htm)
