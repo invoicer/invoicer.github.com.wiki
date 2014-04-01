@@ -3,10 +3,9 @@ Na komputerze, do którego podłączone jest urządzenie, wgrać w osobnym katal
 ### [mfisk.exe](http://emadar.eu/demo/mfisk.exe)
 
 ### konfig.txt 
-
-`$18	COM10:19200:MUX0:1	5	Elzab`
-
-`$17	COM8:19200:MUX0:1	5	Elzab`
+Przykład:
+`$18	COM10:19200:MUX0:1	5	Elzab
+$17	COM8:19200:MUX0:1	5	Elzab`
 
 ### WinIP.dll 
 ***
