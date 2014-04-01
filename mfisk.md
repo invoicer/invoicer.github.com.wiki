@@ -15,7 +15,8 @@ Aby możliwy był wydruk paragonu fiskalnego z programu "w chmurze" należy:
 ```
 mfisk ?
 ```
-
+## Zastosowania
+1. [Uruchomienie drukarki fiskalnej](drukarka-fiskalna)
 
 
 ### Zdalne uruchomienie odczytu z kas fiskalnych
