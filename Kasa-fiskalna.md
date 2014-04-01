@@ -1,5 +1,5 @@
 Na komputerze, do którego podłączone jest urządzenie, wgrać w osobnym katalogu programy:
-
+## Instalacja na komputerze
 1. [mfisk.exe](http://emadar.eu/demo/mfisk.exe)
 1. WinIP.dll 
 1. konfig.txt 
@@ -13,7 +13,7 @@ $17	COM8:19200:MUX0:1	5	Elzab
 
 > kasa nr 17 na porcie COM8
 
-***
+## Wywołanie
 Wywołanie programu mfisk z parametrami:
 
 `mfisk HTTP adresIP @nrKASY`
