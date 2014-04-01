@@ -24,7 +24,8 @@ Wywołanie programu mfisk z parametrami:
 
 Przykład:
 
-`mfisk.exe HTTP http://77.253.228.169 @2+`
+`mfisk.exe HTTP http://77.253.228.169 @2`
 
 ### Konfiguracja programu Madar Mobile
 W opcji **administracja - konfiguracja** zakładka **inne**
+
