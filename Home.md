@@ -1,16 +1,8 @@
 ## Instalacja MadarMobile
 * [Instalacja programu na Linuksie](instalacja-linux)
 * [Instalacja programu na Windows](instalacja-windows)
-* [[RCP]]
-* [[UBUNTU]]
-* [[mobile_uruchamianie]]
-* [[madar_mobile_start]]
-* [[madar_mobile_stop]]
-* [[watchdog]]
-* [integracja z serwerem HTTP (Apache)](fastcgi)
-* [podłączenie drukarki fiskalnej](drukarka-fiskalna)
-* [transmisje z kasy fiskalnej](kasa-fiskalna)
-* [CPAU - bezpieczna instalacja](cpau)
+* [Podłączenie drukarki fiskalnej](drukarka-fiskalna)
+* [Transmisje z kasy fiskalnej](kasa-fiskalna)
 
 ## Importy i eksporty
 Opis zasady importów i eksportów:
