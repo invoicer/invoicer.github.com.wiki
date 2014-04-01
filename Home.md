@@ -1,4 +1,5 @@
 ## Instalacja
+* [Instalacja MadarMobile na Linuksie](instalacja-linux)
 * [[RCP]]
 * [[UBUNTU]]
 * [[mobile_uruchamianie]]
