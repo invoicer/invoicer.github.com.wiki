@@ -1,5 +1,6 @@
-## Instalacja
-* [Instalacja MadarMobile na Linuksie](instalacja-linux)
+## Instalacja MadarMobile
+* [Instalacja programu na Linuksie](instalacja-linux)
+* [Instalacja programu na Windows](instalacja-windows)
 * [[RCP]]
 * [[UBUNTU]]
 * [[mobile_uruchamianie]]
