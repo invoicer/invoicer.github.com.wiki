@@ -10,9 +10,7 @@ $18	COM10:19200:MUX0:1	5	Elzab
 $17	COM8:19200:MUX0:1	5	Elzab
 ```
 > kasa nr 18 na porcie COM10
-
 > kasa nr 17 na porcie COM8
-
 
 ***
 Wywołanie programu mfisk z parametrami:
