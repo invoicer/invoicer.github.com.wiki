@@ -4,16 +4,16 @@ Na komputerze, do którego podłączone jest urządzenie, wgrać w osobnym katal
 
 ### konfig.txt 
 
-$18	COM10:19200:MUX0:1	5	Elzab
+`$18	COM10:19200:MUX0:1	5	Elzab`
 
-$17	COM8:19200:MUX0:1	5	Elzab
+`$17	COM8:19200:MUX0:1	5	Elzab`
 
 ### WinIP.dll 
 ***
 
 Wywołanie programu mfisk z parametrami:
 
-mfisk HTTP adresIP @nrKASY
+`mfisk HTTP adresIP @nrKASY`
 
 gdzie:
 
@@ -24,4 +24,4 @@ nrKASY - numer mfisk wybrany w konfiguracji
 
 Przykład:
 
-mfisk.exe HTTP http://77.253.228.169 @2+
+`mfisk.exe HTTP http://77.253.228.169 @2+`
