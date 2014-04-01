@@ -16,17 +16,10 @@ Aby możliwy był wydruk paragonu fiskalnego z programu "w chmurze" należy:
 mfisk ?
 ```
 ## Zastosowania
-1. [Uruchomienie drukarki fiskalnej](drukarka-fiskalna)
+1. [Uruchomienie drukarki fiskalnej](drukarka fiskalna)
+1. [Zdalne uruchomienie odczytu z kas fiskalnych](Kasa fiskalne)
 
 
-### Zdalne uruchomienie odczytu z kas fiskalnych
-```
-mfisk HTTP adresIP @nrKASY
-```
-Przykład:
-```
-mfisk.exe HTTP https://madar7.pl:8001 @2
-```
 ### Zdalne uruchomienie drukarki metek
 ```
 mfisk HTTP adresIP drukarka 
