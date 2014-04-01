@@ -1,3 +1,7 @@
+### Należy wgrać program:
+
+[mfisk.exe](mfisk)
+
 ### Zdalne uruchomienie drukarki metek
 ```
 mfisk HTTP adresIP drukarka 
