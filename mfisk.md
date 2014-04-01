@@ -16,23 +16,7 @@ Aby możliwy był wydruk paragonu fiskalnego z programu "w chmurze" należy:
 mfisk ?
 ```
 
-### Podłączenie bez konfiguracji drukarki
-```
-mfisk HTTP adresIP
-```
-Rodzaj drukarki fiskalnej i nr portu wybrac w opcji **konfiguracja**.
 
-### Podłączenie drukarki fiskalnej 
-```
-mfisk HTTP https://madar7.pl:8001/ RodzajDRUK nrCOM
-```
-
-Przykłady:
-```
-mfisk HTTP https://madar7.pl:8001/ ELZAB COM1
-mfisk HTTP https://madar7.pl:8001/ POSNET COM2
-mfisk HTTP https://madar7.pl:8001/ ELEMIS COM3
-```
 
 ### Zdalne uruchomienie odczytu z kas fiskalnych
 ```
