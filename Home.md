@@ -3,6 +3,7 @@
 * [Instalacja programu na Windows](instalacja-windows)
 * [Podłączenie drukarki fiskalnej](drukarka-fiskalna)
 * [Transmisje z kasy fiskalnej](kasa-fiskalna)
+* [Współpraca z RCP](RCP)
 
 ## Importy i eksporty
 Opis zasady importów i eksportów:
