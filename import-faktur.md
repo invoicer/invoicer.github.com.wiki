@@ -1,14 +1,14 @@
 #Importowanie faktur do rejestrów VAT
 Możliwy do wykonania w opcji: **rejestry VAT - operacje**
 
-1. czytaj dysk - format natywny [Madar]
-1. czytaj Kamsoft - firmat dbf
-1. czytaj Comarch
-1. czytaj Rachmistrz
+1. **czytaj dysk** - format natywny [Madar]
+1. **czytaj Kamsoft** - firmat dbf
+1. **czytaj Comarch**
+1. **czytaj Rachmistrz**
 
-## Format natywny [Madar](import-faktur-madar)
+## 1. Format natywny [Madar](import-faktur-madar)
 
-## Format DBF (Kamsoft)
+## 2. Format DBF (Kamsoft)
 * importowane pola
 ```
 _nrf_ - numer
@@ -17,12 +17,7 @@ _NIPK_ - kontrahent NIP
 ```
 * ustawienie kont: z **dane dla FK** pobierane jest konto rozrachunków oraz konta magazynu 1 
 
-## Format XML
-### Format RAKS_R3 
-### Format Subiekt tag:`FormattedAreaPair`
-
-
-## Format FPP (Comarch F++)
+## 3. Format FPP (Comarch F++)
 PRZYKŁAD
 ```
 48333,"FA","11/01/03","11/01/03","","FA/1/2011","",2,0,1,1,0,
@@ -50,6 +45,11 @@ OF;;310;5;PZ
 OFK;;310;5;KPZ
 ```
 
+***
+
+## Format XML
+### Format RAKS_R3 
+### Format Subiekt tag:`FormattedAreaPair`
 
 #  sklep internetowy
 
