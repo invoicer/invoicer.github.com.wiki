@@ -1,5 +1,6 @@
 #Importowanie faktur do rejestrów VAT
 Możliwy do wykonania w opcji: **rejestry VAT - operacje**
+
 1. czytaj dysk - format natywny [Madar]
 1. czytaj Kamsoft - firmat dbf
 1. czytaj Comarch
