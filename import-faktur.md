@@ -51,8 +51,9 @@ OFK;;310;5;KPZ
 ### Format RAKS_R3 
 ### Format Subiekt tag:`FormattedAreaPair`
 
-#  sklep internetowy
+***
 
+## Automatyzacje
 
 komenda pobierania via HTTP (POST)
 `http://127.0.0.1:8001/import.htm?name=SKLEP;pass=IpyH3Cb+BgKWh22YDSU4Uw==;docum=VAT;file=31012012.fpp `
