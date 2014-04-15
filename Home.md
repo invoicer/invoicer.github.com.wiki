@@ -27,11 +27,8 @@ Importy cykliczne to takie, które wykonywane są w określonych odstępach czas
 * [import zamówień](import zamówień)
 * [import środków trwałych](importsrtrw)
 
-### Eksport danych [[export danych]]
-#### Eksporty jednorazowe
-Eksporty jednorazowe to takie, które wykonuje się jeden raz (np. eksport danych celem archiwizacji).
-#### Eksporty cykliczne
-Eksporty cykliczne to takie, które wykonywane są w określonych odstępach czasu - najczęściej wykonywane przy współpracy dwóch różnych systemów.
+### [Eksport danych|export danych]
+
 
 ## Inne
 * [[webAPI]]
