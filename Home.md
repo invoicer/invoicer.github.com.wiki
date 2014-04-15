@@ -27,8 +27,8 @@ Importy cykliczne to takie, które wykonywane są w określonych odstępach czas
 * [import zamówień](import zamówień)
 * [import środków trwałych](importsrtrw)
 
-### [Eksport danych|export danych]
-
+### Eksport danych export danych]
+[Eksporty](export danych)
 
 ## Inne
 * [[webAPI]]
