@@ -9,7 +9,7 @@
 Opis zasady importów i eksportów:
 [[http://invoicer.blogspot.com/2013/09/madar-importy-i-eksporty-danych.html]]
 
-### Import danych [[import danych]]
+### [Import danych] (import danych)
 #### Importy jednorazowe
 Importy jednorazowe to takie, które wykonuje się jeden raz - najczęściej przy rozpoczynaniu pracy z programami Madar (np. import katalogu kontrahentów z innego systemu).
 * [import planu kont](importPlankont)
