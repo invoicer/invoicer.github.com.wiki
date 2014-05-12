@@ -21,11 +21,12 @@ mfisk ?
 1. [Zdalne uruchomienie drukarki metek](Drukarka metek)
 
 ### Przydatne informacje:
-- orzykładowy wygląd pliku konfig.txt:
+- przykładowy wygląd pliku konfig.txt:
 ```
 $4	COM1:19200:MUX0:1	5	Elzab
 $9	COM3:19200:MUX0:1	5	Elzab
 ```
+- użyteczne programy, pliki DLL [na stronie internetowej Elzabu](http://www.elzab.com.pl/programy)
 
 ***
 ### Składnia: 
