@@ -20,6 +20,13 @@ mfisk ?
 1. [Zdalne uruchomienie odczytu z kas fiskalnych](Kasa fiskalna)
 1. [Zdalne uruchomienie drukarki metek](Drukarka metek)
 
+### Przydatne informacje:
+- orzykładowy wygląd pliku konfig.txt:
+`
+$4	COM1:19200:MUX0:1	5	Elzab
+$9	COM3:19200:MUX0:1	5	Elzab
+` 
+
 ***
 ### Składnia: 
 ```
