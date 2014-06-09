@@ -32,6 +32,7 @@ Importy cykliczne to takie, które wykonywane są w określonych odstępach czas
 ## Inne
 * [[webAPI]]
 * [[sklep-internetowy]]
+* [[prestashop]]
 
 Projekt ze skryptami:
 [[https://github.com/invoicer/watchdog]]
