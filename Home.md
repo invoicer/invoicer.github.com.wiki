@@ -38,4 +38,5 @@ Opis zasady importów i eksportów:
 * [[webAPI]]
 * [[sklep-internetowy]]
 * [[prestashop]]
+* [[siodemka]]
 
