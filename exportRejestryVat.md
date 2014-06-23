@@ -1,6 +1,7 @@
 eksportowanie rejestrów VAT
 
-każdy rejestr można zapisać w formacie TXT
+każdy rejestr można zapisać w formacie TXT: wystarczy wybrać rejestr do wydruku i zaznaczyć pole: 
+ ``zapisz TXT do pliku``
 
 ```TXT
 #REJESTR
