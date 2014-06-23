@@ -52,6 +52,11 @@ KNIP	642-000-00-77
 
 ```
 UWAGI
-* `TYP` określa rodzaj rejestru - priorytetowe jeśli w szablonie wybrany
-* `SZABLON` jest identyfikowany po nazwie; jeśli nie ma linii z polem `TYP` - stamtąd pobierany rodzaj dokumentu
+* `TYP` określa rodzaj rejestru - przykładowo:
++  [3] - koszty
++  [8] - usługi
++  [15] - PZ
++  [-34] - faktura VAT
++  [-55] - paragon
+* `SZABLON` jest identyfikowany po nazwie, definiuje rodzaj i nr stanowiska, jeśli nie ma linii z polem `TYP` - stamtąd pobierany rodzaj dokumentu
 * `DATAWZ`  data dostawy towaru przy FA sprzedaży
