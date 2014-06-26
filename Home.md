@@ -40,3 +40,4 @@ Opis zasady importów i eksportów:
 * [[prestashop]]
 * [[siodemka]]
 
+## [[Integracje]]
