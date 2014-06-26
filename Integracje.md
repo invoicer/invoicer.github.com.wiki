@@ -1,9 +1,12 @@
 ## Comarch EDI
-*  import zamówień XML
+* import zamówień XML
 * export zamówień XML
 * eksport faktur EDI
 * eksport korekt EDI
 * import faktur format FPP
+
+## Kamsoft
+* import faktur Zakupu
 
 
 ## Xsolve 
