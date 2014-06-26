@@ -16,6 +16,7 @@
 
 ## Castorama 
 * obsługa Comarch EDI
+
 ## Prestashop
 * eksport katalogu towarów
 * import zamówień
@@ -50,6 +51,7 @@
 
 ## Insert
 ** Import Rachmistrz
+
 ## RAKS
 * Import faktur
 ## WAPRO
