@@ -16,6 +16,9 @@
 * import faktur
 * web api
 
+## Virtual
+* import dostaw
+* import korekt
 
 ## Castorama 
 * obsługa Comarch EDI
