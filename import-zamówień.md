@@ -120,3 +120,11 @@ rozpoznawane kolumny:
 'ILOSC'
 'QUANTITY' 
 ```
+Przykład:
+<table border="1"><tr>
+<td>index</td><td> &nbsp </td>	<td>ilość</td>
+</tr><tr><td>4005394251222</td>	<td>Budyń waniliowy</td>	<td>25</td>	
+</tr><tr><td>6666736901091</td>	<td>Fasola czarna </td>	<td>68</td>	
+</tr><tr><td>4446736910284</td>	<td>Kasza gryczana biała </td>	<td>53</td>	
+</tr>
+</table>
