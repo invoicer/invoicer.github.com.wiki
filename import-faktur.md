@@ -7,12 +7,11 @@ Możliwy do wykonania w opcji: **rejestry VAT - operacje**
 1. **czytaj Rachmistrz**
 
 ## 1. Czytaj dysk
-1.CSV
+* CSV
 <table border="1"><tr>
-<td>index</td><td>  faktura_nr</td>	<td>klient nazwa</td> <td>ulica</td> <td>kod_pocztowy</td> <td>miejscowosc</td> <td>nip </td> <td> netto23 </td> <td> data_faktury </td> <td> termin_zapłaty </td>
-</tr><tr><td>4005394251222</td>	<td>Budyń waniliowy</td>	<td>25</td>	
-</tr><tr><td>6666736901091</td>	<td>Fasola czarna </td>	<td>68</td>	
-</tr><tr><td>4446736910284</td>	<td>Kasza gryczana biała </td>	<td>53</td>	
+<td>typ</td><td>  faktura_nr</td><td>klient nazwa</td> <td>ulica</td> <td>kod_pocztowy</td> <td>miejscowosc</td> <td>nip </td> <td> netto23 </td> <td> vat23 </td><td> data_faktury </td> <td> termin_zapłaty </td>
+</tr><tr><td>FV</td>	<td>589/14</td>	<td>Kowalczyk Sp. z o.o.</td><td>Jasna 987</td><td>44-100</td><td>Gliwice</td> <td>9874562514</td> <td>100</td><td>23</td><td>14.07.2014</td><td>21.07.2014</td>
+	
 </tr>
 </table>
 
