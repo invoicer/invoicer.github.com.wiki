@@ -1,12 +1,20 @@
 #Importowanie faktur do rejestrów VAT
 Możliwy do wykonania w opcji: **rejestry VAT - operacje**
 
-1. **czytaj dysk** - format natywny [Madar]
-1. **czytaj Kamsoft** - firmat dbf
+1. **czytaj dysk** - m.in.format natywny [Madar]
+1. **czytaj Kamsoft** - format dbf
 1. **czytaj Comarch**
 1. **czytaj Rachmistrz**
 
-## 1. Format natywny [Madar](import-faktur-madar)
+## 1. Czytaj dysk
+1.CSV
+<table border="1"><tr>
+<td>index</td><td>  faktura_nr</td>	<td>klient nazwa</td> <td>ulica</td> <td>kod_pocztowy</td> <td>miejscowosc</td> <td>nip </td> <td> netto23 </td> <td> data_faktury </td> <td> termin_zapłaty </td>
+</tr><tr><td>4005394251222</td>	<td>Budyń waniliowy</td>	<td>25</td>	
+</tr><tr><td>6666736901091</td>	<td>Fasola czarna </td>	<td>68</td>	
+</tr><tr><td>4446736910284</td>	<td>Kasza gryczana biała </td>	<td>53</td>	
+</tr>
+</table>
 
 ## 2. Format DBF (Kamsoft)
 * importowane pola
