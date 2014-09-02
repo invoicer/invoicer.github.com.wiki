@@ -31,6 +31,7 @@ na *.pem. Uruchomic Madar Mobile z parametrem:
 UWAGA. 
 * Na serwerze musi być zainstalowany pakiet OpenSSL.
 * Można ustanowić domenę dla wywołanego programu.
+
 ### Windows
 W katalogu, w którym znajduje sie madarmobile, tworzone są libeay32.dll i ssleay32.dll.
 
