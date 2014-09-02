@@ -1,4 +1,5 @@
 ## Instalacja 
+* [Instalacja MadarMobile](instalacja)
 * [Instalacja programu na Linuksie](instalacja-linux)
 * [Instalacja programu na Windows](instalacja-windows)
 * Skrypty nadzorujące: [[https://github.com/invoicer/watchdog]]
