@@ -35,3 +35,6 @@ UWAGA.
 ### Windows
 W katalogu, w którym znajduje sie madarmobile, tworzone są libeay32.dll i ssleay32.dll.
 
+## Uruchamianie
+Więcej: 
+[Uruchamianie programów Madar Mobile](http://madar.com.pl/kurs/index.htm?http&&&madar.com.pl/kurs/lekcja701.htm)
