@@ -1,11 +1,17 @@
-2.1 Czesc serwerowa
-2.1.1 Polecenie wywołania
-Program uruchamia sie poleceniem ./madar64.
-Mozliwe parametry:
--ssl praca na protokole https
--d uruchomienie w tle, jako demon
-PORT xxx uruchamiany na porcie innym niz 8001
-2.1.2 Uruchomienie jako demon
+# Część serwerowa
+## Polecenie wywołania
+Program uruchamia się poleceniami:
+1.Linux
+* ./madar64 (wersja 64-bit) 
+* ./madarmobile 
+1.Windows
+* madarmobile.exe
+
+### Możliwe parametry:
+* -ssl praca na protokole https
+* -d uruchomienie w tle, jako demon
+* PORT xxx uruchamiany na porcie innym niz 8001
+## Uruchomienie jako demon
 Demon (ang.) daemon – program lub proces, wykonywany wewnatrz srodowiska systemu operacyjnego,
 bez koniecznosci interakcji z uzytkownikiem.
 ./madar64 -d
