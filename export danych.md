@@ -32,7 +32,7 @@ w odpowiedzi otrzymujemy plik  wskazanego raportu
 w zależności od ustawień 
 
 
-= dashboard=
+## dashboard -
 automatyczny podgląd wskażników programu bez logowania
 
 `http://127.0.0.1:8001/dashboard.htm?name=AUTO;pass=Ip2HACb+B2KWh22Y4SU4Uw==;procedura=Q;`
