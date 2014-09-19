@@ -1,19 +1,18 @@
 Automatyczne eksporty danych
 
-= baza danych=
-** eksport kasy:  raporty -> dekretacja -> operacje -> zapisz dysk
+## baza danych
+* eksport kasy:  raporty -> dekretacja -> operacje -> zapisz dysk
+ 
+definicja [formatu] (importkasa)
 
-
- definicja [formatu] (importkasa)
-
-** rejestry vat: drukując rejestr zaznaczamy opcję _zapisz TXT do pliku_
+* rejestry vat: drukując rejestr zaznaczamy opcję _zapisz TXT do pliku_
 [format](exportRejestryVat)
 
-=  sklep internetowy=
+## sklep internetowy
 
 [tutorial](http://madar.com.pl/programy/programy.htm?http&&&madar.com.pl/mobile/madmobsklep.htm)
-# Przygotować raport - export magazyn stan
-# Przygotować użytkownika  ze zdalnym dostępem
+* Przygotować raport - export magazyn stan
+* Przygotować użytkownika  ze zdalnym dostępem
 
 komenda pobierania via HTTP
 
