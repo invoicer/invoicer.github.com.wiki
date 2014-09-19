@@ -35,6 +35,7 @@ Importy cykliczne to takie, które wykonywane są w określonych odstępach czas
 ## [Eksport danych] (export danych)
 Opis zasady importów i eksportów:
 [[http://invoicer.blogspot.com/2013/09/madar-importy-i-eksporty-danych.html]]
+* [eksport danych] (export danych)
 
 ## Inne
 * [[webAPI]]
