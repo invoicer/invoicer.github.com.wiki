@@ -8,6 +8,7 @@
 
 * [Podłączenie drukarki fiskalnej](drukarka-fiskalna)
 * [Transmisje z kasy fiskalnej](kasa-fiskalna)
+* [Podłączenie drukarki metek](Drukarka-metek)
 * [Współpraca z RCP](RCP)
 * [[mfisk]] -  współpraca programu "w chmurze" z urządzeniami podłączonymi lokalnie do komputerów
 
