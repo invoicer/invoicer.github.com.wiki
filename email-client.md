@@ -10,9 +10,8 @@ dymyślego klienta (Mail) `Mozilla Thunderbird` oraz ścieżki do (DLLPath): `mo
 
 # Zawartość rejestru
 ```txt
-    [HKEY_LOCAL_MACHINE\SOFTWARE\Clients\Mail]
-    @="Mozilla Thunderbird"
 
+[HKEY_LOCAL_MACHINE\SOFTWARE\Clients\Mail]@="Mozilla Thunderbird"
 
 
 [HKEY_LOCAL_MACHINE\SOFTWARE\Clients\Mail\Mozilla Thunderbird]
@@ -24,18 +23,10 @@ dymyślego klienta (Mail) `Mozilla Thunderbird` oraz ścieżki do (DLLPath): `mo
 ".eml"="ThunderbirdEML"
 ".wdseml"="ThunderbirdEML"
 
-[HKEY_LOCAL_MACHINE\SOFTWARE\Clients\Mail\Mozilla Thunderbird\Capabilities\StartMenu]
-"Mail"="Mozilla Thunderbird"
 
 
 
 
-
-
-
-[HKEY_LOCAL_MACHINE\SOFTWARE\Clients\Mail\Mozilla Thunderbird\Protocols\mailto\shell]
-
-[HKEY_LOCAL_MACHINE\SOFTWARE\Clients\Mail\Mozilla Thunderbird\Protocols\mailto\shell\open]
 
 [HKEY_LOCAL_MACHINE\SOFTWARE\Clients\Mail\Mozilla Thunderbird\Protocols\mailto\shell\open\command]
 @="\"S:\\ThunderBird\\App\\thunderbird\\thunderbird.exe\" -osint -compose \"%1\""
@@ -44,17 +35,6 @@ dymyślego klienta (Mail) `Mozilla Thunderbird` oraz ścieżki do (DLLPath): `mo
 [HKEY_LOCAL_MACHINE\SOFTWARE\Clients\Mail\Mozilla Thunderbird\shell\open\command]
 @="\"S:\\ThunderBird\\thunderbirdportable.exe\" -mail"
 
-[HKEY_LOCAL_MACHINE\SOFTWARE\Clients\Mail\Mozilla Thunderbird\shell\properties]
-@=" &Opcje programu Thunderbird"
-
-[HKEY_LOCAL_MACHINE\SOFTWARE\Clients\Mail\Mozilla Thunderbird\shell\properties\command]
-@="\"S:\\ThunderBird\\App\\thunderbird\\thunderbird.exe\" -options"
-
-[HKEY_LOCAL_MACHINE\SOFTWARE\Clients\Mail\Mozilla Thunderbird\shell\safemode]
-@=" Thunderbird - tryb awaryjny"
-
-[HKEY_LOCAL_MACHINE\SOFTWARE\Clients\Mail\Mozilla Thunderbird\shell\safemode\command]
-@="\"S:\\ThunderBird\\App\\thunderbird\\thunderbird.exe\" -safe-mode"
 
 [HKEY_LOCAL_MACHINE\SOFTWARE\Clients\Mail\Outlook Express]
 "DLLPath"=hex(2):25,00,50,00,72,00,6f,00,67,00,72,00,61,00,6d,00,46,00,69,00,\
@@ -72,5 +52,6 @@ dymyślego klienta (Mail) `Mozilla Thunderbird` oraz ścieżki do (DLLPath): `mo
 
 
 # Links
-[fix mapi error](http://www.ctimls.com/support/kb/error%20fixes/fix_mapi_error.htm)
-[mozmapi32](http://advancedfix.com/windows-dll-files/how-to-fix-mozmapi32_inuse-dll.html)
+* [fix mapi error](http://www.ctimls.com/support/kb/error%20fixes/fix_mapi_error.htm)
+* [mozmapi32](http://advancedfix.com/windows-dll-files/how-to-fix-mozmapi32_inuse-dll.html)
+* [word](http://mozillapl.org/forum/viewtopic.php?f=16&t=44782)
