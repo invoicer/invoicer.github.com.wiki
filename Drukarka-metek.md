@@ -1,3 +1,12 @@
+### Obsługa drukarek
+1. DataMax
+2. Eltron 
+3. Zebra
+4. Toshiba
+5. Brother
+
+
+
 ### Należy wgrać program:
 
 [mfisk.exe](mfisk)
