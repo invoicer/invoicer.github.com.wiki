@@ -2,6 +2,7 @@
 * [Instalacja MadarMobile](instalacja)
 * [Instalacja programu na Linuksie](instalacja-linux)
 * [Instalacja programu na Windows](instalacja-windows)
+
 * Skrypty nadzorujące: [[https://github.com/invoicer/watchdog]]
 
 ## Urządzenia
@@ -10,6 +11,7 @@
 * [Transmisje z kasy fiskalnej](kasa-fiskalna)
 * [Podłączenie drukarki metek](Drukarka-metek)
 * [Współpraca z RCP](RCP)
+* [Wysyłanie email](email client)
 * [[mfisk]] -  współpraca programu "w chmurze" z urządzeniami podłączonymi lokalnie do komputerów
 
 
@@ -37,10 +39,9 @@ Opis zasady importów i eksportów:
 [[http://invoicer.blogspot.com/2013/09/madar-importy-i-eksporty-danych.html]]
 * [eksport danych] (export danych)
 
-## Inne
+## Integracje
 * [[webAPI]]
 * [[sklep-internetowy]]
 * [[prestashop]]
 * [[siodemka]]
 
-## [[Integracje]]
