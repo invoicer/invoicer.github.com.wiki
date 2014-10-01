@@ -11,6 +11,9 @@ parametry:
 * **id** - IDMADAR - identyfikator dla zapytania
 * **format** - opcjonalnie dla raportów tekstowych konwersja do PDF
 
+* Raport _csv_ bazy kontrahentów  **CUSTOMERS**
+
+`http://127.0.0.1:8001/request.htm?name=EWA;pass=3Jy4ny1Z2Cmm6dRIrklcMA==;docum=CUSTOMERS`
 
 * Zapytanie o dane kontrahenta  **CUSTOMER**
 
