@@ -1,4 +1,4 @@
-#import raportów kasowych
+#[[import danych]] raportów kasowych
 Raporty kasowe i bankowe można zapisać w prostaci pliku TXT do ich automatycznego wczytania  do innej bazy.
 Funkcje **zapisz dysk** i *czytaj dysk** są dostępne w opcji _Dekretacja raportów kasowych -> operacje_
 Format tekstowy, poszczególne pola zapisane w postaci linii składających się z nazwy pola i jego wartości rozdzielonych tabulatorem. Poszczególne pozycje raportu rodzielone linią `@@`.
