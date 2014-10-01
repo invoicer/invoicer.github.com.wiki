@@ -15,9 +15,9 @@ parametry:
 
 `http://127.0.0.1:8001/request.htm?name=EWA;pass=3Jy4ny1Z2Cmm6dRIrklcMA==;docum=CUSTOMERS`
 
-* Zapytanie o dane kontrahenta  **CUSTOMER**
+* Zapytanie o dane kontrahenta  **CUSTOMER** w formacie `XML`
 
-`http://127.0.0.1:8001/request.htm?name=EWA;pass=3Jy4ny1Z2Cmm6dRIrklcMA==;docum=CUSTOMER;id=15`
+`http://127.0.0.1:8001/request.htm?name=EWA;pass=3Jy4ny1Z2Cmm6dRIrklcMA==;docum=CUSTOMER;id=15;format=XML`
 
 * Raport otwartych pozycji **CUSTOMEROPEN** w formacie `PDF`
 
