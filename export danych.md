@@ -1,4 +1,5 @@
-
+Opis zasady importów i eksportów:
+[[http://invoicer.blogspot.com/2013/09/madar-importy-i-eksporty-danych.html]]
 
 ## dokumenty
 * eksport kasy:  raporty -> dekretacja -> operacje -> zapisz dysk
@@ -47,4 +48,5 @@ parametry:
 w odpowiedzi otrzymujemy stronę  html
 w zależności od ustawień 
 
-
+## [[Import danych]]
+## [[Home]]
