@@ -17,7 +17,7 @@
 
 w ciele zapytania zawartość pliku pdf
 
-[[pobieranie danych kontrahenta]]
+[pobieranie danych kontrahenta](requests)
 `http://127.0.0.1:8001/request.htm?name=EWA;pass=3Jy4ny1Z2Cmm6dRIrklcMA==;docum=CUSTOMER;id=15`
 
 pobranie danych kontrahenta o IDMADAR=15
