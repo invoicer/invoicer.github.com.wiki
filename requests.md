@@ -9,12 +9,16 @@ parametry:
 * **pass** - pole autopassword w użytkowniku
 * **docum** - przedmiot zapytania
 * **id** - IDMADAR - identyfikator dla zapytania
+* **format** - opcjonalnie dla raportów tekstowych konwersja do PDF
 
 
-*Zapytanie o dane kontrahenta
+* Zapytanie o dane kontrahenta  **CUSTOMER**
 
 `http://127.0.0.1:8001/request.htm?name=EWA;pass=3Jy4ny1Z2Cmm6dRIrklcMA==;docum=CUSTOMER;id=15`
 
+* Raport otwartych pozycji **CUSTOMEROPEN** w formacie `PDF`
+
+`http://127.0.0.1:8001/request.htm?name=EWA;pass=3Jy4ny1Z2Cmm6dRIrklcMA==;docum=CUSTOMEROPEN;id=15;format=PDF`
 
 
 ###Przykład użycia
