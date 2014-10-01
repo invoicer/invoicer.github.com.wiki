@@ -1,12 +1,14 @@
-Automatyczne eksporty danych
 
-## baza danych
+
+## dokumenty
 * eksport kasy:  raporty -> dekretacja -> operacje -> zapisz dysk
  
 definicja [formatu] (importkasa)
 
 * rejestry vat: drukując rejestr zaznaczamy opcję _zapisz TXT do pliku_
 [format](exportRejestryVat)
+* rejestry magazyn: drukując rejestr zaznaczamy opcję _zapisz TXT do pliku_
+* towary: z menu lokalnego _zestawienia_ i wybrać żądany format
 
 ## sklep internetowy
 
@@ -14,12 +16,12 @@ definicja [formatu] (importkasa)
 * Przygotować raport - export magazyn stan
 * Przygotować użytkownika  ze zdalnym dostępem
 
-komenda pobierania via HTTP
+komenda pobierania via HTTP [[Webapi]]
 
 `http://127.0.0.1:8001/export.htm?name=SKLEP;pass=IpyH3Cb+BgKWh22YDSU4Uw==;kod=stan; `
 
 
-W //raportowanie/operacje/generuj URL do raportu// dostępna jest podpowiedz nt. adresu do wskazanego raportu dla aktualnie zalogowanego użytkownika
+W //raportowanie/operacje/generuj URL do raportu// dostępna jest podpowiedź nt. adresu do wskazanego raportu dla aktualnie zalogowanego użytkownika
 
 
 parametry:
