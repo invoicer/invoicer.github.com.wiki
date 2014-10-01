@@ -30,7 +30,7 @@ _NIPK_ - kontrahent NIP
 * ustawienie kont: z **dane dla FK** pobierane jest konto rozrachunków oraz konta magazynu 1 
 
 ## 3. Format FPP (Comarch F++)
-PRZYKŁAD
+* PRZYKŁAD
 ```
 48333,"FA","11/01/03","11/01/03","","FA/1/2011","",2,0,1,1,0,
 "PROFEREM","Madar Sp. z o.o.","","ul. Wspólna 8","32-300","Zabrze",
@@ -66,9 +66,6 @@ OF;;310;5;PZ
 OFK;;310;5;KPZ
 ```
 
-***
-
-## Format XML
 
 
 ## [[Webapi]]
