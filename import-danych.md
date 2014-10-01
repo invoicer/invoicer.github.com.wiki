@@ -9,12 +9,15 @@
 
 * [import zamówień](import zamówień)
 * [import środków trwałych](importsrtrw)
+* [[import faktur towarowych]] (w magazynie, z pozycjami towarowymi)
+
 
 ###Import i aktualizacja katalogów
 * [import planu kont](importPlankont)
-> Numer, Nazwa,
-
 * [katalogu towarów](katalog-towarów)
 * [Importowanie pracowników] (ImportPracow)
 * [import kontrahentów](import kontrahentów)
+* [import środków trwałych](importsrtrw)
+
+###[[Webapi]] [[Home]]
 
