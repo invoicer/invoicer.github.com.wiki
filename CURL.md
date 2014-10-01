@@ -1,4 +1,4 @@
-Za pomocą `cURL` (http://curl.haxx.se) możliwe jest wysyłanie zapytań HTTP, w tym pobieranie z serwerów stron i plików, a także wysyłanie treści formularzy. 
+Za pomocą `cURL` (http://curl.haxx.se) możliwe jest wysyłanie zapytań HTTP [[Webapi]], w tym pobieranie z serwerów stron i plików, a także wysyłanie treści formularzy. 
 cURL obsługuje m.in. HTTP, HTTPS, FTP, SFTP, FTPS, TFTP, SCP, Telnet, certyfikaty HTTPS, ciasteczka, upload FTP.
 
 `curl --data-binary @vat001.txt http://127.0.0.1:8002/import.htm?name=JAKUB;pass=gZNe40n5cJSCzieB3BPMIg==;docum=VAT;file=vat001.fpp`  
