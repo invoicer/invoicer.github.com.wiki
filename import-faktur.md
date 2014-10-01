@@ -1,10 +1,15 @@
-#Importowanie faktur do rejestrów VAT
+#Importowanie dokumentów do rejestrów VAT
 Możliwy do wykonania w opcji: **rejestry VAT - operacje**
 
 1. **czytaj dysk** - m.in.format natywny [Madar]
 1. **czytaj Kamsoft** - format dbf
 1. **czytaj Comarch**
 1. **czytaj Rachmistrz**
+1. Format RAKS_R3 
+1. Format Subiekt tag:`FormattedAreaPair`
+1. Format BASDA  tag:`urn:schemas-basda-org`
+
+
 
 ## 1. Czytaj dysk
 * CSV
@@ -32,6 +37,15 @@ PRZYKŁAD
 "PL637-010-30-72","",0,0,0,"SK","S ",0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,"",0.00,0.00,0,3,
 "11/02/02",3389.88,0.00,0,0,2194.250000,0.00,0.00,0.00,"JC",0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0,23.00,2756.00,633.88
 ```
+## 4. Format EPP (Rachmistrz)
+```
+[INFO]
+"1.03",0,1250,"Pakiet firmy KUCHARSCY S.C.","KC-Eksport","KON","KON","","","","","KON","KON","KON","",1,20130301000000,20130311000000,"",20130311000000
+[NAGLOWEK]
+"FZ",1,1,"1","12727/2013",,"12727/2013",,,,,"MADAR","DYSTRYBUCJA MIÊSA I WÊDLIN AGAT","DYSTRYBUCJA MIÊSA I WÊDLIN SP.JAWNA AGATA  DARIUSZ ","ZABRZE","41-200","ULICA 12","6443057806",,,,20130226000000,20130226000000,20130301000000,1,0,,585.30,29.27,614.57,585.30,,0.00,"Przelew",20130312000000,0.00,614.57,0,0,0,0,"KCEksport","KCEksport",,0.00,0.00,"PLN",1.0000,,"M25",,,0,0
+[ZAWARTOSC]
+5,5.00,515.30,29.27,614.57
+```
 
 ###Konfiguracja kont w pliku csvkonta.txt 
 Struktura pliku
@@ -55,12 +69,9 @@ OFK;;310;5;KPZ
 ***
 
 ## Format XML
-### Format RAKS_R3 
-### Format Subiekt tag:`FormattedAreaPair`
 
-***
 
-## Automatyzacje
+## [[Webapi]]
 
 komenda pobierania via HTTP (POST)
 `http://127.0.0.1:8001/import.htm?name=SKLEP;pass=IpyH3Cb+BgKWh22YDSU4Uw==;docum=VAT;file=31012012.fpp `
