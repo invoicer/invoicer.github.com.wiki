@@ -14,6 +14,7 @@ typ: **brother**
 ###Przykładowe szablony
 * [brother.txm](https://github.com/invoicer/invoicer.github.com/blob/master/templates/brother.txm)
 * [brother.lbx](https://github.com/invoicer/invoicer.github.com/blob/master/templates/brother.lbx)
+
 Struktura dokumentu brother.txm
 `
 nazwatowaru=^FT^^^^^^^^^^^^^^^^^^^^^^^^
