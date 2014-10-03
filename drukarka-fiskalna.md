@@ -33,6 +33,12 @@ mfisk HTTP https://madar7.pl:8001/ ELEMIS COM3
 @LINIA 1 Sprzedawany towar szt 1,000 A 12,200 12,20
 @STOPKA 0 0,00 12,20 FA 6/M00/07 
 ```
+
+* `NAGL` - do 3 linni
+* `LINIA` - lp,nazwa, jm, ilosc, stawka VAT, cena brutto, wartość
+* `STOPKA` - rabat, wpłata, razem, uwagi, tryb płatności
+
+
 ### Test działania drukarki
 * test działania - **fisk.1** to plik zawierający treść paragonu w w/w formacie
 `curl -d fisk.1 http://adres-drukarki`
