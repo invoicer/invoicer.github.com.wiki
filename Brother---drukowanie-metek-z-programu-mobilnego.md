@@ -6,4 +6,5 @@ System Madar7 w wersji obsługiwanej przez przeglądarkę internetową daje moż
 
 ### Konfiguracje
 * W systemie Madar7 należy w opcji **administracja - konfiguracja - inne** należy wybrać
--drukarka kodów: **wscript**, typ: **brother**
+- drukarka kodów: **wscript**, 
+- typ: **brother**
