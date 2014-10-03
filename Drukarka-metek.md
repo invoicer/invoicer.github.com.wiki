@@ -3,7 +3,7 @@
 2. Eltron 
 3. Zebra
 4. Toshiba [szablon](https://github.com/invoicer/invoicer.github.com/blob/master/templates/zebra.txm)
-5. Brother 
+5. [Brother] (Brother---drukowanie-metek-z-programu-mobilnego) 
 
 
 
