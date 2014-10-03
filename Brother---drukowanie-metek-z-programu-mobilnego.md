@@ -18,13 +18,13 @@ typ: **brother**
 Struktura dokumentu brother.txm
 
 `nazwatowaru=^FT^^^^^^^^^^^^^^^^^^^^^^^^` _-Nazwa towaru_
-nazwatowaru2=^FD^^^^^^^^^^^^^^^^^^^^^^^^^^^^` _-Druga linia towaru_
-przyjetodata=^D1^^^^^^^^` _-Data przyjęcia dokumentem PZ_
-nrpz=^N1^^^^^^^^^^^^^` _-Numer dokumentu PZ_
-zamowienienr=^MZ^^^^^^^^^^^^^^` _-Numer zamówienia_
-przyjalnazwisko=^UW^^^^^^^^^^^^^^` _-Osoba przyjmująca_
-grupatowarowa=^G1^^^^^^^^^^^^^^^^^^^^^` _-Grupa towarowa_
-objBarcode=^Je^^^^^^^^^^^^^` _-Pole odpowiedzialne za kod kreskowy_
+`nazwatowaru2=^FD^^^^^^^^^^^^^^^^^^^^^^^^^^^^` _-Druga linia towaru_
+`przyjetodata=^D1^^^^^^^^` _-Data przyjęcia dokumentem PZ_
+`nrpz=^N1^^^^^^^^^^^^^` _-Numer dokumentu PZ_
+`zamowienienr=^MZ^^^^^^^^^^^^^^` _-Numer zamówienia_
+`przyjalnazwisko=^UW^^^^^^^^^^^^^^` _-Osoba przyjmująca_
+`grupatowarowa=^G1^^^^^^^^^^^^^^^^^^^^^` _-Grupa towarowa_
+`objBarcode=^Je^^^^^^^^^^^^^` _-Pole odpowiedzialne za kod kreskowy_
 @
 `
 
