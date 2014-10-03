@@ -4,3 +4,6 @@ System Madar7 w wersji obsługiwanej przez przeglądarkę internetową daje moż
 * Zainstalować sterowniki drukarki na komputerze, do którego podłączona jest drukarka etykiet
 * Zainstalować program [mfisk.exe](mfisk)
 
+### Konfiguracje
+* W systemie Madar7 należy w opcji **administracja - konfiguracja - inne** należy wybrać
+**drukarka kodów: **wscript**, typ: **brother**
