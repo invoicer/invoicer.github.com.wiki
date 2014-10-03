@@ -12,8 +12,8 @@ typ: **brother**
 3. Na serwerze, gdzie uruchomiony jest program madarmobile.exe musi się znajdować szablon metki w formacie `brother.txm`
 
 ###Przykładowe szablony
-*[brother.txm](https://github.com/invoicer/invoicer.github.com/blob/master/templates/brother.txm)
-*[brother.lbx](https://github.com/invoicer/invoicer.github.com/blob/master/templates/brother.lbx)
+* [brother.txm](https://github.com/invoicer/invoicer.github.com/blob/master/templates/brother.txm)
+* [brother.lbx](https://github.com/invoicer/invoicer.github.com/blob/master/templates/brother.lbx)
 Struktura dokumentu brother.txm
 `
 nazwatowaru=^FT^^^^^^^^^^^^^^^^^^^^^^^^
