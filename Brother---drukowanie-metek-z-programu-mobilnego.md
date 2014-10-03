@@ -5,8 +5,8 @@ System Madar7 w wersji obsługiwanej przez przeglądarkę internetową daje moż
 * Zainstalować program [mfisk.exe](mfisk)
 
 ### Konfiguracje
-* W systemie Madar7 należy w opcji **administracja - konfiguracja - inne** należy wybrać
+1. W systemie Madar7 należy w opcji **administracja - konfiguracja - inne** należy wybrać
 + drukarka kodów: **wscript**, 
 + typ: **brother**
-* Lokalnie w folderze z programem mfisk.exe musi się znajdować szablon metki w formacie `*brother.lbx` - przykład szablonu do pobrania
-* Na serwerze, gdzie uruchomiony jest program madarmobile.exe musi się znajdować szablon metki w formacie `brother.txm`
+2. Lokalnie w folderze z programem mfisk.exe musi się znajdować szablon metki w formacie `*brother.lbx` - przykład szablonu do pobrania
+3. Na serwerze, gdzie uruchomiony jest program madarmobile.exe musi się znajdować szablon metki w formacie `brother.txm`
