@@ -3,6 +3,7 @@
 * [Instalacja programu na Linuksie](instalacja-linux)
 * [Instalacja programu na Windows](instalacja-windows)
 * Skrypty nadzorujące: [[https://github.com/invoicer/watchdog]]
+* [parametry uruchomieniowe](parametry-uruchomieniowe)
 
 ## Urządzenia
 
@@ -24,4 +25,8 @@
 * [[sklep-internetowy]]
 * [[prestashop]]
 * [[siodemka]]
+
+
+
+
 
