@@ -5,6 +5,8 @@ Możliwy do wykonania w opcji: **rejestry VAT - operacje**
 1. **czytaj Kamsoft** - format dbf
 1. **czytaj Comarch**
 1. **czytaj Rachmistrz**
+1. **Format Symfonia**
+1. **PC Market**
 1. Format RAKS_R3 
 1. Format Subiekt tag:`FormattedAreaPair`
 1. Format BASDA  tag:`urn:schemas-basda-org`
@@ -47,6 +49,132 @@ _NIPK_ - kontrahent NIP
 5,5.00,515.30,29.27,614.57
 ```
 
+## 5.Format XML  Symfonia 'eFakuta.xsd'
+```xml
+<?xml version="1.0" encoding="windows-1250"?>
+<FormatXML
+	xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+	xsi:noNamespaceSchemaLocation="eFaktura.xsd">
+<e-Faktura>
+	<Wersja>1.03</Wersja>
+</e-Faktura>
+<DokumentHandlowy>
+	<GUID></GUID>
+	<Status>Faktura</Status>
+	<NumerDokumentu>0006/2014/FVS</NumerDokumentu>
+	<Nazwa>Faktura VAT</Nazwa>
+	<Charakter>40</Charakter>
+	<Typ>FVS</Typ>
+	<Seria>sFVS</Seria>
+	<Wystawca>
+		<GUID></GUID>
+		<Kod>Firma</Kod>
+		<Nazwa>Madar</Nazwa>
+		<Ulica>1 Maja</Ulica>
+		<NumerDomu>27</NumerDomu>
+		<NumerLokalu></NumerLokalu>
+		<KodPocztowy>41-800</KodPocztowy>
+		<Miejscowosc>Zabrze</Miejscowosc>
+		<Kraj></Kraj>
+		<NIP>625-00-00-73</NIP>
+		<REGON></REGON>
+		<PESEL></PESEL>
+		<VIES>Nie</VIES>
+		<VATUE></VATUE>
+		<NumerRachunkuBankowego>48 1110 1111 0015 0343 5121 0001</NumerRachunkuBankowego>
+		<Telefon1></Telefon1>
+		<Telefon2></Telefon2>
+		<Fax></Fax>
+		<Email></Email>
+	</Wystawca>
+	<Odbiorca>
+		<GUID></GUID>
+		<Kod>MUZEUM </Kod>
+		<Nazwa>MUZEUM </Nazwa>
+		<Ulica>ŚWIERCZEWSKIEGO</Ulica>
+		<NumerDomu>15</NumerDomu>
+		<NumerLokalu></NumerLokalu>
+		<KodPocztowy>41-800</KodPocztowy>
+		<Miejscowosc>Zabrze</Miejscowosc>
+		<Wojewodztwo>œl¹skie</Wojewodztwo>
+		<Kraj>PL</Kraj>
+		<NIP>625-00-00-530</NIP>
+		<REGON></REGON>
+		<PESEL></PESEL>
+		<VIES>Nie</VIES>
+		<VATUE></VATUE>
+		<NumerRachunkuBankowego></NumerRachunkuBankowego>
+		<Telefon1></Telefon1>
+		<Telefon2></Telefon2>
+		<Fax></Fax>
+		<Email></Email>
+	</Odbiorca>
+	<Rejestr>Sprzeda¿ VAT</Rejestr>
+	<RodzajCeny>Brutto</RodzajCeny>
+	<NaliczanieVAT>Iloczynowe</NaliczanieVAT>
+	<MetodaRozliczaniaVAT>Memoriałowa</MetodaRozliczaniaVAT>
+	<DataWystawienia>2014-10-31</DataWystawienia>
+	<DataSprzedazy>2014-10-31</DataSprzedazy>
+	<RejestrPlatnosci>BANK</RejestrPlatnosci>
+	<FormaPlatnosci>przelew</FormaPlatnosci>
+	<TerminPlatnosci>14 dni</TerminPlatnosci>
+	<DataPlatnosci>2014-11-14</DataPlatnosci>
+	<KursVAT>1.0000</KursVAT>
+	<KursCITPIT>1.0000</KursCITPIT>
+	<OdebranyPrzez></OdebranyPrzez>
+	<StawkaVAT>
+		<Kod>23%</Kod>
+		<Nazwa>Stawka 23%</Nazwa>
+		<Wartosc>0.2300</Wartosc>
+		<ObowiazujeOd>2011-01-01</ObowiazujeOd>
+		<ObowiazujeDo></ObowiazujeDo>
+		<StawkaRR>Nie</StawkaRR>
+		<Typ>8</Typ>
+	</StawkaVAT>
+	<Stopka>
+		<KwotaVAT>
+			<StawkaVAT>23%</StawkaVAT>
+			<Netto>243.90</Netto>
+			<VAT>56.10</VAT>
+		</KwotaVAT>
+	</Stopka>
+	<PozycjaDokumentu>
+		<Lp>1</Lp>
+		<Towar>
+			<Kod>USŁUGA INFORMATYCZNA</Kod>
+			<Nazwa>
+				<Opis>USŁUGA INFORMATYCZNA</Opis>
+			</Nazwa>
+			<KodPaskowy></KodPaskowy>
+			<PKWiU></PKWiU>
+			<CN></CN>
+			<JednostkaMiary>
+				<Ewidencyjna>szt</Ewidencyjna>
+				<Dodatkowa1></Dodatkowa1>
+				<Przelicznik1>0.0000</Przelicznik1>
+				<Dodatkowa2></Dodatkowa2>
+				<Przelicznik2>0.0000</Przelicznik2>
+			</JednostkaMiary>
+			<StawkaVAT>23%</StawkaVAT>
+			<Rodzaj>Usługa</Rodzaj>
+		</Towar>
+		<JednostkaMiary>szt</JednostkaMiary>
+		<Ilosc>1.0000</Ilosc>
+		<Cena>300.000000</Cena>
+		<StawkaVAT>23%</StawkaVAT>
+		<Wartosc>300.00</Wartosc>
+		<WartoscVAT>56.10</WartoscVAT>
+	</PozycjaDokumentu>
+</DokumentHandlowy>
+</FormatXML>
+```
+
+
+## 6.PC Market - format `FPP`
+```
+0,"FZ","14/10/01","14/10/01","","FV 20056/2014","",1,0,1,1,0,"118","MADAR SP.ZO.O.","","ODROWAZÓW 5/4","41-506","ZABRZE","627-25-04-166","",0,0,0,"","",0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,"0",0.00,0.00,0,3,"14/10/08",282.64,282.64,0,0,0.00,0.00,0.00,0.00,"ANETA",0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,387.66,20.34,0,8.00,43.32,3.47,0,5.00,224.62,11.23,0,0.00,0.00,0.00,0,0.00,0.00,0.00,0,0.00,0.00,0.00,0,0.00,0.00,0.00,0,0.00,0.00,0.00,0,0.00,0.00,0.00,0,0.00,0.00,0.00,0,0.00,0.00,0.00,0,0.00,0.00,0.00,0,0.00,0.00,0.00,0,0.00,0.00,0.00,0,0.00,0.00,0.00,0,0.00,0.00,0.00,0,0.00,0.00,0.00,0,0.00,0.00,0.00,0,0.00,0.00,0.00
+0,"FZ","14/10/02","14/10/01","","FV KOR 002405/1","ZWFD/14/438",1,1,1,1,0,"63","P.P.U.H. 'RAMA' SPÓ£KA JAWNA MARIAN","KUBIK, MAGDALENA MAZUR","UL.ZABRZANSKA 117","44-217","RYBNIK","642-002-20-23","",0,0,0,"","",0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,"0",0.00,0.00,0,3,"14/10/08",-33.14,-33.14,0,0,0.00,0.00,0.00,0.00,"ANETA",0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,-40.68,-1.92,0,5.00,-31.56,-1.58,0,0.00,0.00,0.00,0,0.00,0.00,0.00,0,0.00,0.00,0.00,0,0.00,0.00,0.00,0,0.00,0.00,0.00,0,0.00,0.00,0.00,0,0.00,0.00,0.00,0,0.00,0.00,0.00,0,0.00,0.00,0.00,0,0.00,0.00,0.00,0,0.00,0.00,0.00,0,0.00,0.00,0.00,0,0.00,0.00,0.00,0,0.00,0.00,0.00,0,0.00,0.00,0.00,0,0.00,0.00,0.00,0,0.00,0.00,0.00
+```
 ###Konfiguracja kont w pliku csvkonta.txt 
 Struktura pliku
 * id: druga kolumna
