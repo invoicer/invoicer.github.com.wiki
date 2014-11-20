@@ -3,7 +3,7 @@ Raporty kasowe i bankowe można zapisać w prostaci pliku TXT do ich automatyczn
 Funkcje **zapisz dysk** i *czytaj dysk** są dostępne w opcji _Dekretacja raportów kasowych -> operacje_
 Format tekstowy, poszczególne pola zapisane w postaci linii składających się z nazwy pola i jego wartości rozdzielonych tabulatorem. Poszczególne pozycje raportu rodzielone linią `@@`.
 
-
+## Format natywny
 ```txt
 #RAPORTY
 @NAZWA	Kasa 2012- 02
@@ -72,4 +72,11 @@ KFK
 @@
 
 @KONIEC	  
+```
+
+## Format Alior
+```CSV
+Data księgowania;Data transakcji;Nadawca;Odbiorca;Tytuł płatności (linia 1);Tytu³ p³atnoœci (linia 2);Tytu³ p³atnoœci (linia 3);Tytu³ p³atnoœci (linia 4);Opis transakcji;Kwota;Waluta;Saldo po operacji
+20140131;20140131;"Madar spó³ka z ograniczon¹ odpowi edzialnoœci¹";"Wrocnet spó³ka z ograniczon¹ odpowi edzialnoœci¹";"4 sesja MPT: 70000018 Liczba operacji: 3";"";"";"";"Przelew wewn¹trz banku";-591,93;"PLN";"0,00"
+20140131;20140131;"Bernard Mazur ";"IQ Adam Mazur ";"Ref. MPT:41219010287000001800000073 Juszczyn ul Polana 60, Faktura Luty 20 14";"";"";"";"Przelew wewn¹trz banku";70,00;"PLN";"591,93"
 ```
