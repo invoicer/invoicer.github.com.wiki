@@ -4,7 +4,7 @@
 3. Zebra
 4. Toshiba [szablon](https://github.com/invoicer/invoicer.github.com/blob/master/templates/zebra.txm)
 5. [Brother] (Brother---drukowanie-metek-z-programu-mobilnego) 
-
+9. Drukarka standardowa [szablon](https://github.com/invoicer/invoicer.github.com/blob/master/templates/raw.txm)
 
 
 ### Należy wgrać program:
