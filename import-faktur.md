@@ -22,7 +22,17 @@ Sepcyfikacje kodów w opcji: **rejestry VAT - operacje - lista kodów**
 	
 </tr>
 </table>
-*typy rejestrów
+
+* DOKUMENT, FAKTURA, FAKTURANR
+ `   wczytywane do pola <dokument>`
+
+* DOTYCZY, TRESC
+   `wczytywane po pola <treść>`
+
+* OPIS
+
+
+* typy rejestrów
 ```
 PZ - zakupy towarów
 FV - faktury sprzedazy
