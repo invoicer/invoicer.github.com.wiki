@@ -24,7 +24,7 @@ Sepcyfikacje kodów w opcji: **rejestry VAT - operacje - lista kodów**
 </table>
 
 * DOKUMENT, FAKTURA, FAKTURANR
- `   wczytywane do pola <dokument>`
+ `   wczytywane do pola <dokument>,  nadaje własny jeżeli pole puste `
 
 * DOTYCZY, TRESC
    `wczytywane po pola <treść>`
