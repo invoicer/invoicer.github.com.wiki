@@ -3,7 +3,14 @@
 Import z pliku _csv_, pola rozdzielone tabulatorem ([przykład](https://github.com/invoicer/invoicer.github.com/blob/master/import/plankont%20.csv)) 
 
 
-> numer, nazwa
+> NUMER, KONTO  :  nr konta
+
+> NAZWA, OPIS     : nazwa konta
+
+> NAZWA2
+
+> ANK   : konto analityczne
+___
 
 ```txt
 numer     nazwa
