@@ -1,7 +1,10 @@
 Opis zasady importów i eksportów:
 [[http://invoicer.blogspot.com/2013/09/madar-importy-i-eksporty-danych.html]]
 
-## dokumenty
+## dokumenty pojedyńcze
+*  [dokumenty magazynowe](export faktur)
+
+## dokumenty zbiorczo
 * eksport kasy:  raporty -> dekretacja -> operacje -> zapisz dysk
  
 definicja [formatu] (importkasa)
@@ -9,7 +12,13 @@ definicja [formatu] (importkasa)
 * rejestry vat: drukując rejestr zaznaczamy opcję _zapisz TXT do pliku_
 [format](exportRejestryVat)
 * rejestry magazyn: drukując rejestr zaznaczamy opcję _zapisz TXT do pliku_
+
+## słowniki
 * towary: z menu lokalnego _zestawienia_ i wybrać żądany format
+* kontrahenci: z menu lokalnego _zestawienia_ i wybrać _export do xls_
+
+można również wykonać zwykłe raport i przekonwertować do formatu excel
+
 
 ## sklep internetowy
 
