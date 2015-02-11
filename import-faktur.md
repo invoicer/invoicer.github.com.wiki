@@ -1,9 +1,12 @@
 #Importowanie dokumentów do rejestrów VAT
-Możliwy do wykonania w opcji: **rejestry VAT - operacje**
-Sepcyfikacje kodów w opcji: **rejestry VAT - operacje - lista kodów**
 
-1. **czytaj dysk** - m.in.format natywny [Madar]
-1. **czytaj Kamsoft** - format dbf
+Możliwy do wykonania w opcji: **rejestry VAT - operacje**
+
+Specyfikacje kodów w opcji: **rejestry VAT - operacje - lista kodów**
+
+1. **czytaj dysk *.zbr** - m.in.format natywny [Madar]
+1. **czytaj dysk *.csv** - m.in.format CSV
+1. **czytaj Kamsoft** - format DBF
 1. **czytaj Comarch**
 1. **czytaj Rachmistrz**
 1. **Format Symfonia**
@@ -35,7 +38,12 @@ Sepcyfikacje kodów w opcji: **rejestry VAT - operacje - lista kodów**
 * typy rejestrów
 ```
 PZ - zakupy towarów
+KRPZ - korekty zakupu towarów
+KSZ - zakupy materiałów
+KSZU - zakupy usług
 FV - faktury sprzedazy
+KFV - faktury sprzedaży korekta
+WDT - faktury WDT
 ```
 
 
