@@ -1,9 +1,45 @@
 #[[import danych]] raportów kasowych
 Raporty kasowe i bankowe można zapisać w prostaci pliku TXT do ich automatycznego wczytania  do innej bazy.
 Funkcje **zapisz dysk** i *czytaj dysk** są dostępne w opcji _Dekretacja raportów kasowych -> operacje_
-Format tekstowy, poszczególne pola zapisane w postaci linii składających się z nazwy pola i jego wartości rozdzielonych tabulatorem. Poszczególne pozycje raportu rodzielone linią `@@`.
+## Format CSV
+rozpoznawane pola:
+`MADARID DATA NUMER TRESC KWOTA KONTO `
+
+przykład: 
+```csv
+@MADARID	DATA	NUMER	TRESC1	TRESC2	KWOTA	DEWIZ	KONTO
+0	27/12/2013	KP 0004/A/13	Z.Nal.KRV 001/13-	KRV 001/13	114.0000	-0.0000 201-2-2	
+```
+
+## Format MT940 
+Format międzybankowy
+w opcji _Dekretacja raportów kasowych -> operacje ->czytaj MT940_
+```txt
+:20:MT940
+:25:/PL65105014031000002355546676
+:28C:00005
+:60F:C150131PLN4284,17
+:61:1501310131D4,80S09400005700686
+:86:094
+:86:094~000PRZELEW
+~20Op.przel.zew.INGBusinessOn
+~21Lin~22
+~23~24
+~25
+~3010501083
+~318042321\18291 ~32ING BANK —L¤SKI S.A. UL.MOK
+~33OLSKA 14 41-086 ZABRZE 
+~34094
+~62
+~63
+```
+
+
 
 ## Format natywny
+
+Format tekstowy, poszczególne pola zapisane w postaci linii składających się z nazwy pola i jego wartości rozdzielonych tabulatorem. Poszczególne pozycje raportu rodzielone linią `@@`.
+
 ```txt
 #RAPORTY
 @NAZWA	Kasa 2012- 02
