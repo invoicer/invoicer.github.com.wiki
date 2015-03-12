@@ -5,19 +5,22 @@ Opis zasady importów i eksportów:
 *  [dokumenty magazynowe](export faktur)
 
 ## dokumenty zbiorczo
-* eksport kasy:  raporty -> dekretacja -> operacje -> zapisz dysk
- 
-definicja [formatu] (importkasa)
+* eksport kasy:  raporty -> dekretacja -> operacje -> zapisz dysk [[format|importkasa]]
 
 * rejestry vat: drukując rejestr zaznaczamy opcję _zapisz TXT do pliku_
 [format](exportRejestryVat)
 * rejestry magazyn: drukując rejestr zaznaczamy opcję _zapisz TXT do pliku_
+
+1. format natywny `*.zbr` [[export-faktur]]
+1. format FPP
+1. format CSV
 
 ## słowniki
 * towary: z menu lokalnego _zestawienia_ i wybrać żądany format
 * kontrahenci: z menu lokalnego _zestawienia_ i wybrać _export do xls_
 
 można również wykonać zwykłe raport i przekonwertować do formatu excel
+
 
 
 ## sklep internetowy
