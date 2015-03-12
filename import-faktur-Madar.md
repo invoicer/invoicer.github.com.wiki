@@ -58,6 +58,7 @@ UWAGI
 +  [3] - koszty
 +  [8] - usługi
 +  [15] - PZ
++  [99] - IUSL
 +  [-34] - faktura VAT
 +  [-55] - paragon
 * `SZABLON` jest identyfikowany po nazwie, definiuje rodzaj i nr stanowiska, jeśli nie ma linii z polem `TYP` - stamtąd pobierany rodzaj dokumentu
