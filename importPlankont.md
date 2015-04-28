@@ -13,7 +13,8 @@ Import z pliku _csv_, pola rozdzielone tabulatorem ([przykład](https://github.c
 ___
 
 ```txt
-numer     nazwa
-100     Kasa
-101     Bank
+numer     nazwa             ANK
+100     Kasa               N
+100-01     Kasa Placowka 1    T
+101     Bank               N
 ```
