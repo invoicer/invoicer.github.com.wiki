@@ -10,11 +10,13 @@ Import z pliku _csv_, pola rozdzielone tabulatorem ([przykład](https://github.c
 > NAZWA2
 
 > ANK   : konto analityczne
+
+> RODZAJ : R - rozrachunkowe; B - pozabilansowe
 ___
 
 ```txt
-numer     nazwa             ANK
-100     Kasa               N
-100-01     Kasa Placowka 1    T
-101     Bank               N
+numer    nazwa             ANK   RODZAJ
+100      Kasa               N
+100-01   Kasa Placowka 1    T
+101      Bank               N
 ```
