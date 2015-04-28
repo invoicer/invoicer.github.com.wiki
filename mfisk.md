@@ -21,7 +21,7 @@ mfisk ?
 1. [Zdalne uruchomienie drukarki metek](Drukarka metek)
 
 ### Przydatne informacje:
-- przykładowy wygląd pliku konfig.txt:
+- przykładowy wygląd pliku konfig.txt (kasa Elzab):
 ```
 $4	COM1:19200:MUX0:1	5	Elzab
 $9	COM3:19200:MUX0:1	5	Elzab
@@ -39,9 +39,9 @@ Użyte symbole:
 Symbol     | Opis
 ---------- | -------------
 adresIP    | oznacza adres, na którym uruchomiony jest madarmobile
-RodzajDRUK | moze przyjac nazwy: ELZAB, POSNET, ELEMIS;
+RodzajDRUK | moze przyjac nazwy: ELZAB, POSNET, ELEMIS, FAREX, BROTHER;
 nrCOM      | oznacza COM1, COM2 itp
-nrKASY     | oznacza numer mfisk wybrany w konfiguracji
+nrKASY     | oznacza numer mfisk wybrany w konfiguracji (opcjonalnie)
 -----------| -------------
 ```
 
