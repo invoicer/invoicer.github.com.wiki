@@ -11,12 +11,16 @@
 
 [mfisk.exe](mfisk)
 
+oraz ustawić konfigurację (uruchamiając program bez parametrów można wejść do opcji SETUP)
+
 ### Zdalne uruchomienie drukarki metek
 ```
-mfisk HTTP adresIP drukarka 
+mfisk HTTP adresIP  [drukarka] [port drukarki]
 ```
 Przykład:
 ```
-mfisk.exe HTTP https://madar7.pl:8001 drukarka
+mfisk.exe HTTP https://madar7.pl:8001 BROTHER
 ```
+
+
 
