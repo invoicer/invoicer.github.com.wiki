@@ -1,9 +1,13 @@
 # System Windows
 Należy ustawić domyślnego klienta poczty
-w 'regedit' klucz
-`HKEY_LOCAL_MACHINE\Software\Microsoft\Windows NT\CurrentVersion\Windows Messaging Subsystem\Profiles`
+w `regedit`:
+* klucz (NT)
+`HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows NT\CurrentVersion\Windows Messaging Subsystem\Profiles`
+* klucz (XP)
+`HKEY_LOCAL_MACHINE\SOFTWARE\Clients\Mail`
 
 dymyślego klienta (Mail) `Mozilla Thunderbird` oraz ścieżki do (DLLPath): `mozMapi32_inuse.dll`
+
 
 
 
