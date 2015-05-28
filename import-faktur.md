@@ -31,6 +31,7 @@ Specyfikacje kodów w opcji: **rejestry VAT - operacje - lista kodów**
 
 * DOTYCZY, TRESC
    `wczytywane po pola <treść>`
+* NETTO23, VAT23, NETTO8, VAT8,NETTO5,VAT5,NETTO0,NETTOZW, NETTONP
 
 * OPIS
 
