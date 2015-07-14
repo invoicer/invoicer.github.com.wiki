@@ -4,7 +4,7 @@
 * [Instalacja programu na Windows](instalacja-windows)
 * Skrypty nadzorujące: [[https://github.com/invoicer/watchdog]]
 * [parametry uruchomieniowe](parametry-uruchomieniowe)
-
+Zobacz: [[http://invoicer.blogspot.com/2013/02/madar-informacje-dla-administratorow.html]]
 ## Urządzenia
 
 * [Podłączenie drukarki fiskalnej](drukarka-fiskalna)
