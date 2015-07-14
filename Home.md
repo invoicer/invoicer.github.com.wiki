@@ -5,7 +5,7 @@
 * Skrypty nadzorujące: [[https://github.com/invoicer/watchdog]]
 * [parametry uruchomieniowe](parametry-uruchomieniowe)
 
-Zobacz: [[http://invoicer.blogspot.com/2013/02/madar-informacje-dla-administratorow.html]](Informacje dla adminostratorów - blog)
+Zobacz informacje dla administratorów - blog: [[http://invoicer.blogspot.com/2013/02/madar-informacje-dla-administratorow.html]]
 
 ## Urządzenia
 
