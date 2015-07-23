@@ -9,11 +9,11 @@ Na samym początku musimuzainstalować curl'a. W tym celu wchodzimy na http://cu
 Uruchamiamy konsole i przechodzimy do naszego pliku.
 To musimy wpisać w konsolę lub uruchomić plik .bat, który znajduje się w tym samym folderze co curl.exe.
 Wprowadzamy następujące zmiany. Wartością parameru "name" musi być login użytkownika, którego wcześniej stworzyliśmy. Wartością parametru "pass" jest skopiowany wcześniej "autopassword". Wartością "text" jest tekst komunikatu.
-...
+```
 curl -k http://127.0.0.1:8001/message.htm?name=login;pass=autopassword;text=komunikat
-...
+```
 Jeżeli jesteśmy podpięci do sieci, znając użytkownika i ip komutera na którym jest uruchomiony madarmobile, możemy wysłać komunikat z inego komutera.
 W tym celu zamieniamy id. 
-...
+```
 curl -k http://173.194.44.56:8001/message.htm?name=login;pass=autopassword;text=komunikat
-...
+```
