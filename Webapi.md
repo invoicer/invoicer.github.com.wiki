@@ -27,4 +27,5 @@ pobranie danych kontrahenta o IDMADAR=15
 
 
 ### [[curl]]  testowanie połączeń
-###[[Wysyłanie komunikatów]] przez curl
+###[[Wysyłanie komunikatów przez curl]]
+###[[Wysyłanie komunikatów przez XMLHttpRequest]]
