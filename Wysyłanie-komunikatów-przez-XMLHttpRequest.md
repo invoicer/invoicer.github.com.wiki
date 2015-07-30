@@ -1,4 +1,4 @@
-Tak samo jak przez curla, możemy wysyłać komunikaty(messages) do programu madar. Aby to zrobić musimy skonfigurować orogram oraz użyć udostępnionego kodu. O konfiguracji programu jest w dziale "wysyłanie komunikatów przez curl"
+Tak samo jak przez curla, możemy wysyłać komunikaty(messages) do programu madar. Aby to zrobić musimy skonfigurować program oraz użyć udostępnionego kodu. O konfiguracji programu znajdziemy na [tej](https://github.com/invoicer/invoicer.github.com/wiki/Wysy%C5%82anie-komunikat%C3%B3w-przez-curl) stronie.
 
 Aby wysłać taki komunikat wystarczy że ściągniemy poniższy kod i go lekko zmodyfikujemy.
 ```
@@ -44,4 +44,5 @@ function makeUrl(){
 Należy ten kod pobrać i zapisać jako plik `.htm`. Przed uruchomieniem należy wprowadzić 2 zmiany:
 *    W wartość zmiennej `user` wpisujemy nazwę stworzonego użytkownika
 *    W wartość zmiennej  `pass`wpisujemy autopassword użytkownika
+
 Następnie zapisujemy zmiany i uruchamiamy plik w przeglądarce, wcześniej uruchamiając madara.
