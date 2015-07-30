@@ -10,14 +10,9 @@ Aby wysłać taki komunikat wystarczy że ściągniemy poniższy kod i go lekko 
 <style>
 textarea {resize: none;}
 </style>
-
 <script>
-	
-//header("Access-Control-Allow-Origin: *");
-
 var user="nazwa użytkownika"
 var pass="autopassword";
-
 function loadXMLDoc(url){
 	var xmlhttp;
 		if (window.XMLHttpRequest){
@@ -45,3 +40,8 @@ function makeUrl(){
 </body>
 </html>
 ```
+
+Należy ten kod pobrać i zapisać jako plik `.htm`. Przed uruchomieniem należy wprowadzić 2 zmiany.
+*1. W wartość zmiennej `user` wpisujemy nazwę stworzonego użytkownika
+*2. W wartość zmiennej  `pass`wpisujemy autopassword użytkownika
+Następnie zapisujemy zmiany i uruchamiamy plik w przeglądarce, wcześniej uruchamiając madara.
