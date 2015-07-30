@@ -1,7 +1,8 @@
 Tak samo jak przez curla, możemy wysyłać komunikaty(messages) do programu madar. Aby to zrobić musimy skonfigurować orogram oraz użyć udostępnionego kodu. O konfiguracji programu jest w dziale "wysyłanie komunikatów przez curl"
 
 Aby wysłać taki komunikat wystarczy że ściągniemy poniższy kod i go lekko zmodyfikujemy.
-`<!DOCTYPE html>
+```
+<!DOCTYPE html>
 <html>
 <head>
 <meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
@@ -43,4 +44,4 @@ function makeUrl(){
   <input type="button" onclick="makeUrl()" value="Wyślij">
 </body>
 </html>
-`
+```
