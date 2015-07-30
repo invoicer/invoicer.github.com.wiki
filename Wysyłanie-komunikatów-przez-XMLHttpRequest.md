@@ -41,7 +41,7 @@ function makeUrl(){
 </html>
 ```
 
-Należy ten kod pobrać i zapisać jako plik `.htm`. Przed uruchomieniem należy wprowadzić 2 zmiany.
-1 W wartość zmiennej `user` wpisujemy nazwę stworzonego użytkownika
-1 W wartość zmiennej  `pass`wpisujemy autopassword użytkownika
+Należy ten kod pobrać i zapisać jako plik `.htm`. Przed uruchomieniem należy wprowadzić 2 zmiany:
+1. W wartość zmiennej `user` wpisujemy nazwę stworzonego użytkownika
+1. W wartość zmiennej  `pass`wpisujemy autopassword użytkownika
 Następnie zapisujemy zmiany i uruchamiamy plik w przeglądarce, wcześniej uruchamiając madara.
