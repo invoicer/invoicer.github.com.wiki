@@ -1,4 +1,4 @@
-Drukowanie na standardowej metce:
+Drukowanie na standardowej [metce](Drukarka-metek):
 *  wymaga stworzenia szablonu o nazwie `metka.txm`
 ## Konfiguracja 
 ** drukarka kodów -- View
