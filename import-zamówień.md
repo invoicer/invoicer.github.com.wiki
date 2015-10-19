@@ -28,6 +28,7 @@ formatry XML, EDI, txt
     <Line>
       <Line-Item>
         <LineNumber>1</LineNumber>
+        <ArticleCode>4545</ArticleCode>
         <EAN>217000005260</EAN>
         <ItemDescription>bransoletka</ItemDescription>
         <OrderedQuantity>1.00</OrderedQuantity>
