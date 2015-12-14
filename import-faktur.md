@@ -5,7 +5,7 @@ Możliwy do wykonania w opcji: **rejestry VAT - operacje**
 Specyfikacje kodów w opcji: **rejestry VAT - operacje - lista kodów**
 
 1. **czytaj dysk *.zbr** - m.in.format natywny [[Madar|exportRejestryVat]]
-1. **czytaj dysk *.csv** - m.in.format [CSV](CSV) 
+1. **czytaj dysk *.csv** - m.in.format [CSV]
 1. **czytaj Kamsoft** - format DBF
 1. **czytaj Comarch**
 1. **czytaj Rachmistrz**
