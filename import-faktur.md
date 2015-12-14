@@ -9,7 +9,7 @@ Specyfikacje kodów w opcji: **rejestry VAT - operacje - lista kodów**
 1. **czytaj Kamsoft** - format DBF
 1. **czytaj Comarch**
 1. **czytaj Rachmistrz**
-1. **Format Symfonia**
+1. **czytaj Symfonia Handel**
 1. **PC Market**
 1. Format RAKS_R3 
 1. Format Subiekt tag:`FormattedAreaPair`
