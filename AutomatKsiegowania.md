@@ -26,12 +26,13 @@ W przeciwnym wypadku pomijane.
 
 #Konfiguracja kont w pliku csvkonta.txt 
 
-Struktura pliku
+Struktura pliku:
+
+    id,typ,konto,stanowisko
+
 
 * id: druga kolumna
 * typ: sprzedaż towarów ('T') lub usług ('U')
-* id,typ,konto,stanowisko
-
 
      PRZYKŁAD 
      csvkonta.txt 
