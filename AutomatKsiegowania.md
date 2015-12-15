@@ -28,10 +28,11 @@ W przeciwnym wypadku pomijane.
 
 Struktura pliku:
 
-    id, typ, konto, stanowisko, typ_madar
+    id, typ, konto, stanowisko, id_madar
 
-* id: druga kolumna
+* id: rodzaj dokumentu wczytywanego (pierwotnie w pliku)
 * typ: sprzedaż towarów ('T') lub usług ('U')
+* id_madar: rodzaj dokumentu w Madar (rejestr)
 
 
     PRZYKŁAD csvkonta.txt 
