@@ -11,11 +11,9 @@ W przeciwym wypadku szablon jest pomijany.
 ### Czytaj Rachmistrz
 Dane są wczytywane jedynie wtedy gdy istnieje szablon z wprowadzoną nazwą w pole "kod" taką samą jak prefix importowanego pliku z dodanym typem dokumentu.
 
-   Przykład:
-   
-   szablony księgowe, pole kod: Koma2PZ
-   
-   plik: Koma2_112015.epp
+    Przykład:
+    szablony księgowe, pole kod: Koma2PZ
+    plik: Koma2_112015.epp
 
 To wówczas  po wczytaniu dokumentów z pliku zostaną one "oznaczone" odpowiednim szablonem i wypełnione pola zgodnie z nim.
 
