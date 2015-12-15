@@ -15,7 +15,7 @@ Specyfikacje kodów w opcji: **rejestry VAT - operacje - lista kodów**
 1. Format Subiekt tag:`FormattedAreaPair`
 1. Format BASDA  tag:`urn:schemas-basda-org`
 
-[[Automatyczna dekretacja dokumentów|AutomatKsiegowania]]
+[[Automatyczna dekretacja dokumentów|AutomatKsiegowania]] podczas importu.
 
 ## 1. Czytaj dysk
 * CSV
@@ -31,8 +31,10 @@ Specyfikacje kodów w opcji: **rejestry VAT - operacje - lista kodów**
 
 * DOTYCZY, TRESC
    `wczytywane po pola <treść>`
+* DATA, DATAOTRZYMANIA, DATAVAT, TERMINZAPLATY 
 * NETTO23, VAT23, NETTO8, VAT8,NETTO5,VAT5,NETTO0,NETTOZW, NETTONP
-
+* NAZWA, NAZWAKLIENTA, ADRESKLIENTA, MIESCOWOSC, KODPOCZTOWY, ULICA, ADRES, NIP
+* SZABLON
 * OPIS
 
 
