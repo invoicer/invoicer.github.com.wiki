@@ -1,4 +1,4 @@
-## Szablony księgowe
+# Szablony księgowe
 Używane przy importach
 1. czytaj dysk 
 1. czytaj Rachmistrz
