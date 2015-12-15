@@ -28,14 +28,14 @@ W przeciwnym wypadku pomijane.
 
 Struktura pliku:
 
-    id,typ,konto,stanowisko
-
+    id, typ, konto, stanowisko
 
 * id: druga kolumna
 * typ: sprzedaż towarów ('T') lub usług ('U')
 
 
     PRZYKŁAD csvkonta.txt 
+```
     FA;U,702-100,1 
     EM;T;730-100,2
     TK;T;730-400;4
@@ -45,6 +45,6 @@ Struktura pliku:
     ZRK;;310;4;KPZ
     OF;;310;5;PZ
     OFK;;310;5;KPZ
-
+```
 
  khkjh
