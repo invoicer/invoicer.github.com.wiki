@@ -32,7 +32,8 @@ Struktura pliku
 * typ: sprzedaż towarów ('T') lub usług ('U')
 * id,typ,konto,stanowisko
 
-PRZYKŁAD csvkonta.txt 
+
+    PRZYKŁAD csvkonta.txt 
     FA;U,702-100,1 
     EM;T;730-100,2
     TK;T;730-400;4
