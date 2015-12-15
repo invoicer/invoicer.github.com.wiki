@@ -1,8 +1,9 @@
-# Szablony księgowe
-Używane przy importach
-1. czytaj dysk 
-1. czytaj Rachmistrz
-1. czytaj Comarch 
+[[Import dokumentów do rejestru VAT|import faktur]] - 
+
+Szablony księgowe używane przy importach
+1.Czytaj dysk 
+1.Czytaj Rachmistrz
+1.Czytaj Comarch 
 
 ### Czytaj dysk
 Szablon jest wybierany, jeśli nazwa z kolumny "szablon" jest zgodna z nazwą szablonu z pola "kod".
