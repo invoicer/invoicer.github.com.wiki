@@ -28,7 +28,7 @@ W przeciwnym wypadku pomijane.
 
 Struktura pliku:
 
-    id, typ, konto, stanowisko
+    id, typ, konto, stanowisko, typ_madar
 
 * id: druga kolumna
 * typ: sprzedaż towarów ('T') lub usług ('U')
