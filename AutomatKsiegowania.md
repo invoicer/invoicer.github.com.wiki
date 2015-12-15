@@ -34,17 +34,17 @@ Struktura pliku:
 * id: druga kolumna
 * typ: sprzedaż towarów ('T') lub usług ('U')
 
-     PRZYKŁAD 
-     csvkonta.txt 
-     FA;U,702-100,1 
-     EM;T;730-100,2
-     TK;T;730-400;4
-     TK;U;702-400;4
-     FU;T;730-600;6
-     ZR;;310;2;PZ
-     ZRK;;310;4;KPZ
-     OF;;310;5;PZ
-     OFK;;310;5;KPZ
+
+    PRZYKŁAD csvkonta.txt 
+    FA;U,702-100,1 
+    EM;T;730-100,2
+    TK;T;730-400;4
+    TK;U;702-400;4
+    FU;T;730-600;6
+    ZR;;310;2;PZ
+    ZRK;;310;4;KPZ
+    OF;;310;5;PZ
+    OFK;;310;5;KPZ
 
 
- 
+ khkjh
