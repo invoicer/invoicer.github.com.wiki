@@ -46,5 +46,3 @@ Struktura pliku:
     OF;;310;5;PZ
     OFK;;310;5;KPZ
 ```
-
- khkjh
