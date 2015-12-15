@@ -1,6 +1,7 @@
-[[Import dokumentów do rejestru VAT|import faktur]] - 
+Powrót: [[Import dokumentów do rejestru VAT|import faktur]]
 
-Szablony księgowe używane są przy importach:
+# Szablony księgowe 
+Używane są przy importach:
 
 1. Czytaj dysk 
 1. Czytaj Rachmistrz
