@@ -15,7 +15,7 @@ Specyfikacje kodów w opcji: **rejestry VAT - operacje - lista kodów**
 1. Format Subiekt tag:`FormattedAreaPair`
 1. Format BASDA  tag:`urn:schemas-basda-org`
 
-
+[[Automatyczna dekretacja dokumentów|AutomatKsiegowania]]
 
 ## 1. Czytaj dysk
 * CSV
