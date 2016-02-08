@@ -34,9 +34,7 @@
 		      <OrderedQuantity>2.00</OrderedQuantity>
                       <OrderedUnitNetPrice>14.88</OrderedUnitNetPrice>
 		    </Line-Item>
-	         </Line>
-(...)
-					  
+	         </Line>	  
 	  </Order-Lines>
 	  <Order-Summary>
 	    <TotalLines>5</TotalLines>
