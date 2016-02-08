@@ -1,10 +1,10 @@
-1) Zamówienia - czytaj dysk
-2) Struktura pliku xml
+[Struktura pliku xml](sklep-plik-xml)
+Struktura pliku xml
 
-(...)
 
-   <?xml version="1.0" ?>
-   <Document-Order>
+
+    <?xml version="1.0" ?>
+    <Document-Order>
 	  <Order-Header>
 	    <OrderNumber>sklep_int_10676</OrderNumber>
 	    <OrderDate>2016-01-19</OrderDate>
@@ -25,7 +25,7 @@
               <SelerID>Online  shop</SelerID>
 	    </Seller>
 	  </Order-Parties>
-	  <Order-Lines>
+          <Order-Lines>
 		<Line>
 	           <Line-Item>
 		      <LineNumber>1</LineNumber>
@@ -34,7 +34,7 @@
 		      <OrderedQuantity>2.00</OrderedQuantity>
                       <OrderedUnitNetPrice>14.88</OrderedUnitNetPrice>
 		    </Line-Item>
-	         </Line>	  
+	         </Line>	
 	  </Order-Lines>
 	  <Order-Summary>
 	    <TotalLines>5</TotalLines>
