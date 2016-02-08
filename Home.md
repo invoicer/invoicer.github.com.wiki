@@ -24,10 +24,10 @@ Zobacz informacje dla administratorów - blog: [[http://invoicer.blogspot.com/20
 
 ## Integracje
 * [[webAPI]]
-* [[sklep-internetowy]]
 * [[prestashop]]
 * [[siodemka]]
-
+* [[integracja-ze-sklepem]](integracja ze sklepem internetowym)
+* [[sklep-internetowy]](sklep internetowy madar.mobi)
 
 
 
