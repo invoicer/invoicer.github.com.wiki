@@ -1,6 +1,8 @@
 1) Zamówienia - czytaj dysk
 2) Struktura pliku xml
 
+(...)
+
    <?xml version="1.0" ?>
    <Document-Order>
 	  <Order-Header>
