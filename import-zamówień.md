@@ -8,8 +8,10 @@ formatry XML, EDI, txt
 <Document-Order>
   <Order-Header>
     <OrderNumber>ZAM-12/11/12</OrderNumber>
-    <OrderDate>2012-11-12</OrderDate>
+    <OrderDate>2015-11-12</OrderDate>
     <DocumentFunctinCode>O</DocumentFunctinCode>
+    <NeedInvoice>true</NeedInvoice>
+    <DeliveryCost>17.07</DeliveryCost>
   </Order-Header>
   <Order-Parties>
     <Buyer>
