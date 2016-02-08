@@ -27,7 +27,7 @@ Zobacz informacje dla administratorów - blog: [[http://invoicer.blogspot.com/20
 * [[prestashop]]
 * [[siodemka]]
 * [integracja ze sklepem internetowym](integracja-ze-sklepem)
-* [[sklep-internetowy]](sklep internetowy madar.mobi)
+* [sklep internetowy madar.mobi](sklep-internetowy)
 
 
 
