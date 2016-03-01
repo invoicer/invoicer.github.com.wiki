@@ -26,12 +26,11 @@ NETTOZW	0.00
 NETTO22	3600.00
 VAT22	792.00
 NSTO	0
-WALUTA	0
+WALUTA	EUR
 DEWIZY	0.00
 BRUTTO	4392.00
 TYP	    3
 KONTOC	204
-TYP2	    0
 KONTOA	401-01
 KONTOB	
 POZKS	    0
@@ -44,7 +43,6 @@ K4	44-293 Zabrze, Wiejska 88
 K5	
 KSKROT	WA-ZA
 KREGION	     1
-
 KLIMIT	0,00
 KNIP	642-000-00-77
 
@@ -54,12 +52,24 @@ KNIP	642-000-00-77
 
 ```
 UWAGI
+* `SZABLON`  kod szablonu - automatycznie wypełnia pola,
 * `TYP` określa rodzaj rejestru - przykładowo:
-+  [3] - koszty
-+  [8] - usługi
-+  [15] - PZ
++  [3] - zakup materiałów
++  [8] - zakup usług
++  [15] - PZ towary handlowe
 +  [99] - IUSL
 +  [-34] - faktura VAT
+* `NETTO?? VAT??` kwoty w poszczególnych stawkach
++ [NETTO23]  : 23%
++ [NETTO8]   : 8%
++ [NETTO92]  : NP
++ [NETTO95]  : vat od paliwa
++ [NETTOZW]  : ZW
++ [NETTO93]  : WDT  (sprzedaż do Unii)
+* `WALUTA` symbol 3 literowy waluty 
+
+
 +  [-55] - paragon
 * `SZABLON` jest identyfikowany po nazwie, definiuje rodzaj i nr stanowiska, jeśli nie ma linii z polem `TYP` - stamtąd pobierany rodzaj dokumentu
 * `DATAWZ`  data dostawy towaru przy FA sprzedaży
+* `KONTOC` konto rozrachunkowe
