@@ -1,4 +1,6 @@
-[Up: import zamówień](import-zamówień)
+Wyżej: [Import danych](import danych)
+
+Zobacz: [[webapi]] ORDERS
 ***
 
 1. Wczytywanie do zamówień 
