@@ -4,6 +4,7 @@ formatry XML, EDI, txt
 
 1. Wczytywanie do zamówień 
 **zamówienia od odbiorcy - transmisje - czytaj dysk**
+1. [Integracja ze sklepem internetowym](Integracja-ze-sklepem)
 
 # Format XML
 * Wczytywane są pozycje z sekcji `<Order-Lines>` `<Line>` `<Line-Item>`
