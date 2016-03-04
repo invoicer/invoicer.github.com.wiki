@@ -1,3 +1,7 @@
+[[Home]] <<
+
+***
+
 # Ustawienia
  konieczny użytkownik z uprawnieniami _zdalny dostęp_ oraz _remote requests_
 
