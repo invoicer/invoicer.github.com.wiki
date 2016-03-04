@@ -1,6 +1,7 @@
-Wyżej: [Import danych](import danych)
+[[Home]] << [Import danych](import danych) <<
 
-Zobacz: [[webapi]] ORDERS
+Powiązane >> [[webapi]] ORDERS
+
 ***
 
 1. Wczytywanie do zamówień 
