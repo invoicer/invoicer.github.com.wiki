@@ -1,6 +1,6 @@
 [[Home]] \ [Import danych](import danych)
 
-Zobacz: [[webapi]] ORDERS
+Powiązane: [[webapi]] ORDERS
 
 ***
 
