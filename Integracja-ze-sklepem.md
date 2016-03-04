@@ -1,3 +1,6 @@
+[Up: import zamówień](import-zamówień)
+***
+
 1. Wczytywanie do zamówień 
 **zamówienia od odbiorcy - transmisje - czytaj dysk**
 
