@@ -1,4 +1,4 @@
-[Up: Import danych](import danych)
+Wyżej: [Import danych](import danych)
 
 Zobacz: [[webapi]] ORDERS
 
