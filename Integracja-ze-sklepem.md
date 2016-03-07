@@ -1,4 +1,4 @@
-[[Home]] << [Import danych](import danych) << [import zamówień](import zamówień)
+[[Home]] << [Import danych](import danych) << 
 
 Powiązane >> [[webapi]] ORDERS
 
