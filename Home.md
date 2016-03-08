@@ -24,7 +24,7 @@ Zobacz informacje dla administratorów - blog: [[http://invoicer.blogspot.com/20
 
 ## Integracje
 
-* [Integracja ze sklepem internetowym](Integracja-ze-sklepem)
+* [Sklep internetowy - struktura pliku](Integracja-ze-sklepem)
 
 * [[webAPI]]
 * [[prestashop]]
