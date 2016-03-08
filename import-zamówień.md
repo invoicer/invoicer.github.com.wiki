@@ -5,12 +5,13 @@ Powiązane >>  [[webapi]] ORDERS :: [Integracja ze sklepem internetowym](Integra
 
 ---
 
-formatry XML, EDI, txt
+# Formaty XML, EDI, txt
 ---
 1. Wczytywanie do zamówień 
 **zamówienia od odbiorcy - transmisje - czytaj dysk**
+1. Przesył automatyczny - [Struktura komunikatu webAPI](webapi) - sekcja zamówienia
 
-# Format XML
+## Format XML
 * Wczytywane są pozycje z sekcji `<Order-Lines>` `<Line>` `<Line-Item>`
 * Identyfikacja towarów z pozycjami w katalogu wg pola `<Index>`
 * Wczytywanie kosztów transportu `<DeliveryCost>17.07</DeliveryCost>` - towar identyfikowany poprzez pole index; wpisany w opcji **konfiguracja [shop]** pole: _kod dla transportu_
@@ -56,7 +57,7 @@ formatry XML, EDI, txt
   </Order-Summary>
 </Document-Order>
 ```
-# format EDI- XML
+## format EDI- XML
 ```xml
 <?xml version="1.0" ?>
 <Document-Order>
@@ -94,7 +95,7 @@ formatry XML, EDI, txt
 </Document-Order>
 ```
 
-# format Madar (*.spr)
+## format Madar (*.spr)
 ```txt
 @ODBODDZIAL<TAB>0   
 @NADODDZIAL	  99   
@@ -124,7 +125,7 @@ formatry XML, EDI, txt
 
 ```
 
-# format Excel (*.xls)
+## format Excel (*.xls)
 rozpoznawane kolumny:
 ```txt
 'KOD'
