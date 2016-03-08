@@ -17,9 +17,6 @@ Powiązane >> [[Webapi]]
 * [import środków trwałych](importsrtrw)
 * [[import faktur towarowych]] (w magazynie, z pozycjami towarowymi)
 
-###Integracje
-* [Integracja ze sklepem internetowym](Integracja-ze-sklepem)
-
 ###Import i aktualizacja katalogów
 * [import planu kont](importPlankont)
 * [katalogu towarów](katalog-towarów)
