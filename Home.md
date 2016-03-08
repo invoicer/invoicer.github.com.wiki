@@ -23,6 +23,9 @@ Zobacz informacje dla administratorów - blog: [[http://invoicer.blogspot.com/20
 ## [Eksport danych] (export danych)
 
 ## Integracje
+
+* [Integracja ze sklepem internetowym](Integracja-ze-sklepem)
+
 * [[webAPI]]
 * [[prestashop]]
 * [[siodemka]]
