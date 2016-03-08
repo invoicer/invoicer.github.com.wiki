@@ -1,7 +1,7 @@
 Dzięki curl'owi możemy w łatwy sposób wysyłać komunikaty w programie Madar mobiele. W tym celu musimy uruchomić program madarmobile.exe i uruchomić wersję mobilną
 #Konfiguracja programu
 * Wchodzimy w administracja -> użytkownicy(obok konfiguracji i VNC)
-*2 Tworzymy nowego użytkownika. Uzupełnimy pola login i pełną nazwę. Wystarczy wypełnić jedną literką np. "A". 
+* Tworzymy nowego użytkownika. Uzupełnimy pola login i pełną nazwę. Wystarczy wypełnić jedną literką np. "A". 
 * Zaznaczamy w uprawnieniach `remote request`.
 
 #Konifguracji curl'a.
