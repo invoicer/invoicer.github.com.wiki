@@ -3,7 +3,8 @@
 ***
 
 # Ustawienia
- konieczny użytkownik z uprawnieniami _zdalny dostęp_ oraz _remote requests_
+Konieczny użytkownik z uprawnieniami _zdalny dostęp_ oraz _remote requests_
+Sposób tworzenia w sekcji konfiguracja: [Wysyłanie komunikatów przez curl](Wysyłanie-komunikatów-przez-curl)
 
 
 # Przykłady
