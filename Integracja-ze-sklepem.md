@@ -1,6 +1,6 @@
-[[Home]] << [Import danych](import danych) << 
+[[Home]] << 
 
-Powiązane >> [[webapi]] ORDERS
+Powiązane >> [Struktura komunikatów webAPI] (webapi)
 
 ***
 
