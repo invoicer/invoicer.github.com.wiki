@@ -22,3 +22,5 @@ Aby produkty z prestashop były prawidłowo rozpoznawane przez system Madar musz
 Zamówienia z Prestashop:
 * wczytanie ręczne: **magazyn - Allegro - Prestashop**
 * pobranie automatyczne: 
+`http://127.0.0.1:8001/import.htm?name=SKLEP;pass=IpyH3Cb+BgKWh22YDSU4Uw==;docum=ORDER;file=0001.xml`
+Więcej: 
