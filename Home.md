@@ -25,9 +25,9 @@ Zobacz informacje dla administratorów - blog: [[http://invoicer.blogspot.com/20
 ## Integracje
 
 * [Komunikaty w WebAPI](webAPI)
-* [Sklep internetowy - struktura pliku](Integracja-ze-sklepem)
-* [Sklep internetowy - konfiguracja dla prestashop](prestashop)
-* [[siodemka]]
+* [Struktura pliku zamówienia](Integracja-ze-sklepem)
+* [Integracja z prestashop](prestashop)
+* [[Siodemka]]
 * [sklep internetowy madar.mobi](sklep-internetowy)
 
 
