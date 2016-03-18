@@ -3,7 +3,7 @@
 
 #Integracja `madarmobile` ze sklepem internetowym Prestashop
 
-##Konfiguracja transmisji
+##Konfiguracja MADAR do transmisji
 Aby możliwa była integrancja systemu Madar ze sklepem Prestashop należy w opcji **Administracja - Konfiguracja - shop** uzupełnić pola:
 
 `PrestaShop URL` - adres pod którym zainstalowany jest prestashop
