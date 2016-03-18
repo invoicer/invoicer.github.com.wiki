@@ -29,7 +29,5 @@ Zobacz informacje dla administratorów - blog: [[http://invoicer.blogspot.com/20
 * [Integracja z prestashop](prestashop)
 * [[Siodemka]]
 * [sklep internetowy madar.mobi](sklep-internetowy)
-
-
-
+* [Baselinker](Baselinker)
 
