@@ -7,7 +7,8 @@ Należy w opcji Administracja - Konfiguracja - shop uzupełnić pola:
 
 * `Baselinker URL` np. https://baselinker.com/
 * `Baselinker key` klucz otrzymany od dostawcy (Baselinker)
-* `status order` numer statusu zamówienia, który będzie wczytywany (numer można pobrać z opcji: **magazyn - Allegro - Baselinker - lista statusów**
+* `status order` numer statusu zamówienia, który będzie wczytywany 
+(numer można pobrać z opcji: **magazyn - Allegro - Baselinker - lista statusów**)
 
 
 
