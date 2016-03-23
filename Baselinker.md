@@ -15,3 +15,4 @@ Należy w opcji Administracja - Konfiguracja - shop uzupełnić pola:
 ## Funkcje w programie Madar
 Zamówienia z Beselinker:
 * wczytanie ręczne: **magazyn - Allegro - Baselinker - pobierz zamówienie**
+* teczka - wczytywane wg identyfikacji statusu zamówienia - w polu parser wpisane BSL:xxxxx, np. BSL:24071
