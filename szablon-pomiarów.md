@@ -28,5 +28,5 @@
 *  **\\|** nowa rubryka
 *  **\n** nowy wiersz
 *  **\B** bold
-*  **\I** italic
+*  `\I` italic
    
