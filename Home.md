@@ -29,4 +29,5 @@ Zobacz informacje dla administratorów - blog: [[http://invoicer.blogspot.com/20
 * [Komunikaty w WebAPI](webAPI)
 * [[Siodemka]]
 * [Baselinker](Baselinker)
+* [produkcja MES] (szablon-pomiarów)
 
