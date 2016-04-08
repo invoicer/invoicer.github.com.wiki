@@ -1,3 +1,7 @@
+[[Home]] <<
+
+---
+
 ## Plik `produkcja.xml`
 ## Pole danych
 ```xml
