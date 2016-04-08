@@ -1,7 +1,8 @@
-# Sklep internetowy
-## Tworzenie sklepu internetowego
+## Działania wstępne
 1. Założenie konta na [madar.mobi](https://madar.mobi)
 2. Dopisanie do bazy danych towarów, które będą dostępne w sklepie (zaznaczyć sklep internetowy w zakładce opis)
+
+## Tworzenie sklepu internetowego
 3. W opcji konfiguracja zakładka sklep internetowy można wprowadzić: nazwę sklepu, regulamin, informacje odnośnie bezpieczeństwa oraz logo sklepu internetowego
 4. W konfiguracji znajduje się też adres do naszego sklepu - w polu link. 
 
