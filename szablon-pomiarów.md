@@ -25,7 +25,7 @@
 ***
 
  kody pól
-*  **\|** nowa rubryka
+*  **\\|** nowa rubryka
 *  **\n** nowy wiersz
 *  **\B** bold
 *  **\I** italic
