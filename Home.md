@@ -22,12 +22,11 @@ Zobacz informacje dla administratorów - blog: [[http://invoicer.blogspot.com/20
 
 ## [Eksport danych] (export danych)
 
+## [Sklep internetowy] (sklep-internetowy)
+
 ## Integracje
 
 * [Komunikaty w WebAPI](webAPI)
-* [Struktura pliku zamówienia](Integracja-ze-sklepem)
-* [Integracja z prestashop](prestashop)
 * [[Siodemka]]
-* [sklep internetowy madar.mobi](sklep-internetowy)
 * [Baselinker](Baselinker)
 
