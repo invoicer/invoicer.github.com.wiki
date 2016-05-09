@@ -1,6 +1,15 @@
 * [UBUNTU - wersja 64x, otwieranie portów](UBUNTU)
 
-Skrypty
+# SSL
+Wymagany przy pracy w trybie https oraz transmisji deklaracji (oraz innych transmisji szyfrowanych SSL)
+
+Należy zainstalować biblioteki:
+`apt-get install openssl`
+
+a następnie utworzyć linki symboliczne `libssl.so` oraz `libcrypto.so` w katalogu `/usr/lib` odwołujący się do bieżącej wersji tych bibliotek
+
+
+# Skrypty
 * [[mobile_uruchamianie]]
 * [madar_mobile_start](https://github.com/invoicer/watchdog)
 * [madar_mobile_stop](https://github.com/invoicer/watchdog)
