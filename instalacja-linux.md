@@ -3,11 +3,16 @@
 # SSL
 Wymagany przy pracy w trybie https oraz transmisji deklaracji (oraz innych transmisji szyfrowanych SSL)
 
-Należy zainstalować biblioteki:
-`apt-get install openssl`
+Należy zainstalować biblioteki `ssl`:
+
+    apt-get install openssl
 
 a następnie utworzyć linki symboliczne `libssl.so` oraz `libcrypto.so` w katalogu `/usr/lib` odwołujący się do bieżącej wersji tych bibliotek
 
+# ZIP
+do  działania archiwizacji potrzebny jest pakiet `zip`
+
+    apt-get install zip
 
 # Skrypty
 * [[mobile_uruchamianie]]
