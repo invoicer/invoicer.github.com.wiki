@@ -1,4 +1,7 @@
 ⇐ [Home](Home)
+
+***
+
 ### Instalacja na komputerze
 Na komputerze, do którego podłączone jest urządzenie, wgrać w osobnym katalogu pliki:
 
