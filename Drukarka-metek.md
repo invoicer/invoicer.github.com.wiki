@@ -1,3 +1,7 @@
+⇐ [Home](Home)
+
+***
+
 ### Obsługa drukarek
 1. DataMax
 2. Eltron 
