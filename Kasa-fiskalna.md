@@ -1,6 +1,7 @@
 ⇐ [Home](Home)
 ### Instalacja na komputerze
 Na komputerze, do którego podłączone jest urządzenie, wgrać w osobnym katalogu pliki:
+
 1. [mfisk.exe](mfisk)
 1. WinIP.dll 
 1. konfig.txt 
