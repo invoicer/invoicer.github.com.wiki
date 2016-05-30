@@ -9,12 +9,12 @@ Zobacz informacje dla administratorów - blog: [[http://invoicer.blogspot.com/20
 
 ## Urządzenia
 
-* [[mfisk]] -  współpraca programu "w chmurze" z urządzeniami podłączonymi lokalnie do komputerów
-** [Podłączenie drukarki fiskalnej](drukarka-fiskalna)
-** [Transmisje z kasy fiskalnej](kasa-fiskalna)
-** [Podłączenie drukarki metek](Drukarka-metek)
-* [Współpraca z RCP](RCP)
-* [Wysyłanie email](email client)
+1. [[mfisk]] -  współpraca programu "w chmurze" z urządzeniami podłączonymi lokalnie do komputerów
+* [Podłączenie drukarki fiskalnej](drukarka-fiskalna)
+* [Transmisje z kasy fiskalnej](kasa-fiskalna)
+* [Podłączenie drukarki metek](Drukarka-metek)
+1. [Współpraca z RCP](RCP)
+1. [Wysyłanie email](email client)
 
 
 ## [Import danych] (import danych)
