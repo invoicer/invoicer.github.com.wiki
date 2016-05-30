@@ -1,3 +1,7 @@
+⇐ [Home](Home)
+
+***
+
 Serwer drukarki fiskalnej [tutorial](http://emadar.com/fpc/mxweb.htm)
 
 
