@@ -2,7 +2,7 @@
 import katalogu towarów ma dwa zadania
 
 1.  import inicjalny z dopisaniem nowych pozycji wraz z nazwami, oznaczeniami
-2. aktualizacja cennika z wykorzystaniem arkusza kalkulacyjnego
+2. aktualizacja cennika z wykorzystaniem arkusza kalkulacyjnego (jeżeli katalog nie jest pusty to standardowo jest w tym trybie - nieznalezione pozycje nie są dopisywane: patrz komendy specjalne)
 
 
 ### import z arkusza kalkulacyjnego
@@ -55,3 +55,10 @@ KODMADAR	INDEX	JM	cena  1	GRUPA
 > CENA, CENAZAKUPU, 
 > GRUPA, SCANCODE, INDEX(INDX, INDEKS, KOD), CENA1(2,3), CENAN1,
 > VAT(PODATEK), JM(MIARA), SWW, PKWIU
+
+### komendy specjalne
+
+* `DOPISZ`   tryb dopisywania: rozszerza katalog towarów, 
+* `UZUPNAZWY` tryb aktualizacji nazwy
+* `UTF8` strona kodowa
+* `1250`  strona kodowa
