@@ -12,19 +12,26 @@ Program uruchamia się poleceniami:
 ```
 ### Możliwe parametry:
 ```
--ssl - praca na protokole https
+-ssl - praca z protokołem `https`
 -d - uruchomienie w tle, jako demon
-PORT xxx - uruchamiany na porcie innym niz 8001
+PORT xxx - uruchamiany na porcie innym niż 8001
 ```
 Przykład:
 ```
 ./madar64 -d -ssl PORT 8100
 ```
 ## Transmisja szyfrowana SSL
+### certyfikat
+Do poprawnego działania potrzebne są 3 pliki 
+
+* `wsskey.pem`  private key
+* `wsscert.pem` certyfikat
+* `cacert.pem` certyfikat instytucji wydającej 
+
 ### Linux
-Należy skopiować pliki CAcert.csr,
-WSSkey.key, WSScert.crt do katalogu, w którym znajduje sie madarmobile i zmienic ich rozszerzenia
-na *.pem. Uruchomic Madar Mobile z parametrem:
+musi być zainstalowany pakiet OpenSSL
+należy zmienić uprawnienia na 440, program uruchamia się z parametrem `-ssl`
+
 ```
 ./madar64 -ssl
 ```
