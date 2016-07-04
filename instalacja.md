@@ -28,9 +28,11 @@ Do poprawnego działania potrzebne są 3 pliki
 * `wsscert.pem` certyfikat
 * `cacert.pem` certyfikat instytucji wydającej 
 
-### Linux
+### Linux [[instalacja|instalacja-linux]]
 musi być zainstalowany pakiet OpenSSL
-należy zmienić uprawnienia na 440, program uruchamia się z parametrem `-ssl`
+należy zmienić uprawnienia na 440, 
+
+program uruchamia się z parametrem `-ssl`
 
 ```
 ./madar64 -ssl
