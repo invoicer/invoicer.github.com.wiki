@@ -15,6 +15,9 @@ Zobacz informacje dla administratorów - blog: [[http://invoicer.blogspot.com/20
 * [Transmisje z kasy fiskalnej](kasa-fiskalna)
 * [Podłączenie drukarki metek](Drukarka-metek)
 
+[Cron](Cron) - działania cykliczne
+
+
 [Współpraca z RCP](RCP)
 
 [Wysyłanie email](email client)
