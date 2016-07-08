@@ -25,3 +25,6 @@ co godzinę
 fiscalReport1=hourly  (cashier,test)
 wykonywane co godzinę
 dla wszystki kas
+
+* `cashier` : raport kasjerów
+* `hourly`  : raport godzinowy
