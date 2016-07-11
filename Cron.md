@@ -28,3 +28,5 @@ dla wszystki kas
 
 * `cashier` : raport kasjerów
 * `hourly`  : raport godzinowy
+* `daily`   : raport dobowy
+
