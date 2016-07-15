@@ -25,6 +25,8 @@ Powiązane >>  [[webapi]] ORDERS :: [Integracja ze sklepem internetowym](Integra
     <DocumentFunctinCode>O</DocumentFunctinCode>
     <NeedInvoice>true</NeedInvoice>
     <DeliveryCost>17.07</DeliveryCost>
+    <PaymentDate>2015-11-21</PaymentDate>
+    <ExpectedDeliveryDate>2015-11-19</ExpectedDeliveryDate>
   </Order-Header>
   <Order-Parties>
     <Buyer>
