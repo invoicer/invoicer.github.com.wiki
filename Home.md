@@ -36,4 +36,5 @@ Zobacz informacje dla administratorów - blog: [[http://invoicer.blogspot.com/20
 * [[Siodemka]]
 * [Baselinker](Baselinker)
 * [produkcja MES] (szablon-pomiarów)
+* [JPK](JPK)
 
