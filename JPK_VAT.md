@@ -1,3 +1,4 @@
+```xml
 <JPK xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://jpk.mf.gov.pl/wzor/2016/03/09/03094/" xmlns:etd="http://crd.gov.pl/xml/schematy/dziedzinowe/mf/2016/01/25/eD/DefinicjeTypy/"  >
 	<Naglowek>
 		<KodFormularza  kodSystemowy="JPK_VAT (1)"  wersjaSchemy="1-0" >JPK_VAT</KodFormularza>
@@ -88,3 +89,5 @@
 		<PodatekNaliczony>34.50</PodatekNaliczony>
 	</ZakupCtrl>
 </JPK>
+
+```
