@@ -7,8 +7,8 @@ Przygotowanie - przykładowy plik
 
 Wysyłka - komunikaty zapisywane w plikach .log
 * [logInitUploadBody.log](logInitUploadBody) - wysyłka inicjalizująca
-* [[loginitUpload]] - odpowiedz (zawiera adresy do azure)
-* [[log6b]] - odpowiedz z azure (treść błędów)
-* [[log6H]] - naglowek odpowiedzi
+* [[loginitUpload]] - odpowiedź (zawiera adresy do azure)
+* [[log6b]] - odpowiedź z azure (treść błędów)
+* [[log6H]] - nagłówek odpowiedzi
 * [[logFinishUploadBody]] - wysyłka kończąca
-* [[logFinishUpload]] - odpowiedz z ministertwa (treść błędów)
+* [[logFinishUpload]] - odpowiedź z ministerstwa (treść błędów)
