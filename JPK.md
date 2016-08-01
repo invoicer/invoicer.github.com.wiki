@@ -5,6 +5,7 @@
 Przygotowanie - przykładowy plik 
 * [JPK_VAT.xml](JPK_VAT)
 * [JPK_MAG.xml](JPK_MAG)
+* [JPK_WB.xml](JPK_WB)
 
 Wysyłka - komunikaty zapisywane w plikach .log
 * [logInitUploadBody.log](logInitUploadBody) - wysyłka inicjalizująca
