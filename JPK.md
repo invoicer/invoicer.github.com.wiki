@@ -2,7 +2,7 @@
 
 ***
 
-Przygotowanie - przykładowy plik 
+Przygotowanie - przykładowe pliki JPK:
 * [JPK_VAT.xml](JPK_VAT)
 * [JPK_MAG.xml](JPK_MAG)
 * [JPK_WB.xml](JPK_WB)
