@@ -7,6 +7,7 @@ Przygotowanie - przykładowe pliki JPK:
 * [JPK_MAG.xml](JPK_MAG)
 * [JPK_WB.xml](JPK_WB)
 * [JPK_PKPIR.xml](JPK_PKPIR)
+* [JPK_KR.xml](JPK_KR)
 
 Wysyłka - komunikaty zapisywane w plikach .log
 * [logInitUploadBody.log](logInitUploadBody) - wysyłka inicjalizująca
