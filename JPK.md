@@ -2,7 +2,7 @@
 
 ***
 
-Przygotowanie - przykładowe pliki JPK:
+Przygotowanie - przykładowe pliki JPK generowane przez program Madar 7:
 * [JPK_VAT.xml](JPK_VAT)
 * [JPK_MAG.xml](JPK_MAG)
 * [JPK_WB.xml](JPK_WB)
