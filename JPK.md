@@ -1,7 +1,7 @@
 [[Home]]
 
 ***
-
+## Generowanie JPK
 Przygotowanie - przykładowe pliki JPK generowane przez program Madar 7:
 * [JPK_VAT.xml](JPK_VAT)
 * [JPK_MAG.xml](JPK_MAG)
@@ -9,6 +9,9 @@ Przygotowanie - przykładowe pliki JPK generowane przez program Madar 7:
 * [JPK_PKPIR.xml](JPK_PKPIR)
 * [JPK_KR.xml](JPK_KR)
 
+## Walidacja JPK
+
+## Wysyłka JPK
 Wysyłka - komunikaty zapisywane w tymczasowych plikach .log
 * [logInitUploadBody.log](logInitUploadBody) - wysyłka inicjalizująca
 * [[loginitUpload]] - odpowiedź (zawiera adresy do Azure)
