@@ -20,6 +20,11 @@ Wysyłka - komunikaty zapisywane w tymczasowych plikach .log
 Zapisy w plikach log:
 * [[deklar.log]] 
 
-Zapisy w plikach - historia wysyłki 
-* [w podkatalogu /pisma/deklaracje/](kat-pisma-deklaracje)
+Zapisy w plikach - historia wysyłki w podkatalogu '/pisma/deklaracje/'
+* [[JPKxxx_0000_0000.xml]]
+* [[JPKxxx_0000_0000sign.xml]]
+* [[JPKxxx_0000_0000cipher.xml]]
+* [[JPKxxx_0000_0000xml.zip]]
+* [[JPKxxx_0000_0000upload.xml]]
+* [[JPKxxx_0000_0000status.0000000]]
  
