@@ -9,10 +9,13 @@ Przygotowanie - przykładowe pliki JPK generowane przez program Madar 7:
 * [JPK_PKPIR.xml](JPK_PKPIR)
 * [JPK_KR.xml](JPK_KR)
 
-Wysyłka - komunikaty zapisywane w plikach .log
+Wysyłka - komunikaty zapisywane w tymczasowych plikach .log
 * [logInitUploadBody.log](logInitUploadBody) - wysyłka inicjalizująca
 * [[loginitUpload]] - odpowiedź (zawiera adresy do Azure)
 * [[log6b]] - odpowiedź z Azure (treść błędów)
 * [[log6H]] - nagłówek odpowiedzi
 * [[logFinishUploadBody]] - wysyłka kończąca
 * [[logFinishUpload]] - odpowiedź z ministerstwa (treść błędów)
+
+Zapisy w plikach log:
+[[deklar.log]] 
