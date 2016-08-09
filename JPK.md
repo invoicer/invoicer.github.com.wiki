@@ -18,4 +18,8 @@ Wysyłka - komunikaty zapisywane w tymczasowych plikach .log
 * [[logFinishUpload]] - odpowiedź z ministerstwa (treść błędów)
 
 Zapisy w plikach log:
-[[deklar.log]] 
+* [[deklar.log]] 
+
+Zapisy w plikach - historia wysyłki 
+* [w podkatalogu /pisma/deklaracje/](kat-pisma-deklaracje)
+ 
