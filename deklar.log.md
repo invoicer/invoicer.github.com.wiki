@@ -1,3 +1,8 @@
+[[jpk]] ←
+
+***
+# Zapisy związane z modułem JPK
+
 Dodanie pliku JPK (opcja - update)
 
 ```txt 
