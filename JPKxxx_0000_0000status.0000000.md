@@ -13,3 +13,7 @@ Odpowiedź ze statusem
 }
 ```
 
+```
+{"Code":303,"Description":"Dokument w trakcie weryfikacji podpisu, sprawdź wynik następnej weryfikacji dokumentu","Details":"PROCESSING_FINISHED","Timestamp":"2016-08-09T09:30:14+00:00","Upo":""}
+```
+
