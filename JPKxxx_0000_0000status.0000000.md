@@ -21,7 +21,7 @@ Odpowiedź ze statusem
 "Upo":""}
 ```
 
-```
+```xml
 {"Code":200,"Description":"Przetwarzanie dokumentu zakończone poprawnie. Wygenerowano UPO",
 "Details":"669b61c4028e344a000000b01da7658b",
 "Timestamp":"2016-08-09T12:31:27.8576992+00:00",
