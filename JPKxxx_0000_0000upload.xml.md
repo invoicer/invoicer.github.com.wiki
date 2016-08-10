@@ -1,7 +1,7 @@
 [[jpk]] ←
 
 ***
-Ramka 
+Odpowiedź z Ministerstwa Finansów
 
 ```xml
 https://e-dokumenty.mf.gov.pl/api/Storage/InitUploadSigned
