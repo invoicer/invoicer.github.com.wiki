@@ -1,4 +1,4 @@
-[[jpk]] ← (download)[https://github.com/invoicer/invoicer.github.com/raw/master/import/jpk/JPK_WB.xml]
+[[jpk]] ← [download][https://github.com/invoicer/invoicer.github.com/raw/master/import/jpk/JPK_WB.xml]
 
 ***
 
