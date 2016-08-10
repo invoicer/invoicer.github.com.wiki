@@ -25,9 +25,10 @@ Zapisy w plikach log:
 
 Zapisy w plikach - historia wysyłki w podkatalogu '/pisma/deklaracje/'
 * [[JPKxxx_0000_0000.xml]] - plik xml
-* [[JPKxxx_0000_0000xml.zip]] - spakowany plik
-* [[JPKxxx_0000_0000cipher.xml]] - zaszyfrowany (wysyłany do Azure)
-* [[JPKxxx_0000_0000sign.xml]] - wysłanykomunikat
+* [[JPKxxx_0000_0000init.xml]] - treść komunikatu
+* [[JPKxxx_0000_0000xml.zip]] - spakowany plik zawierający treść komunikatu
+* [[JPKxxx_0000_0000cipher.xml]] - zaszyfrowany plik z komunikatem (wysyłany do Azure)
+* [[JPKxxx_0000_0000sign.xml]] - wysłany komunikat
 * [[JPKxxx_0000_0000upload.xml]] - odpowiedź z Ministerstwa Finansów
 * [[JPKxxx_0000_0000status.0000000]] - status pliku
  
