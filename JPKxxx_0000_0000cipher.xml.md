@@ -2,4 +2,4 @@
 
 ***
 
-Zaszyfrowana ...
+Zaszyfrowany plik wysyłany do Azure
