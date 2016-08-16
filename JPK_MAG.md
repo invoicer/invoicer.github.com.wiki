@@ -1,4 +1,4 @@
-[[jpk]] ←
+[[jpk]] ← https://raw.githubusercontent.com/invoicer/invoicer.github.com/master/import/jpk/jpk_mag.xml
 
 ***
 
