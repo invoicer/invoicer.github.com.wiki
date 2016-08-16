@@ -9,7 +9,7 @@
 		<KodFormularza  kodSystemowy="JPK_MAG (1)" wersjaSchemy="1-0" >JPK_MAG</KodFormularza>
 		<WariantFormularza>1</WariantFormularza>
 		<CelZlozenia>1</CelZlozenia>
-		<DataWytworzeniaJPK>2016-07-28T12:30:41Z</DataWytworzeniaJPK>
+		<DataWytworzeniaJPK>2016-08-16T09:10:49Z</DataWytworzeniaJPK>
 		<DataOd>2016-01-01</DataOd>
 		<DataDo>2016-12-31</DataDo>
 		<DomyslnyKodWaluty>PLN</DomyslnyKodWaluty>
@@ -18,7 +18,7 @@
 	<Podmiot1>
 		<IdentyfikatorPodmiotu>
 			<etd:NIP>6481007070</etd:NIP>
-			<etd:PelnaNazwa>MADAR Sp. z o.o.</etd:PelnaNazwa>
+			<etd:PelnaNazwa>MADAR Sp. z o.o. &lt;bb&gt;</etd:PelnaNazwa>
 			<etd:REGON>272572754</etd:REGON>
 		</IdentyfikatorPodmiotu>
 		<AdresPodmiotu>
@@ -121,6 +121,27 @@
 			<SumaRW>410.00</SumaRW>
 		</RWCtrl>
 	</RW>
+	<MM>
+		<MMWartosc>
+			<NumerMM>MM    1/D/16</NumerMM>
+			<DataMM>2016-08-10</DataMM>
+			<WartoscMM>305.00</WartoscMM>
+			<DataWydaniaMM>2016-08-10</DataWydaniaMM>
+		</MMWartosc>
+		<MMWiersz>
+			<Numer2MM>MM    1/D/16</Numer2MM>
+			<KodTowaruMM>32145</KodTowaruMM>
+			<NazwaTowaruMM>Towar 2</NazwaTowaruMM>
+			<IloscWydanaMM>1.000000</IloscWydanaMM>
+			<JednostkaMiaryMM>mb</JednostkaMiaryMM>
+			<CenaJednMM>305.00</CenaJednMM>
+			<WartoscPozycjiMM>305.00</WartoscPozycjiMM>
+		</MMWiersz>
+		<MMCtrl>
+			<LiczbaMM>1</LiczbaMM>
+			<SumaMM>305.00</SumaMM>
+		</MMCtrl>
+	</MM>
 </JPK>
 
 ```
