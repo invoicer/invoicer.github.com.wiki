@@ -38,15 +38,17 @@ Pola opisujące dokument:
    `wczytywane po pola <treść>`
 
 * DATA, DATAOTRZYMANIA, DATAVAT, TERMINZAPLATY 
+* OPIS
 
 Stawki VAT
 * NETTO23, VAT23, NETTO8, VAT8,NETTO5,VAT5,NETTO0,NETTOZW, NETTONP
 * K19, K20, K44, K45 
-(zgodne ze specyfikacją JPK)
+
+(zgodne ze specyfikacją JPK) - pozwala również na rozróżnienie dokumentu 
+
+Rozróżnienie rodzaju dokumentu (zakup / sprzedaż):
 
 * SZABLON
-* OPIS
-
 
 * typ
 ```
