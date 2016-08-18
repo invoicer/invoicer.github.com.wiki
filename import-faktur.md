@@ -26,19 +26,29 @@ Specyfikacje kodów w opcji: **rejestry VAT - operacje - lista kodów**
 </tr>
 </table>
 
+Pola opisujące kontrahenta:
+* NAZWA, NAZWAKLIENTA, ADRESKLIENTA, MIESCOWOSC, KODPOCZTOWY, ULICA, ADRES, NIP
+
+Pola opisujące dokument:
+
 * DOKUMENT, FAKTURA, FAKTURANR
  `   wczytywane do pola <dokument>,  nadaje własny jeżeli pole puste `
 
 * DOTYCZY, TRESC
    `wczytywane po pola <treść>`
+
 * DATA, DATAOTRZYMANIA, DATAVAT, TERMINZAPLATY 
+
+Stawki VAT
 * NETTO23, VAT23, NETTO8, VAT8,NETTO5,VAT5,NETTO0,NETTOZW, NETTONP
-* NAZWA, NAZWAKLIENTA, ADRESKLIENTA, MIESCOWOSC, KODPOCZTOWY, ULICA, ADRES, NIP
+* K19, K20, K44, K45 
+(zgodne ze specyfikacją JPK)
+
 * SZABLON
 * OPIS
 
 
-* typy rejestrów
+* typ
 ```
 PZ - zakupy towarów
 KRPZ - korekty zakupu towarów
