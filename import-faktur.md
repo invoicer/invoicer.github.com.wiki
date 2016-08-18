@@ -48,7 +48,9 @@ FV - faktury sprzedazy
 KFV - faktury sprzedaży korekta
 WDT - faktury WDT
 ```
+Przykład:
 
+* https://raw.githubusercontent.com/invoicer/invoicer.github.com/master/import/csv/vatstawki.csv
 
 ## 2. Format DBF (Kamsoft)
 * importowane pola
