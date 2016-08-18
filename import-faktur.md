@@ -51,6 +51,7 @@ WDT - faktury WDT
 Przykład:
 
 * https://raw.githubusercontent.com/invoicer/invoicer.github.com/master/import/csv/vatstawki.csv
+* https://raw.githubusercontent.com/invoicer/invoicer.github.com/master/import/csv/vatPolaK
 
 ## 2. Format DBF (Kamsoft)
 * importowane pola
