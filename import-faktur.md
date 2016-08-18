@@ -50,8 +50,8 @@ WDT - faktury WDT
 ```
 Przykład:
 
-* https://raw.githubusercontent.com/invoicer/invoicer.github.com/master/import/csv/vatstawki.csv
-* https://raw.githubusercontent.com/invoicer/invoicer.github.com/master/import/csv/vatPolaK
+* [plik csv z kolumnami VAT23](https://raw.githubusercontent.com/invoicer/invoicer.github.com/master/import/csv/vatstawki.csv)
+* [plik csv z kolumnami K_45](https://raw.githubusercontent.com/invoicer/invoicer.github.com/master/import/csv/vatPolaK)
 
 ## 2. Format DBF (Kamsoft)
 * importowane pola
