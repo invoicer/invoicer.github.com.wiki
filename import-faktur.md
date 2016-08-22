@@ -41,7 +41,7 @@ Pola opisujące dokument:
 * OPIS
 
 Stawki VAT
-* NETTO23, VAT23, NETTO8, VAT8,NETTO5,VAT5,NETTO0,NETTOZW, NETTONP
+* NETTO23, VAT23, NETTO8, VAT8,NETTO5,VAT5,NETTO0,NETTOZW, NETTONP, NETTOoo
 * K19, K20, K44, K45 
 
 (zgodne ze specyfikacją JPK) - pozwala również na rozróżnienie dokumentu 
