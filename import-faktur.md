@@ -26,8 +26,12 @@ Specyfikacje kodów w opcji: **rejestry VAT - operacje - lista kodów**
 </tr>
 </table>
 
+Nazwy pól zawarte są w pierwszym wierszu. Następuje detekcja znaku rozdzielającego (`TAB` albo średnik). Nazwy pól mogą zawierać spacje, podkreślenia (są usuwane), polskie litery (zamieniane);
+
 Pola opisujące kontrahenta:
-* NAZWA, NAZWAKLIENTA, ADRESKLIENTA, MIESCOWOSC, KODPOCZTOWY, ULICA, ADRES, NIP
+* NAZWA, NAZWA1, NAZWA2, NAZWAKLIENTA, NAZWANABYWCY 
+* ADRESKLIENTA, MIESCOWOSC, MIASTO, KODPOCZTOWY, ULICA, ADRES,
+* NIP
 
 Pola opisujące dokument:
 
@@ -37,11 +41,16 @@ Pola opisujące dokument:
 * DOTYCZY, TRESC
    `wczytywane po pola <treść>`
 
-* DATA, DATAOTRZYMANIA, DATAVAT, TERMINZAPLATY 
+* DATA, DATAOTRZYMANIA, DATASPRZEDAZY  
+  `pole <data księgowania>`
+* DATAWYSTAWIENIA DATAFAKTURY: data dokumentu
+* DATAVAT 
+ ` pole <data VAT>`
+* TERMINZAPLATY TERMINPLATNOSCI
 * OPIS
 
 Stawki VAT
-* NETTO23, VAT23, NETTO8, VAT8,NETTO5,VAT5,NETTO0,NETTOZW, NETTONP, NETTOoo
+* NETTO23, VAT23, NETTO8, VAT8, NETTO5, VAT5, NETTO0, NETTOZW, NETTONP, NETTOoo
 * K19, K20, K44, K45 
 
 (zgodne ze specyfikacją JPK) - pozwala również na rozróżnienie dokumentu 
