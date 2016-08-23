@@ -1,4 +1,4 @@
-[[Home]] **B**[[http://poznajmadar.blogspot.com/search/label/JPK]]
+[[Home]] → [[http://poznajmadar.blogspot.com/search/label/JPK]]
 
 ***
 ## Generowanie JPK
