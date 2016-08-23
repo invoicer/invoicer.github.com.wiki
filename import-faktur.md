@@ -26,7 +26,7 @@ Specyfikacje kodów w opcji: **rejestry VAT - operacje - lista kodów**
 </tr>
 </table>
 
-Nazwy pól zawarte są w pierwszym wierszu. Następuje detekcja znaku rozdzielającego (`TAB` albo średnik). Nazwy pól mogą zawierać spacje, podkreślenia (są usuwane), polskie litery (zamieniane);
+Nazwy pól zawarte są w pierwszym wierszu. Następuje detekcja znaku rozdzielającego (`TAB` albo średnik). Nazwy pól mogą zawierać spacje, podkreślenia (są usuwane), polskie litery (zamieniane); nie ma znaczenia wielkość liter.
 
 Pola opisujące kontrahenta:
 * NAZWA, NAZWA1, NAZWA2, NAZWAKLIENTA, NAZWANABYWCY 
@@ -43,10 +43,10 @@ Pola opisujące dokument:
 
 * DATA, DATAOTRZYMANIA, DATASPRZEDAZY  
   `pole <data księgowania>`
-* DATAWYSTAWIENIA DATAFAKTURY: data dokumentu
+* DATAWYSTAWIENIA, DATAFAKTURY: data dokumentu
 * DATAVAT 
  ` pole <data VAT>`
-* TERMINZAPLATY TERMINPLATNOSCI
+* TERMINZAPLATY, TERMINPLATNOSCI
 * OPIS
 
 Stawki VAT
