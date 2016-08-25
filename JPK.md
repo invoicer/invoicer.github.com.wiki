@@ -12,7 +12,7 @@ Przygotowanie - przykładowe pliki JPK generowane przez program Madar 7:
 
 ## Walidacja JPK
 ### Błędy (opcja VALIDATE)
-* Treść komunikatu z błędem znalezionym w wyniku walidacji. line:xx pos:xx filepos:xxxxx [JPK Exception](http://poznajmadar.blogspot.com/2016/08/jpk-walidacja-komunikaty-zgaszane.html)
+* Treść komunikatu line:xx pos:xx filepos:xxxxx [JPK Exception](http://poznajmadar.blogspot.com/2016/08/jpk-walidacja-komunikaty-zgaszane.html)
 
 ## Wysyłka JPK
 Wysyłka - komunikaty zapisywane w tymczasowych plikach .log
