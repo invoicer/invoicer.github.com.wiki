@@ -9,7 +9,12 @@ Przygotowanie - przykładowe pliki JPK generowane przez program Madar 7:
 * [JPK_PKPIR.xml](JPK_PKPIR)
 * [JPK_KR.xml](JPK_KR)
 
+
 ## Walidacja JPK
+
+## Szyfrowanie
+* ustawienia dla Windows XP [[http://poznajmadar.blogspot.com/2016/08/jpk-bedy-zgaszane-przy-podpisywaniu.html]]
+* ustawienia proxy [[http://poznajmadar.blogspot.com/2016/08/jpk-bedy-zgaszane-przy-podpisywaniu.html]]
 
 ## Wysyłka JPK
 Wysyłka - komunikaty zapisywane w tymczasowych plikach .log
