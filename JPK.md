@@ -36,5 +36,5 @@ Zapisy w plikach - historia wysyłki w podkatalogu '/pisma/deklaracje/'
 * [[JPKxxx_0000_0000status.0000000]] - status pliku
  
 ### Błędy 
-* error:80090008 (ustawienia dla Windows XP)[http://poznajmadar.blogspot.com/2016/08/jpk-bedy-zgaszane-przy-podpisywaniu.html]
-* 599 no internal connection [[http://poznajmadar.blogspot.com/2016/08/jpk-bedy-zgaszane-przy-podpisywaniu.html]]
+* error:80090008 [ustawienia dla Windows XP](http://poznajmadar.blogspot.com/2016/08/jpk-bedy-zgaszane-przy-podpisywaniu.html)
+* 599 no internal connection [ustawienia proxy, ssl](http://poznajmadar.blogspot.com/2016/08/jpk-bedy-zgaszane-przy-podpisywaniu.html)
