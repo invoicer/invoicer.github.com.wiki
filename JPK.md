@@ -11,10 +11,8 @@ Przygotowanie - przykładowe pliki JPK generowane przez program Madar 7:
 
 
 ## Walidacja JPK
-
-## Szyfrowanie
-* ustawienia dla Windows XP [[http://poznajmadar.blogspot.com/2016/08/jpk-bedy-zgaszane-przy-podpisywaniu.html]]
-* ustawienia proxy [[http://poznajmadar.blogspot.com/2016/08/jpk-bedy-zgaszane-przy-podpisywaniu.html]]
+* błędy zgłaszane podczas walidacji 
+[[http://poznajmadar.blogspot.com/2016/08/jpk-walidacja-komunikaty-zgaszane.html]]
 
 ## Wysyłka JPK
 Wysyłka - komunikaty zapisywane w tymczasowych plikach .log
@@ -37,3 +35,6 @@ Zapisy w plikach - historia wysyłki w podkatalogu '/pisma/deklaracje/'
 * [[JPKxxx_0000_0000upload.xml]] - odpowiedź z Ministerstwa Finansów
 * [[JPKxxx_0000_0000status.0000000]] - status pliku
  
+### Konfiguracja
+* ustawienia dla Windows XP [[http://poznajmadar.blogspot.com/2016/08/jpk-bedy-zgaszane-przy-podpisywaniu.html]]
+* ustawienia proxy [[http://poznajmadar.blogspot.com/2016/08/jpk-bedy-zgaszane-przy-podpisywaniu.html]]
