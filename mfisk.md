@@ -34,7 +34,7 @@ $9	COM3:19200:MUX0:1	5	Elzab
 ***
 ### Składnia: 
 ```
-mfisk HTTP adresIP [RodzajDRUK] [nrCOM] [nrKASY]
+mfisk HTTP adresIP [Rodzaj] [nrCOM] [nrKASY]
 ```
 
 Użyte symbole:
@@ -42,9 +42,11 @@ Użyte symbole:
 Symbol     | Opis
 ---------- | -------------
 adresIP    | oznacza adres, na którym uruchomiony jest madarmobile
-RodzajDRUK | moze przyjac nazwy: ELZAB, POSNET, ELEMIS, FAREX, BROTHER;
-nrCOM      | oznacza COM1, COM2 itp
+Rodzaj     | moze przyjac nazwy: ELZAB, POSNET, ELEMIS, FAREX, VENTO, NOVITUS  fiskalną
+           | - definiuje drukarkę fiskalną
+nrCOM      | COM1, COM2, COM3  : numer portu komunikacyjnego
 nrKASY     | oznacza numer mfisk wybrany w konfiguracji (opcjonalnie)
+drukarka   | BROTHER,ZEBRA  - drukarka kodów kreskowych
 -----------| -------------
 ```
 
