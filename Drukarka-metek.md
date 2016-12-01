@@ -12,20 +12,11 @@
 9. Drukarka [standardowa](MetkaWindowsRaw) [szablon](https://github.com/invoicer/invoicer.github.com/blob/master/templates/metka.txm)
 
 
-### Należy wgrać program:
+### Drukowanie z programów internetowych "w chmurze"
 
-[mfisk.exe](mfisk)
+[mfisk] (mfisk) - współpraca programu "w chmurze" z urządzeniami podłączonymi lokalnie do komputerów
 
-oraz ustawić konfigurację (uruchamiając program bez parametrów można wejść do opcji SETUP)
 
-### Zdalne uruchomienie drukarki metek
-```
-mfisk HTTP adresIP  [drukarka] [port drukarki]
-```
-Przykład:
-```
-mfisk.exe HTTP https://madar7.pl:8001 BROTHER
-```
 
 
 
