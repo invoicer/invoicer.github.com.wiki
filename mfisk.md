@@ -34,7 +34,7 @@ $9	COM3:19200:MUX0:1	5	Elzab
 ***
 ### Składnia: 
 ```
-mfisk HTTP adresIP [Rodzaj] [nrCOM] [nrKASY]
+mfisk HTTP adresIP [Rodzaj] [nrCOM] [nrKASY] [drukarka]
 ```
 
 Użyte symbole:
