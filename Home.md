@@ -37,4 +37,5 @@ Zobacz informacje dla administratorów - blog: [[http://invoicer.blogspot.com/20
 * [Baselinker](Baselinker)
 * [produkcja MES] (szablon-pomiarów)
 * [JPK](JPK)
+* [kiosk produkcyjny](sterownikmrp)
 
