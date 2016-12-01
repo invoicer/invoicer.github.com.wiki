@@ -4,7 +4,7 @@
 
 Program `mfisk.exe` pozwala na współpracę programu "w chmurze" z urządzeniami podłączonymi lokalnie do komputerów. Głównym zastosowaniem mfisk.exe jest umożliwienie wydruku paragonów fiskalnych z programu przeglądarkowego. Drukarki fiskalane posiadające homologację do pracy w Polsce stosują port RS-232 jako główne medium komunikacyjne. Porty USB są skonfigurowane w ten sposób, że w systemie są widoczne jako RS-232 (wirtualne porty szeregowe). Przeglądarki internetowe do komunikacji korzystają z protokołu HTTP, który nie obsługuje portów RS oraz USB. Z tego powodu obsługa urządzeń podłączonych do komputera za pomocą portów RS zdalnie za pomocą przeglądarki obecnie nie jest możliwa. 
 
-### Instalacja i konfiguracja programu mfisk.exe
+### Instalacja i konfiguracja programu `mfisk.exe`
 Aby możliwy był wydruk paragonu fiskalnego z programu "w chmurze" należy:
 
 1. Pobrać program [mfisk.exe](http://emadar.eu/demo/mfisk.exe) na komputer, do którego podłączone jest urządzenie. Pobrany program należy umieścić np. w folderze`C:\mfisk\`.
@@ -15,17 +15,16 @@ Aby możliwy był wydruk paragonu fiskalnego z programu "w chmurze" należy:
 
 **Uwaga!** Sugeruje się dodanie utworzonego skrótu, do autostartu systemu operacyjnego, gdyż aby możliwe było drukowanie paragonów fiskalnych program musi być uruchomiony z utworzonego skrótu.
 
-### Wykorzystanie programu mfisk
-```
-mfisk ?
-```
+
 ## Zastosowania
 1. [Uruchomienie drukarki fiskalnej](drukarka fiskalna)
 1. [Zdalne uruchomienie odczytu z kas fiskalnych](Kasa fiskalna)
 1. [Zdalne uruchomienie drukarki metek](Drukarka metek)
 
 ### Przydatne informacje:
-- przykładowy wygląd pliku konfig.txt (kasa Elzab):
+
+* [Znaczenie błędów](Znaczenie-błędów-(mfisk))
+* przykładowy wygląd pliku `konfig.txt` (kasa Elzab):
 ```
 $4	COM1:19200:MUX0:1	5	Elzab
 $9	COM3:19200:MUX0:1	5	Elzab
