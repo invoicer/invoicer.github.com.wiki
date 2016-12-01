@@ -13,8 +13,8 @@ Zobacz informacje dla administratorów - blog: [[http://invoicer.blogspot.com/20
 
 * [Podłączenie drukarki fiskalnej](drukarka-fiskalna)
 * [Transmisje z kasy fiskalnej](kasa-fiskalna)
-* [Podłączenie drukarki metek](Drukarka-metek)
-* [Znaczenie błędów](Znaczenie-błędów-(mfisk))
+
+[Drukarka metek - kodów kreskowych](Drukarka-metek)
 
 [Cron](Cron) - działania cykliczne
 
