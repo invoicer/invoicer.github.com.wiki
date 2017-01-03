@@ -1,4 +1,4 @@
-#importowanie z pliku CSV
+#[Importowanie](https://github.com/invoicer/invoicer.github.com/wiki/import-danych) z pliku CSV
 
 ```CSV
 "LP"	"nazwa1"	"nazwa2"	"plec"	"dataur"	"ULICA"	"KODPOCZTOWY"	"MIASTO" "EMAIL"	"TELEFON"	"DATA WPROWADZENIA"	"DATA WYRAŻENIA ZGODY"	"data wycofania zgody"
