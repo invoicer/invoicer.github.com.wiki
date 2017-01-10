@@ -23,6 +23,7 @@ Powiązane >> [[Webapi]]
 * [Importowanie pracowników] (ImportPracow)
 * [import kontrahentów](import kontrahentów)
 * [import środków trwałych](importsrtrw)
+* [import deklaracji](importdeklar)
 
 
 
