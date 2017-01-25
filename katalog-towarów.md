@@ -6,12 +6,8 @@ import katalogu towarów ma dwa zadania
 
 
 ### import z arkusza kalkulacyjnego
-  należy wyeksportować cennik z zaznaczeniem tych rodzajów cen, które będą aktualizowane
-  w szczególności należy zaznaczyć pole _KOD MADAR_
-  towary -> zestawienia -> format TXT
-  otrzymany plik (z katalogu Moje dokumenty) można wczytać do arkusza kalkulacyjnego
-
-  Po wczytaniu można dokonać zmian w cenniku (dopuszczalna jest również zmiana grupy), następnie zapisujemy arkusz w formacie _'CSV'_ i importujemy do katalogu. 
+  Z katalogu towarów należy w pierwszym kroku wyeksportować aktualną listę towarów (zestawienia - format txt). Na ekranie parametrów należy wskazać te rodzaje cen, które będą aktualizowane a także w szczególności zaznaczyć pole MADARID. 
+  Otrzymany plik (z katalogu Moje dokumenty) można wczytać do arkusza kalkulacyjnego, w którym można zmienić wybranym towarom ceny (dopuszczalna jest również zmiana grupy). Następnie zapisać arkusz kalkulacyjny w formacie _'CSV'_ i zaimportować go(transmisje - import TXT, CSV). 
 przykładowy plik
 ```
 KODMADAR	INDEX	JM	cena  1	GRUPA	
