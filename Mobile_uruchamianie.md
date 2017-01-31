@@ -21,3 +21,4 @@ Z wiersza poleceń program można uruchamiać z następującymi parametrami:
 
 Uruchamianie od startu systemu:
 * Dodanie madarmobile.exe jako usługi przy pomocy [srvany](http://support.microsoft.com/kb/137890/pl) 
+* [StackOverflow](http://stackoverflow.com/questions/23398520/creating-service-from-executable-instsrv-exe-and-srvany-exe-error-service-s)
