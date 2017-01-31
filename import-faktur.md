@@ -7,7 +7,8 @@ Specyfikacje kodów w opcji: **rejestry VAT - operacje - lista kodów**
 1. **czytaj dysk *.zbr** - m.in.format natywny [[Madar|exportRejestryVat]]
 1. **czytaj dysk *.csv** - m.in.format [CSV](CSV)
 1. **czytaj Kamsoft** - format DBF
-1. **czytaj Comarch**
+1. **czytaj Comarch F++**
+1. **czytaj Comarch Optima XML**
 1. **czytaj Rachmistrz**
 1. **czytaj Symfonia Handel**
 1. **PC Market**
@@ -91,6 +92,9 @@ _NIPK_ - kontrahent NIP
 "PL637-010-30-72","",0,0,0,"SK","S ",0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,"",0.00,0.00,0,3,
 "11/02/02",3389.88,0.00,0,0,2194.250000,0.00,0.00,0.00,"JC",0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0,23.00,2756.00,633.88
 ```
+## 5. Format Optima XML
+ *REJESTR* - nazwa szablonu
+
 ## 4. Format EPP (Rachmistrz)
 ```
 [INFO]
@@ -101,7 +105,7 @@ _NIPK_ - kontrahent NIP
 5,5.00,515.30,29.27,614.57
 ```
 
-## 5.Format XML  Symfonia 'eFakuta.xsd'
+## 5.Format XML  Symfonia 'eFakura.xsd'
 ```xml
 <?xml version="1.0" encoding="windows-1250"?>
 <FormatXML
