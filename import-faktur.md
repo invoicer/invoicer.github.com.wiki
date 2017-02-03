@@ -106,6 +106,9 @@ _NIPK_ - kontrahent NIP
 ```
 
 ## 5.Format XML  Symfonia 'eFakura.xsd'
+  *SERIA* - identyfikator szablonu
+  *NUMER* - numer dokumentu: dla zakupów wpisywany w pole `DOTYCZY` dla sprzedaży w pole `NUMER`
+
 ```xml
 <?xml version="1.0" encoding="windows-1250"?>
 <FormatXML
