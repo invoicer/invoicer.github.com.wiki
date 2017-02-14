@@ -9,7 +9,7 @@ Nazwy pól zawarte są w pierwszym wierszu. Następuje detekcja znaku rozdzielaj
 
 ### Pola opisujące kontrahenta:
 * NAZWA, NAZWA1, NAZWA2, NAZWAKLIENTA, NAZWANABYWCY 
-* ADRESKLIENTA, MIESCOWOSC, MIASTO, KODPOCZTOWY, ULICA, ADRES,
+* ADRESKLIENTA, MIESCOWOŚĆ, MIASTO, KODPOCZTOWY, ULICA, ADRES,
 * NIP
 
 ### Pola opisujące dokument:
@@ -17,7 +17,7 @@ Nazwy pól zawarte są w pierwszym wierszu. Następuje detekcja znaku rozdzielaj
 * DOKUMENT, FAKTURA, FAKTURANR
  `   wczytywane do pola <dokument>,  nadaje własny jeżeli pole puste `
 
-* DOTYCZY, TRESC
+* DOTYCZY, TREŚĆ
    `wczytywane po pola <treść>`
 
 * DATA, DATAOTRZYMANIA, DATASPRZEDAZY  
@@ -25,7 +25,7 @@ Nazwy pól zawarte są w pierwszym wierszu. Następuje detekcja znaku rozdzielaj
 * DATAWYSTAWIENIA, DATAFAKTURY: data dokumentu
 * DATAVAT 
  ` pole <data VAT>`
-* TERMINZAPLATY, TERMINPLATNOSCI
+* TERMINZAPLATY, TERMINPLATNOŚĆI
 * OPIS
 
 ###  Stawki VAT
