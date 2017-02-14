@@ -5,7 +5,7 @@ Możliwy do wykonania w opcji: **rejestry VAT - operacje**
 Specyfikacje kodów w opcji: **rejestry VAT - operacje - lista kodów**
 
 1. **czytaj dysk *.zbr** - m.in.format natywny [[Madar|exportRejestryVat]]
-1. **czytaj dysk *.csv** - m.in.format [CSV](CSV)
+1. **czytaj dysk *.csv** 
 1. **czytaj Kamsoft** - format DBF
 1. **czytaj Comarch F++**
 1. **czytaj Comarch Optima XML**
@@ -18,8 +18,7 @@ Specyfikacje kodów w opcji: **rejestry VAT - operacje - lista kodów**
 
 [[Automatyczna dekretacja dokumentów|AutomatKsiegowania]] podczas importu.
 
-## 1. Czytaj dysk
-* CSV  [[format import CSV]]
+## 1. Format  [[CSV|format import CSV]]
 
 
 ## 2. Format DBF (Kamsoft)
