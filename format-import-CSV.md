@@ -57,7 +57,7 @@ WDT - faktury WDT
 * pliki z BOM automatycznie ustawiane jest `UTF8`
 
 ### Przykłady:
-* [plik csv z kolumnami K  - JPK_VAT_2](https://raw.githubusercontent.com/invoicer/invoicer.github.com/master/import/csv/vatstawki.csv)
+* [plik csv z kolumnami K  - JPK_VAT_2 2017](https://raw.githubusercontent.com/invoicer/invoicer.github.com/master/import/csv/vatstawki.csv)
 * [plik csv z kolumnami VAT23 - JPK_VAT_1](https://raw.githubusercontent.com/invoicer/invoicer.github.com/master/import/csv/vatstawki.csv)
 * [plik csv z kolumnami K_45 - JPK_VAT_1](https://raw.githubusercontent.com/invoicer/invoicer.github.com/master/import/csv/vatPolaK)
 
