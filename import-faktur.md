@@ -1,8 +1,9 @@
 #[[Importowanie|import-danych]] dokumentów  VAT
 
-Możliwy do wykonania w opcji: **rejestry VAT - operacje**
+Możliwy do wykonania w opcji:
+   **rejestry VAT - operacje**
+   **Integrator - import**
 
-Specyfikacje kodów w opcji: **rejestry VAT - operacje - lista kodów**
 
 1. **czytaj dysk *.zbr** - m.in.format natywny [[Madar|exportRejestryVat]]
 1. **czytaj dysk *.csv** 
@@ -17,6 +18,7 @@ Specyfikacje kodów w opcji: **rejestry VAT - operacje - lista kodów**
 1. Format BASDA  tag:`urn:schemas-basda-org`
 
 [[Automatyczna dekretacja dokumentów|AutomatKsiegowania]] podczas importu.
+Specyfikacje kodów w opcji: **rejestry VAT - operacje - lista kodów**
 
 ## 1. Format  [[CSV|format import CSV]]
 
