@@ -1,4 +1,4 @@
-#[[Importowanie|import-danych]] dokumentów do rejestrów VAT
+#[[Importowanie|import-danych]] dokumentów  VAT
 
 Możliwy do wykonania w opcji: **rejestry VAT - operacje**
 
