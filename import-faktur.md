@@ -1,11 +1,11 @@
 #[[Importowanie|import-danych]] dokumentów  VAT
 
 Możliwy do wykonania w opcji:
-   **rejestry VAT - operacje**
-   **Integrator - import**
+*   **Rejestry VAT - operacje**
+*   **Integrator - import**
 
 
-1. **czytaj dysk *.zbr** - m.in.format natywny [[Madar|exportRejestryVat]]
+1. **czytaj dysk *.zbr** - format natywny [[Madar|exportRejestryVat]]
 1. **czytaj dysk *.csv** 
 1. **czytaj Kamsoft** - format DBF
 1. **czytaj Comarch F++**
