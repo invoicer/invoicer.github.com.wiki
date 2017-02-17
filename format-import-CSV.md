@@ -40,13 +40,16 @@ Nazwy pól zawarte są w pierwszym wierszu. Następuje detekcja znaku rozdzielaj
 
 * typ
 ```
-PZ - zakupy towarów
+ZAKUP - zakupy towarów
+PZ - przyjęcie zewnętrzne
 KRPZ - korekty zakupu towarów
 KSZ - zakupy materiałów
 KSZU - zakupy usług
-FV - faktury sprzedazy
-KFV - faktury sprzedaży korekta
-WDT - faktury WDT
+FA,FV,FS, - faktury sprzedazy
+KFV,FAK,FSK - faktury sprzedaży korekta
+WDT - wewnątrzunijna dostawa towarów
+WNT - wewnątrzunijne nabycie towarów
+IUSL - import usług
 ```
 
 
