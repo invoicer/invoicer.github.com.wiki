@@ -45,6 +45,7 @@ PZ - przyjęcie zewnętrzne
 KRPZ - korekty zakupu towarów
 KSZ - zakupy materiałów
 KSZU - zakupy usług
+SRTRW - środki trwałe
 FA,FV,FS, - faktury sprzedazy
 KFV,FAK,FSK - faktury sprzedaży korekta
 WDT - wewnątrzunijna dostawa towarów
