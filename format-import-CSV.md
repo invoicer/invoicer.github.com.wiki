@@ -29,9 +29,14 @@ Nazwy pól zawarte są w pierwszym wierszu. Następuje detekcja znaku rozdzielaj
 * OPIS
 
 ###  Stawki VAT
-* NETTO23, VAT23, NETTO8, VAT8, NETTO5, VAT5, NETTO0, NETTOZW, NETTONP, NETTOoo
-* K19, K20, K44, K45 
+* NETTO23, VAT23, NETTO8, VAT8, NETTO5, VAT5, NETTO0, NETTOZW, NETTONP, 
+* NETTOoo, VAToo  odwrotne obciążenie
+* NETTOIUSL, VATIUSL  import usług art 22
+* NETTOWNT, VATWNT nabycie wewnątrzunijne
 
+
+
+* K19, K20, K44, K45 
 (zgodne ze specyfikacją JPK) - pozwala również na rozróżnienie dokumentu 
 
 ### Rozróżnienie rodzaju dokumentu (zakup / sprzedaż):
@@ -51,6 +56,7 @@ KFV,FAK,FSK - faktury sprzedaży korekta
 WDT - wewnątrzunijna dostawa towarów
 WNT - wewnątrzunijne nabycie towarów
 IUSL - import usług
+EUSL - import usług art 22
 ```
 
 
