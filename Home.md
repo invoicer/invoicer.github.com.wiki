@@ -21,7 +21,7 @@ Zobacz informacje dla administratorów - blog: [[http://invoicer.blogspot.com/20
 
 [Współpraca z RCP](RCP)
 
-[Wysyłanie email](email client)
+[Wysyłanie email](email-client)
 
 
 ## [Import danych](import-danych)
