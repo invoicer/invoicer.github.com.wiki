@@ -24,9 +24,9 @@ Zobacz informacje dla administratorów - blog: [[http://invoicer.blogspot.com/20
 [Wysyłanie email](email client)
 
 
-## [Import danych](import danych)
+## [Import danych](import-danych)
 
-## [Eksport danych](export danych)
+## [Eksport danych](export-danych)
 
 ## [Sklep internetowy](sklep-internetowy)
 
