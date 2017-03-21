@@ -9,7 +9,7 @@ Zobacz informacje dla administratorów - blog: [[http://invoicer.blogspot.com/20
 
 ## Urządzenia
 
-[mfisk] (mfisk) - współpraca programu "w chmurze" z urządzeniami podłączonymi lokalnie do komputerów
+[mfisk](mfisk) - współpraca programu "w chmurze" z urządzeniami podłączonymi lokalnie do komputerów
 
 * [Podłączenie drukarki fiskalnej](drukarka-fiskalna)
 * [Transmisje z kasy fiskalnej](kasa-fiskalna)
