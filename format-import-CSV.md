@@ -11,6 +11,7 @@ Nazwy pól zawarte są w pierwszym wierszu. Następuje detekcja znaku rozdzielaj
 * NAZWA, NAZWA1, NAZWA2, NAZWAKLIENTA, NAZWANABYWCY 
 * ADRESKLIENTA, MIESCOWOŚĆ, MIASTO, KODPOCZTOWY, ULICA, ADRES,
 * NIP
+* KREGION KFK KHANDLOWIEC
 
 ### Pola opisujące dokument:
 
