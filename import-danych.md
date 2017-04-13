@@ -15,12 +15,12 @@ Powiązane >> [[Webapi]]
 
 * [import zamówień](import zamówień)
 * [import środków trwałych](importsrtrw)
-* [[import faktur towarowych]] (w magazynie, z pozycjami towarowymi)
+* [[import faktur towarowych]](w magazynie, z pozycjami towarowymi)
 
 ### Import i aktualizacja katalogów
 * [import planu kont](importPlankont)
 * [katalogu towarów](katalog-towarów)
-* [Importowanie pracowników] (ImportPracow)
+* [Importowanie pracowników](ImportPracow)
 * [import kontrahentów](import kontrahentów)
 * [import środków trwałych](importsrtrw)
 * [import deklaracji](importdeklar)
