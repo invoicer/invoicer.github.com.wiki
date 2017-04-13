@@ -13,7 +13,7 @@ Powiązane >> [[Webapi]]
 * [import stanów magazynowych do remanentu](import stanow)
 > INDEX	NAZWA1	NAZWA2	ILOSC	ILOSCP	CENAZ	CENAS
 
-* [import zamówień](import zamówień)
+* [import zamówień](import-zamówień)
 * [import środków trwałych](importsrtrw)
 * [[import faktur towarowych]](w magazynie, z pozycjami towarowymi)
 
