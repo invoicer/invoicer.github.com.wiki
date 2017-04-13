@@ -4,7 +4,7 @@ Powiązane >> [[Webapi]]
 
 ***
 
-###Importowanie dokumentów 
+### Importowanie dokumentów 
 * [import dokumentów PK](importpk)
 > tekst, konto wn, konto ma, kwota wn, kwota ma, 
 
