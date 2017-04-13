@@ -9,8 +9,8 @@ Powiązane >> [[Webapi]]
 > tekst, konto wn, konto ma, kwota wn, kwota ma, 
 
 * [importowanie raportów kasowych](importkasa)
-* [import dokumentów zakupu i sprzedaży do rejestru VAT / integratora](import faktur)
-* [import stanów magazynowych do remanentu](import stanow)
+* [import dokumentów zakupu i sprzedaży do rejestru VAT / integratora](import-faktur)
+* [import stanów magazynowych do remanentu](import-stanow)
 > INDEX	NAZWA1	NAZWA2	ILOSC	ILOSCP	CENAZ	CENAS
 
 * [import zamówień](import-zamówień)
