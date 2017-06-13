@@ -74,3 +74,4 @@ EUSL - import usług art 22
 * [plik csv z kolumnami VAT23 - JPK_VAT_1](https://raw.githubusercontent.com/invoicer/invoicer.github.com/master/import/csv/vatstawki.csv)
 * [plik csv z kolumnami K_45 - JPK_VAT_1](https://raw.githubusercontent.com/invoicer/invoicer.github.com/master/import/csv/vatPolaK)
 
+### [[import-faktur]]
