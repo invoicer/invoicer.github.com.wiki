@@ -1,6 +1,5 @@
 # CSV - kodowanie polskich znaków 
 
-`nr	tresc	nazwa	ulica	typ	opis   1250`
 
 
 Dla formatu CSV kodowanie jest niezdefiniowane,
@@ -10,3 +9,13 @@ należy wymusić pożądaną konwencję poprzez dopisanie w pierwszym wierszu na
 **852**
 **CP852**
 **UTF8**
+
+* standardowo strona 852
+* w piewszej linii  pole `1250` lub `UTF8` to następuje zmiana strony kodowej
+* jeżeli nazwa pola z polskimi znakami to następuje detekcja (`MIEJSCOWOŚĆ`)
+* pliki z BOM automatycznie ustawiane jest `UTF8`
+
+## przykład:
+
+`nr	tresc	nazwa	ulica	typ	opis   1250`
+
