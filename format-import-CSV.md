@@ -62,11 +62,12 @@ EUSL - import usług art 22
 ```
 
 
-### Detekcja polskich liter
+### Detekcja polskich liter 
 * standardowo strona 852
 * w piewszej linii  pole `1250` lub `UTF8` to następuje zmiana strony kodowej
 * jeżeli nazwa pola z polskimi znakami to następuje detekcja (`MIEJSCOWOŚĆ`)
 * pliki z BOM automatycznie ustawiane jest `UTF8`
+* [[CSV - kodowanie polskich znaków|CSVkodowanie]]
 
 ### Przykłady:
 * [plik csv z kolumnami K  - JPK_VAT_2 obowiązuje od 01.01.2017](https://raw.githubusercontent.com/invoicer/invoicer.github.com/master/import/csv/vatstawki.csv)
