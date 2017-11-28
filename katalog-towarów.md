@@ -46,11 +46,19 @@ KODMADAR	INDEX	JM	cena  1	GRUPA
           <field name="SWW" type="STRING"/>
           <field name="KOMENTARZ" type="STRING"/>
  ```
-### format txt ([przykład](https://github.com/invoicer/invoicer.github.com/blob/master/import/towary.txt))
-> NAZWA(NAME), NAZWA2(NAME2), 
-> CENA, CENAZAKUPU, 
-> GRUPA, SCANCODE, INDEX(INDX, INDEKS, KOD), CENA1(2,3), CENAN1,
-> VAT(PODATEK), JM(MIARA), SWW, PKWIU
+### format CSV,TXT ([przykład](https://github.com/invoicer/invoicer.github.com/blob/master/import/towary.txt))
+
+*  `NAZWA(NAME)` : pierwsza linia nazwy
+*   `NAZWA2(NAME2)` : druga linia nazwy 
+*  `CENA,CENAS NETTO`: cena sprzedaży
+*  `CENAZAKUPU, CENAZ1` : cena zakupu
+*  `GRUPA, KATEGORIA` : wybór grupy
+*  `SCANCODE, INDEX(INDX, INDEKS, KOD)` : pole inkeks
+*  CENA1(2,3), CENAN1,
+* `VAT` stawka podatku VAT, 
+* `JM, MIARA` jednostka miary
+* `REGAL` 
+* `SWW, PKWIU`
 
 ### komendy specjalne
 
