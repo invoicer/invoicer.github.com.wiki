@@ -19,7 +19,7 @@ Dane są wczytywane jedynie wtedy gdy istnieje szablon z wprowadzoną nazwą w p
     plik: Koma2_112015.epp
 
 To wówczas  po wczytaniu dokumentów z pliku zostaną one "oznaczone" odpowiednim szablonem i wypełnione pola zgodnie z nim.
-Więcej informacji: [ Import do rejestrów VAT ](http://poznajmadar.blogspot.com/2017/11/import-do-rejestrow-vat.html)
+Więcej informacji: [BLOG: Import do rejestrów VAT ](http://poznajmadar.blogspot.com/2017/11/import-do-rejestrow-vat.html)
 
 ### Czytaj Comarch
 Jeśli plik zbudowany nazwa_opispliku.txt wówczas poszukiwany jest szablon j.w.
