@@ -2,7 +2,7 @@
 
 ***
 
-Program `mfisk.exe` pozwala na współpracę programu "w chmurze" z urządzeniami podłączonymi lokalnie do komputerów. Głównym zastosowaniem mfisk.exe jest umożliwienie wydruku paragonów fiskalnych z programu przeglądarkowego. Drukarki fiskalane posiadające homologację do pracy w Polsce stosują port RS-232 jako główne medium komunikacyjne. Porty USB są skonfigurowane w ten sposób, że w systemie są widoczne jako RS-232 (wirtualne porty szeregowe). Przeglądarki internetowe do komunikacji korzystają z protokołu HTTP, który nie obsługuje portów RS oraz USB. Z tego powodu obsługa urządzeń podłączonych do komputera za pomocą portów RS zdalnie za pomocą przeglądarki obecnie nie jest możliwa. 
+Program `mfisk.exe` pozwala na współpracę programu "w chmurze" z urządzeniami podłączonymi lokalnie do komputerów. Zastosowaniem mfisk.exe jest umożliwienie m.in. połączenie czytnika kart z kwalifikowanym podpisem elektronicznym do programu czy też wydruku paragonów fiskalnych z programu przeglądarkowego. Drukarki fiskalane posiadające homologację do pracy w Polsce stosują port RS-232 jako główne medium komunikacyjne. Porty USB są skonfigurowane w ten sposób, że w systemie są widoczne jako RS-232 (wirtualne porty szeregowe). Przeglądarki internetowe do komunikacji korzystają z protokołu HTTP, który nie obsługuje portów RS oraz USB. Z tego powodu obsługa urządzeń podłączonych do komputera za pomocą portów RS zdalnie za pomocą przeglądarki obecnie nie jest możliwa. 
 
 ### Instalacja i konfiguracja programu `mfisk.exe`
 Aby możliwy był wydruk paragonu fiskalnego z programu "w chmurze" należy:
@@ -13,7 +13,7 @@ Aby możliwy był wydruk paragonu fiskalnego z programu "w chmurze" należy:
 
 1. Następnie należy uruchomić program `mfisk.exe` **z utworzonego wcześniej skrótu**. 
 
-**Uwaga!** Sugeruje się dodanie utworzonego skrótu, do autostartu systemu operacyjnego, gdyż aby możliwe było drukowanie paragonów fiskalnych program musi być uruchomiony z utworzonego skrótu.
+**Uwaga!** Sugeruje się dodanie utworzonego skrótu, do autostartu systemu operacyjnego, gdyż aby możliwe było użycie czytnik kart z kwalifikowanym podpisem elektronicznym czy też drukowanie paragonów fiskalnych program musi być uruchomiony z utworzonego skrótu.
 
 
 ## Zastosowania
