@@ -1,10 +1,11 @@
+[[Home]] <<
+
+Powiązane >> [[Webapi]] 
+
 Opis zasady importów i eksportów:
 [[http://invoicer.blogspot.com/2013/09/madar-importy-i-eksporty-danych.html]]
 
-## dokumenty pojedyncze
-*  [dokumenty magazynowe](export faktur)
-
-## dokumenty zbiorczo
+## dokumenty 
 * eksport kasy:  raporty -> dekretacja -> operacje -> zapisz dysk [[format|importkasa]]
 
 * rejestry vat: drukując rejestr zaznaczamy opcję _zapisz TXT do pliku_
@@ -14,6 +15,7 @@ Opis zasady importów i eksportów:
 1. format natywny `*.zbr` [[export-faktur]]
 1. format FPP
 1. format CSV
+1. format EDI
 
 ## słowniki
 * towary: z menu lokalnego _zestawienia_ i wybrać żądany format
@@ -23,7 +25,6 @@ można również wykonać zwykłe raport i przekonwertować do formatu excel
 
 
 ## [[raportowanie-API]]
-## [[sklep internetowy]]
 
 
 
@@ -41,5 +42,4 @@ parametry:
 w odpowiedzi otrzymujemy stronę  html
 w zależności od ustawień 
 
-## [[Import danych]]
-## [[Home]]
+## [[bonusAPI]] - integracja z systemem promocyjnym
