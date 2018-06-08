@@ -51,7 +51,7 @@ _NIPK_ - kontrahent NIP
 [ZAWARTOSC]
 5,5.00,515.30,29.27,614.57
 ```
-
+[Automatyczna dekretacja](http://poznajmadar.blogspot.com/2017/11/import-do-rejestrow-vat.html) przy imporcie z pliku.
 ## 5.Format XML  Symfonia 'eFakura.xsd'
   *SERIA* - identyfikator szablonu
   *NUMER* - numer dokumentu: dla zakupów wpisywany w pole `DOTYCZY` dla sprzedaży w pole `NUMER`
