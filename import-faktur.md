@@ -9,7 +9,6 @@ Możliwy do wykonania w opcji:
 1. **czytaj dysk *.csv** 
 1. **czytaj Kamsoft** - format DBF
 1. **czytaj Comarch F++**
-1. **czytaj Comarch Optima XML**
 1. **czytaj Rachmistrz**
 1. **czytaj Symfonia Handel**
 1. **PC Market**
