@@ -1,3 +1,4 @@
+[[import danych]]
 ## importowanie katalogu towarów
 import katalogu towarów ma dwa zadania
 
