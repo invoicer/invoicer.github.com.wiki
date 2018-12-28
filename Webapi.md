@@ -32,6 +32,6 @@ pobranie danych kontrahenta o IDMADAR=15
 `http://127.0.0.1:8001/import.htm?name=EWA;pass=3Jy4ny1Z2Cmm6dRIrklcMA==;docum=message;file=text`
 
 
-### [[curl]]  testowanie połączeń
-###[[Wysyłanie komunikatów przez curl]]
-###[[Wysyłanie komunikatów przez XMLHttpRequest]]
+### [[program CURL]]  testowanie połączeń
+### [[Wysyłanie komunikatów przez curl]]
+### [[Wysyłanie komunikatów przez XMLHttpRequest]]
