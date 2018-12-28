@@ -1,10 +1,12 @@
-Dzięki curl'owi możemy w łatwy sposób wysyłać komunikaty w programie Madar mobiele. W tym celu musimy uruchomić program madarmobile.exe i uruchomić wersję mobilną
+Dzięki curl'owi możemy w łatwy sposób wysyłać komunikaty w programie Madar mobiele. W tym celu musimy uruchomić program madarmobile.exe i uruchomić wersję mobilną [[program CURL]]
+
 #Konfiguracja programu
 * Wchodzimy w administracja -> użytkownicy(obok konfiguracji i VNC)
 * Tworzymy nowego użytkownika. Uzupełnimy pola login i pełną nazwę. Wystarczy wypełnić jedną literką np. "A". 
 * Zaznaczamy w uprawnieniach `remote request`.
 
 #Konifguracji curl'a.
+
 * Instalujemy `curl'a`. W tym celu wchodzimy na http://curl.haxx.se/ i pobieramy.
 * Uruchamiamy konsole i przechodzimy do naszego pliku.
 * Następnie wpisujemy w konsolę podany link lub umieszczamy go w pliku `.bat` i uruchamiamy.
