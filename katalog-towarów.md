@@ -65,5 +65,5 @@ KODMADAR	INDEX	JM	cena  1	GRUPA
 
 * `DOPISZ`   tryb dopisywania: rozszerza katalog towarów, 
 * `UZUPNAZWY` tryb aktualizacji nazwy
-* `UTF8` strona kodowa
+* `UTF8` strona kodowa  [[CSVkodowanie]]
 * `1250`  strona kodowa
