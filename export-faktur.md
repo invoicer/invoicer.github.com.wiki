@@ -1,3 +1,4 @@
+# [export danych]
 Formaty zapisu dokumentów magazynowych 
 
 ### EDI : format XML tag: `<Document-Invoice>`
