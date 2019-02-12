@@ -63,7 +63,10 @@ UWAGI
 + [NETTO23]  : 23%
 + [NETTO8]   : 8%
 + [NETTO92]  : NP
-+ [NETTO95]  : vat od paliwa
++ [NETTO94]  : vat od paliwa
++ [NETTOPB]  : vat od paliwa (75% odliczenia)
++ [NETTOSM]  : vat od samochodu
++ [NETTONPK]  : nie podlega PDOF
 + [NETTOZW]  : ZW
 + [NETTO93]  : WDT  (sprzedaż do Unii)
 * `WALUTA` symbol 3 literowy waluty 
