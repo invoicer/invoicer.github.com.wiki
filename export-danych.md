@@ -12,7 +12,7 @@ Opis zasady importów i eksportów:
 [format](exportRejestryVat)
 * rejestry magazyn: drukując rejestr zaznaczamy opcję _zapisz TXT do pliku_
 
-1. format natywny `*.zbr` [[export-faktur]]
+1. format natywny `*.zbr` [[exportRejestryVat]]
 1. format FPP
 1. format CSV
 1. format EDI
