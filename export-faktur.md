@@ -1,6 +1,8 @@
 # [[export-danych]]
 Formaty zapisu dokumentów magazynowych 
 
+
+### ZBR : format natywny [[exportRejestryVat]]
 ### EDI : format XML tag: `<Document-Invoice>`
 ```xml
 <Document-Invoice>
