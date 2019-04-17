@@ -6,7 +6,7 @@ Program uruchamia się poleceniami:
 ./madar64 (wersja 64-bit) 
 ./madarmobile (wersja 32-bit)
 ```
-* Windows
+* Windows 
 ```
 * madarmobile.exe
 ```
