@@ -3,7 +3,7 @@
 # SSL
 Wymagany przy pracy w trybie https oraz transmisji deklaracji (oraz innych transmisji szyfrowanych SSL)
 
-Należy zainstalować biblioteki `ssl`:
+Należy zainstalować biblioteki `ssl`: 
 
     apt-get install openssl
 
