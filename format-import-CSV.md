@@ -59,6 +59,8 @@ WDT - wewnątrzunijna dostawa towarów
 WNT - wewnątrzunijne nabycie towarów
 IUSL - import usług
 EUSL - import usług art 22
+REK - korekta opodatkowania
+REK49 - korekta opodatkowania pol 49
 ```
 
 
