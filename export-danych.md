@@ -23,6 +23,7 @@ Opis zasady importów i eksportów:
 
 można również wykonać zwykłe raport i przekonwertować do formatu excel
 
+[Eksport plików do przejęcia danych](https://poznajmadar.blogspot.com/2019/10/eksport-plikow-do-przejecia-danych.html)
 
 ## [[raportowanie-API]]
 
