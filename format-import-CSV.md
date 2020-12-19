@@ -27,14 +27,20 @@ Nazwy pól zawarte są w pierwszym wierszu. Następuje detekcja znaku rozdzielaj
 * DATAWYSTAWIENIA, DATAFAKTURY: data dokumentu
 * DATAVAT 
  ` pole <data VAT>`
-* TERMINZAPLATY, TERMINPLATNOŚĆI
+* TERMINZAPLATY, TERMINPLATNOŚCI
 * OPIS
+
+### JPK
+* MPP - podzielona płatność
+* TP  - kontrahent powiązany 
+* GTU 
 
 ###  Stawki VAT
 * NETTO23, VAT23, NETTO8, VAT8, NETTO5, VAT5, NETTO0, NETTOZW, NETTONP, 
 * NETTOoo, VAToo  odwrotne obciążenie
 * NETTOIUSL, VATIUSL  import usług art 22
 * NETTOWNT, VATWNT nabycie wewnątrzunijne
+* NETTOMRZ - wartość zakupu marża
 
 
 
