@@ -59,6 +59,8 @@ UWAGI
 +  [15] - PZ towary handlowe
 +  [99] - IUSL
 +  [-34] - faktura VAT
++  [-55] - paragon
+
 * `NETTO?? VAT??` kwoty w poszczególnych stawkach
 + [NETTO23]  : 23%
 + [NETTO8]   : 8%
@@ -71,8 +73,10 @@ UWAGI
 + [NETTO93]  : WDT  (sprzedaż do Unii)
 * `WALUTA` symbol 3 literowy waluty 
 
-
-+  [-55] - paragon
+* JPK
++ [MPP] 1 : splitpayment
++ [TP] 1 : kontrahent powiązany
++ [GTU] GTU_12
 * `SZABLON` jest identyfikowany po nazwie, definiuje rodzaj i nr stanowiska, jeśli nie ma linii z polem `TYP` - stamtąd pobierany rodzaj dokumentu
 * `DATAWZ`  data dostawy towaru przy FA sprzedaży
 * `KONTOC` konto rozrachunkowe
