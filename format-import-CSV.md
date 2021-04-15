@@ -28,6 +28,7 @@ Nazwy pól zawarte są w pierwszym wierszu. Następuje detekcja znaku rozdzielaj
 * DATAVAT 
  ` pole <data VAT>`
 * TERMINZAPLATY, TERMINPLATNOŚCI
+* DATAWYPLYWU DATAWPLYWUFAKTURY
 * OPIS
 
 ### JPK
