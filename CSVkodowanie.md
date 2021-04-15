@@ -1,5 +1,6 @@
 # CSV - kodowanie polskich znaków 
 
+[[CSV|format import CSV]]
 
 
 Dla formatu CSV kodowanie jest niezdefiniowane,
