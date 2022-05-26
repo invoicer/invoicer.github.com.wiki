@@ -3,6 +3,7 @@
 * [Instalacja programu na Linuksie](instalacja-linux)
 * [Instalacja programu na Windows](instalacja-windows)
 * Skrypty nadzorujące: [[https://github.com/invoicer/watchdog]]
+* [Problem z polskimi znakami](https://github.com/invoicer/invoicer.github.com/wiki/Problem-z-polskimi-znakami) 
 * [parametry uruchomieniowe](parametry-uruchomieniowe)
 
 Zobacz informacje dla administratorów - blog: [[http://invoicer.blogspot.com/2013/02/madar-informacje-dla-administratorow.html]]
