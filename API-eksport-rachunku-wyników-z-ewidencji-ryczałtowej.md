@@ -7,10 +7,11 @@ Treść komunikatu API:
 `http://127.0.0.1:8001/report.htm?name=remote;pass=6eaiLmzne6LMWNPY7YL66Q==;report=ewdprofit;date=04022025;`
 
 gdzie:
-**http://127.0.0.1:8001** - adres pod, którym pracuje program Madar7
 
-**name=** - login użytkownika - widmo
+**`http://127.0.0.1:8001`** - adres pod, którym pracuje program Madar7
 
-**pass=** - zaszyfrowane hasło użytkownika, które należy skopiować z programu Madar7 w chmurze w opcji **Administracja - operatorzy - profil** z pola **tokken-password**
+**`name=`** - login użytkownika - widmo
 
-**date=** - data końcowa okresu za który generowany jest rachunek wyników, datą początkową jest zawsze pierwszy dzień miesiąca, w którym generowany jest raport np. rachunek wyników generowany w lutym 2025 będzie miał datę początkową okresu automatycznie 01.02.2025 natomiast jeśli ma być wykonany za okres do ostatniego dnia lutego w parametrze _date_ należy podać _28022025_
+**`pass=`** - zaszyfrowane hasło użytkownika, które należy skopiować z programu Madar7 w chmurze w opcji **Administracja - operatorzy - profil** z pola **tokken-password**
+
+**`date=`** - data końcowa okresu za który generowany jest rachunek wyników, datą początkową jest zawsze pierwszy dzień miesiąca, w którym generowany jest raport np. rachunek wyników generowany w lutym 2025 będzie miał datę początkową okresu automatycznie 01.02.2025 natomiast jeśli ma być wykonany za okres do ostatniego dnia lutego w parametrze _date_ należy podać _28022025_
