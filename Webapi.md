@@ -9,6 +9,13 @@ Sposób tworzenia w sekcji konfiguracja: [Wysyłanie komunikatów przez curl](Wy
 
 
 # Przykłady
+
+[[export stanu i cen towarów|export-danych]]
+`http://127.0.0.1:8001/report.htm?name=remote;pass=6eaiLmzne6LMWNPY7YL66Q==;report=ewdprofit;date=04022025; `
+
+[[export stanu i cen towarów|export-danych]]
+`http://127.0.0.1:8001/report.htm?name=remote;pass=6eaiLmzne6LMWNPY7YL66Q==;report=kprprofit;date=04022025; `
+
 [[export stanu i cen towarów|export-danych]]
 `http://127.0.0.1:8001/export.htm?name=SKLEP;pass=IpyH3Cb+BgKWh22YDSU4Uw==;kod=stan; `
 
